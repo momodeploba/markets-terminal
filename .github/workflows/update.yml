@@ -1,0 +1,35 @@
+# Le "robot" : toutes les 15 minutes, GitHub lance le script Python
+# et enregistre le nouveau data.json dans le repo.
+name: Mise à jour des données
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # toutes les 15 min (GitHub peut décaler un peu)
+  workflow_dispatch:          # bouton "Run workflow" pour lancer à la main
+
+permissions:
+  contents: write             # autorise le robot à commit data.json
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - run: python scripts/update_data.py
+
+      - name: Commit data.json
+        run: |
+          git config user.name "terminal-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data.json
+          git diff --staged --quiet || git commit -m "data: mise à jour $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git push
