@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maurice — Markets Terminal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ───────── PALETTE : navy institutionnel ───────── */
+:root{
+  --bg:#07111f; --panel:#0c1b30; --panel2:#10233d; --line:#1b3152;
+  --text:#e8eef6; --muted:#7d91ab; --dim:#4f6482;
+  --accent:#5b9cff; --accent2:#a9c4e6;
+  --up:#35c98a; --down:#ff6b6b;
+  --sans:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:14px}
+a{color:inherit;text-decoration:none}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.up{color:var(--up)} .down{color:var(--down)} .muted{color:var(--muted)}
+
+/* Barre du haut */
+header{display:flex;align-items:center;gap:24px;padding:10px 20px;border-bottom:1px solid var(--line);background:linear-gradient(#0a1729,#07111f)}
+.brand{display:flex;align-items:baseline;gap:10px}
+.brand b{font-weight:600;letter-spacing:.18em;font-size:13px}
+.brand span{color:var(--muted);font-size:12px;letter-spacing:.08em}
+nav{display:flex;gap:2px}
+nav button{background:none;border:0;color:var(--muted);font:500 12px var(--sans);letter-spacing:.08em;padding:7px 12px;border-radius:4px;cursor:pointer;text-transform:uppercase}
+nav button:hover{color:var(--text);background:var(--panel)}
+nav button.on{color:var(--text);background:var(--panel2);box-shadow:inset 0 -2px 0 var(--accent)}
+nav kbd{font:10px var(--mono);color:var(--dim);margin-left:5px}
+.clocks{margin-left:auto;display:flex;gap:18px;font-size:12px}
+.clocks div span{color:var(--muted);margin-right:6px;letter-spacing:.06em}
+#search{background:var(--panel);border:1px solid var(--line);color:var(--text);font:12px var(--mono);padding:7px 10px;border-radius:4px;width:190px}
+#search:focus{outline:none;border-color:var(--accent)}
+
+/* Bandeau défilant */
+.ticker{overflow:hidden;white-space:nowrap;border-bottom:1px solid var(--line);background:var(--panel);font-size:12px}
+.ticker .track{display:inline-block;padding:6px 0;animation:scroll 70s linear infinite}
+.ticker .item{margin:0 22px}
+.ticker .item b{font-weight:500;margin-right:6px;color:var(--accent2)}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+main{padding:18px 20px 40px}
+.view{display:none} .view.on{display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(440px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.card h2{font:600 11px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--accent2);padding:11px 14px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between}
+.card h2 small{color:var(--dim);font-weight:400;letter-spacing:.04em;text-transform:none}
+
+table{width:100%;border-collapse:collapse}
+td,th{padding:7px 10px;text-align:right;white-space:nowrap}
+th{font:500 10px var(--sans);color:var(--dim);letter-spacing:.1em;text-transform:uppercase}
+td:first-child,th:first-child{text-align:left}
+tbody tr{border-top:1px solid #12263f;cursor:pointer}
+tbody tr:hover{background:var(--panel2)}
+.sym{font-weight:600;font-family:var(--mono);font-size:13px}
+.nm{color:var(--muted);font-size:11px;display:block;margin-top:1px}
+.star{color:var(--dim);cursor:pointer;padding-left:4px} .star.on{color:#f3c969}
+.st{font:10px var(--mono);color:var(--dim)} .st.STALE{color:#f3c969} .st.ERR{color:var(--down)}
+
+/* Fiche instrument */
+.detail{display:grid;grid-template-columns:2fr 1fr;gap:16px}
+.big{font:500 34px var(--mono)}
+.stats td{padding:8px 14px} .stats td:first-child{color:var(--muted)}
+canvas{width:100%;display:block}
+
+/* News */
+.news a{display:block;padding:11px 14px;border-top:1px solid #12263f}
+.news a:hover{background:var(--panel2)}
+.news .meta{font-size:11px;color:var(--dim);margin-top:3px;font-family:var(--mono)}
+
+.banner{background:#2a2410;border:1px solid #5a4a16;color:#f3d98a;padding:8px 14px;border-radius:4px;margin-bottom:14px;font-size:12px;display:none}
+footer{color:var(--dim);font-size:11px;padding:0 20px 20px;font-family:var(--mono)}
+
+/* Palette de commandes */
+#help{position:fixed;inset:0;background:#000a;display:none;align-items:center;justify-content:center}
+#help .box{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:20px 24px;min-width:340px}
+#help h3{font:600 12px var(--sans);letter-spacing:.14em;color:var(--accent2);margin-bottom:12px}
+#help p{display:flex;justify-content:space-between;padding:4px 0;color:var(--muted)}
+#help kbd{font:12px var(--mono);color:var(--text)}
+@media(max-width:900px){.detail{grid-template-columns:1fr}.clocks{display:none}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand"><b>MAURICE</b><span>MARKETS TERMINAL</span></div>
+  <nav id="nav">
+    <button data-v="markets">Markets<kbd>M</kbd></button>
+    <button data-v="watch">Watchlist<kbd>W</kbd></button>
+    <button data-v="rates">Rates<kbd>T</kbd></button>
+    <button data-v="news">News<kbd>N</kbd></button>
+  </nav>
+  <input id="search" placeholder="Ticker… ( / )" autocomplete="off" list="syms">
+  <datalist id="syms"></datalist>
+  <div class="clocks mono">
+    <div><span>SGT</span><b id="c-sg"></b></div>
+    <div><span>LDN</span><b id="c-ld"></b></div>
+    <div><span>NYC</span><b id="c-ny"></b></div>
+  </div>
+</header>
+<div class="ticker mono"><div class="track" id="track"></div></div>
+
+<main>
+  <div class="banner" id="banner"></div>
+
+  <section class="view" id="v-markets"><div class="grid" id="groups"></div></section>
+
+  <section class="view" id="v-watch">
+    <div class="card"><h2>Ma watchlist <small>clique ★ sur une ligne pour l'ajouter</small></h2><div id="watch"></div></div>
+  </section>
+
+  <section class="view" id="v-rates">
+    <div class="detail">
+      <div class="card"><h2>Courbe des taux US <small>Treasuries, rendement %</small></h2><canvas id="curve" height="320" style="height:320px"></canvas><p id="curveEmpty" class="muted" style="padding:14px;display:none">Pas encore de données de taux.</p></div>
+      <div class="card"><h2>Points de courbe</h2><div id="ratesTable"></div></div>
+    </div>
+  </section>
+
+  <section class="view" id="v-news"><div class="card news"><h2>News <small>CNBC · BBC · Le Monde</small></h2><div id="news"></div></div></section>
+
+  <section class="view" id="v-sec">
+    <div class="detail">
+      <div class="card"><h2 id="secTitle"></h2>
+        <div style="padding:14px"><div class="big" id="secPrice"></div><div id="secChg" class="mono" style="margin-top:4px"></div></div>
+        <canvas id="secChart" height="300" style="height:300px"></canvas>
+      </div>
+      <div class="card"><h2>Statistiques</h2><table class="stats mono" id="secStats"></table></div>
+    </div>
+  </section>
+</main>
+<footer id="foot"></footer>
+
+<div id="help"><div class="box">
+  <h3>RACCOURCIS</h3>
+  <p><span>Markets</span><kbd>M</kbd></p><p><span>Watchlist</span><kbd>W</kbd></p>
+  <p><span>Rates</span><kbd>T</kbd></p><p><span>News</span><kbd>N</kbd></p>
+  <p><span>Chercher un ticker</span><kbd>/</kbd></p><p><span>Fermer</span><kbd>Esc</kbd></p>
+</div></div>
+
+<script>
+// ───────── 1. ÉTAT ─────────
+let DATA = null;                       // contenu de data.json
+const $ = id => document.getElementById(id);
+
+// Watchlist sauvegardée dans le navigateur (try/catch : certains navigateurs bloquent)
+let watch = [];
+try { watch = JSON.parse(localStorage.getItem('watch') || '["EURUSD","USDSGD","STI","XAU"]'); } catch(e) { watch = ["EURUSD","USDSGD","STI","XAU"]; }
+const saveWatch = () => { try { localStorage.setItem('watch', JSON.stringify(watch)); } catch(e) {} };
+
+// ───────── 2. FORMATAGE ─────────
+const fmt = (x, d=2) => x==null ? '—' : x.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const cls = x => x>0 ? 'up' : x<0 ? 'down' : 'muted';
+const sign = x => x>0 ? '+' : '';
+
+// ───────── 3. CHARGEMENT DES DONNÉES ─────────
+async function load(){
+  try{
+    const r = await fetch('data.json?t='+Date.now(), {cache:'no-store'});
+    if(!r.ok) throw new Error('HTTP '+r.status);
+    DATA = await r.json();
+    render();
+  }catch(e){
+    $('banner').style.display='block';
+    $('banner').textContent = "Pas encore de données (data.json introuvable). Lance le workflow « Mise à jour des données » dans l'onglet Actions de GitHub.";
+  }
+}
+
+// ───────── 4. AFFICHAGE ─────────
+function row(sym, q){
+  const on = watch.includes(sym);
+  return `<tr data-s="${sym}">
+    <td><span class="sym">${sym}</span><span class="star ${on?'on':''}" data-star="${sym}">★</span><span class="nm">${q.name}</span></td>
+    <td class="mono">${fmt(q.p, q.dec)}</td>
+    <td class="mono ${cls(q.chg)}">${q.p==null?'—':sign(q.chg)+fmt(q.chg, q.dec)}</td>
+    <td class="mono ${cls(q.pct)}">${q.p==null?'—':sign(q.pct)+fmt(q.pct)+'%'}</td>
+    <td>${spark(q.h)}</td>
+    <td class="st ${q.st}">${q.st==='OK'?'':q.st}</td></tr>`;
+}
+const head = `<thead><tr><th>Instrument</th><th>Dernier</th><th>Var.</th><th>Var. %</th><th>1M</th><th></th></tr></thead>`;
+
+// Mini graphique en SVG (une "sparkline")
+function spark(h){
+  if(!h || h.length<2) return '';
+  const w=64, ht=22, mn=Math.min(...h), mx=Math.max(...h), rg=(mx-mn)||1;
+  const pts = h.map((v,i)=>`${(i/(h.length-1)*w).toFixed(1)},${(ht-(v-mn)/rg*ht).toFixed(1)}`).join(' ');
+  const c = h[h.length-1]>=h[0] ? 'var(--up)' : 'var(--down)';
+  return `<svg width="${w}" height="${ht}"><polyline points="${pts}" fill="none" stroke="${c}" stroke-width="1.3"/></svg>`;
+}
+
+function render(){
+  const Q = DATA.quotes;
+  // Regroupe les instruments par groupe (FX G10, FX Asie, ...)
+  const groups = {};
+  for(const [s,q] of Object.entries(Q)) (groups[q.group] ??= []).push([s,q]);
+  $('groups').innerHTML = Object.entries(groups).map(([g,list]) =>
+    `<div class="card"><h2>${g}<small>${list.length} instruments</small></h2><table>${head}<tbody>${list.map(([s,q])=>row(s,q)).join('')}</tbody></table></div>`).join('');
+
+  // Watchlist
+  const w = watch.filter(s=>Q[s]);
+  $('watch').innerHTML = w.length ? `<table>${head}<tbody>${w.map(s=>row(s,Q[s])).join('')}</tbody></table>` : '<p class="muted" style="padding:14px">Vide.</p>';
+
+  // Bandeau défilant (doublé pour une boucle continue)
+  const items = Object.entries(Q).filter(([,q])=>q.p!=null).map(([s,q]) =>
+    `<span class="item"><b>${s}</b>${fmt(q.p,q.dec)} <span class="${cls(q.pct)}">${sign(q.pct)}${fmt(q.pct)}%</span></span>`).join('');
+  $('track').innerHTML = items + items;
+
+  // News
+  $('news').innerHTML = (DATA.news||[]).map(n =>
+    `<a href="${n.url}" target="_blank" rel="noopener">${n.title}<div class="meta">${n.src} · ${n.ts ? new Date(n.ts).toLocaleString('fr-FR',{timeZone:'Asia/Singapore',day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'}) : ''}</div></a>`).join('') || '<p class="muted" style="padding:14px">Aucune news.</p>';
+
+  // Taux
+  const pts = (DATA.curve||[]).map(c => ({...c, q:Q[c.sym]})).filter(c=>c.q && c.q.p!=null);
+  $('ratesTable').innerHTML = `<table>${head}<tbody>${pts.map(c=>row(c.sym,c.q)).join('')}</tbody></table>`;
+  drawCurve(pts);
+
+  $('syms').innerHTML = Object.keys(Q).map(s=>`<option value="${s}">${Q[s].name}</option>`).join('');
+  $('foot').textContent = `Données mises à jour : ${new Date(DATA.generated_at).toLocaleString('fr-FR',{timeZone:'Asia/Singapore'})} SGT · Source : Yahoo Finance (différé), flux RSS · Pas un conseil en investissement`;
+  if(currentSec) openSec(currentSec, false);
+}
+
+// ───────── 5. GRAPHIQUES (canvas) ─────────
+function setupCanvas(cv){
+  const dpr = window.devicePixelRatio||1, w = cv.clientWidth, h = +cv.getAttribute('height');
+  cv.width = w*dpr; cv.height = h*dpr; cv.style.height = h+'px';
+  const ctx = cv.getContext('2d'); ctx.scale(dpr,dpr); return [ctx,w,h];
+}
+function lineChart(cv, xs, ys, labels, color){
+  const [ctx,w,h] = setupCanvas(cv), p = {l:54,r:16,t:14,b:28};
+  const mn = Math.min(...ys), mx = Math.max(...ys), pad = (mx-mn)*0.08 || 1;
+  const y0 = mn-pad, y1 = mx+pad, x0 = Math.min(...xs), x1 = Math.max(...xs);
+  const X = x => p.l + (x-x0)/((x1-x0)||1)*(w-p.l-p.r), Y = y => p.t + (1-(y-y0)/(y1-y0))*(h-p.t-p.b);
+  ctx.font = '11px IBM Plex Mono, monospace'; ctx.fillStyle = '#4f6482'; ctx.strokeStyle = '#13294a';
+  for(let i=0;i<=4;i++){ const v=y0+(y1-y0)*i/4, y=Y(v); ctx.beginPath(); ctx.moveTo(p.l,y); ctx.lineTo(w-p.r,y); ctx.stroke(); ctx.fillText(v.toFixed(2),4,y+4); }
+  labels.forEach(([x,t]) => ctx.fillText(t, X(x)-12, h-8));
+  const g = ctx.createLinearGradient(0,p.t,0,h-p.b); g.addColorStop(0,color+'40'); g.addColorStop(1,color+'00');
+  ctx.beginPath(); xs.forEach((x,i)=> i?ctx.lineTo(X(x),Y(ys[i])):ctx.moveTo(X(x),Y(ys[i])));
+  ctx.strokeStyle = color; ctx.lineWidth = 2; ctx.stroke();
+  ctx.lineTo(X(xs.at(-1)),h-p.b); ctx.lineTo(X(xs[0]),h-p.b); ctx.fillStyle = g; ctx.fill();
+  xs.forEach((x,i)=>{ ctx.beginPath(); ctx.arc(X(x),Y(ys[i]),2.5,0,7); ctx.fillStyle=color; ctx.fill(); });
+}
+function drawCurve(pts){
+  $('curve').style.display = pts.length<2 ? 'none' : 'block';
+  $('curveEmpty').style.display = pts.length<2 ? 'block' : 'none';
+  if(pts.length<2) return;
+  // Échelle racine carrée sur les maturités pour bien voir le court terme
+  lineChart($('curve'), pts.map(c=>Math.sqrt(c.years)), pts.map(c=>c.q.p),
+            pts.map(c=>[Math.sqrt(c.years), c.sym.replace('US','')]), '#5b9cff');
+}
+
+// ───────── 6. FICHE INSTRUMENT ─────────
+let currentSec = null;
+function openSec(sym, go=true){
+  const q = DATA && DATA.quotes[sym]; if(!q) return;
+  currentSec = sym;
+  $('secTitle').innerHTML = `${sym} — ${q.name}<small>${q.group}</small>`;
+  $('secPrice').textContent = fmt(q.p, q.dec);
+  $('secChg').innerHTML = `<span class="${cls(q.chg)}">${sign(q.chg)}${fmt(q.chg,q.dec)} (${sign(q.pct)}${fmt(q.pct)}%)</span> <span class="muted">· ${q.ts||''}</span>`;
+  const h = q.h||[];
+  const hi = h.length?Math.max(...h):null, lo = h.length?Math.min(...h):null;
+  const m1 = h.length>1 ? (h.at(-1)/h[0]-1)*100 : null;
+  $('secStats').innerHTML = [
+    ['Dernier', fmt(q.p,q.dec)], ['Clôture préc.', fmt(q.prev,q.dec)],
+    ['Plus haut 1M', fmt(hi,q.dec)], ['Plus bas 1M', fmt(lo,q.dec)],
+    ['Perf. 1M', m1==null?'—':`<span class="${cls(m1)}">${sign(m1)}${fmt(m1)}%</span>`],
+    ['Statut', q.st], ['Source', `<span class="muted">${q.src}</span>`]
+  ].map(([k,v])=>`<tr><td>${k}</td><td>${v}</td></tr>`).join('');
+  if(go) show('sec');
+  if(h.length>1) requestAnimationFrame(()=> lineChart($('secChart'), h.map((_,i)=>i), h, [[0,'-1M'],[h.length-1,'Auj.']], h.at(-1)>=h[0]?'#35c98a':'#ff6b6b'));
+}
+
+// ───────── 7. NAVIGATION & RACCOURCIS ─────────
+function show(v){
+  document.querySelectorAll('.view').forEach(e=>e.classList.toggle('on', e.id==='v-'+v));
+  document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on', b.dataset.v===v));
+  if(v==='rates' && DATA) render();
+}
+$('nav').onclick = e => { const b=e.target.closest('button'); if(b) show(b.dataset.v); };
+
+document.addEventListener('click', e => {
+  const st = e.target.closest('[data-star]');
+  if(st){ const s=st.dataset.star; watch = watch.includes(s) ? watch.filter(x=>x!==s) : [...watch,s]; saveWatch(); render(); return; }
+  const tr = e.target.closest('tr[data-s]'); if(tr) openSec(tr.dataset.s);
+});
+
+$('search').addEventListener('change', e => { const s=e.target.value.trim().toUpperCase(); if(DATA && DATA.quotes[s]){ openSec(s); e.target.value=''; e.target.blur(); } });
+
+document.addEventListener('keydown', e => {
+  if(e.target.tagName==='INPUT'){ if(e.key==='Escape') e.target.blur(); return; }
+  const k = e.key.toLowerCase();
+  if(k==='/'){ e.preventDefault(); $('search').focus(); }
+  else if(k==='?'){ $('help').style.display='flex'; }
+  else if(k==='escape'){ $('help').style.display='none'; }
+  else ({m:'markets',w:'watch',t:'rates',n:'news'})[k] && show({m:'markets',w:'watch',t:'rates',n:'news'}[k]);
+});
+$('help').onclick = () => $('help').style.display='none';
+
+// Horloges
+function clocks(){
+  const t = z => new Date().toLocaleTimeString('fr-FR',{timeZone:z,hour:'2-digit',minute:'2-digit',second:'2-digit'});
+  $('c-sg').textContent=t('Asia/Singapore'); $('c-ld').textContent=t('Europe/London'); $('c-ny').textContent=t('America/New_York');
+}
+setInterval(clocks,1000); clocks();
+window.addEventListener('resize', ()=> DATA && render());
+
+show('markets'); load();
+setInterval(load, 5*60*1000);   // recharge les données toutes les 5 min
+</script>
+</body>
+</html>
