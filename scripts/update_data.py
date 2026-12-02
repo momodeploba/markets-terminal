@@ -95,7 +95,12 @@ def fetch_quotes(previous: dict) -> dict:
     for sym, (yahoo, name, group, dec) in UNIVERSE.items():
         base = {"name": name, "group": group, "dec": dec, "src": f"Yahoo Finance ({yahoo})"}
         try:
-            closes = data[yahoo]["Close"].dropna()
+            try:
+                closes = data[yahoo]["Close"].dropna()
+            except Exception:
+                closes = []
+            if len(closes) < 2:  # 2e essai : ticker par ticker (Yahoo rate parfois le lot)
+                closes = yf.Ticker(yahoo).history(period="1mo", interval="1d")["Close"].dropna()
             if len(closes) < 2:
                 raise ValueError("pas assez de données")
             last, prev = float(closes.iloc[-1]), float(closes.iloc[-2])
