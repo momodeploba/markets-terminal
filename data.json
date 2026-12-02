@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-02T20:49:07+00:00",
+ "generated_at": "2026-12-02T22:48:32+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (EURUSD=X)",
-   "p": 1.084246,
+   "p": 1.084363,
    "prev": 1.088293,
-   "chg": -0.004047,
-   "pct": -0.37,
+   "chg": -0.00393,
+   "pct": -0.36,
    "ts": "2026-12-02",
    "st": "OK",
    "h": [
@@ -35,7 +35,7 @@
     1.097213,
     1.093326,
     1.088293,
-    1.084246
+    1.084363
    ]
   },
   "USDJPY": {
@@ -43,10 +43,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (JPY=X)",
-   "p": 160.837997,
+   "p": 160.753006,
    "prev": 159.610992,
-   "chg": 1.227005,
-   "pct": 0.77,
+   "chg": 1.142014,
+   "pct": 0.72,
    "ts": "2026-12-02",
    "st": "OK",
    "h": [
@@ -72,7 +72,7 @@
     159.281006,
     159.561005,
     159.610992,
-    160.837997
+    160.753006
    ]
   },
   "GBPUSD": {
@@ -80,10 +80,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (GBPUSD=X)",
-   "p": 1.301626,
+   "p": 1.301473,
    "prev": 1.304121,
-   "chg": -0.002495,
-   "pct": -0.19,
+   "chg": -0.002648,
+   "pct": -0.2,
    "ts": "2026-12-02",
    "st": "OK",
    "h": [
@@ -109,7 +109,7 @@
     1.310736,
     1.30965,
     1.304121,
-    1.301626
+    1.301473
    ]
   },
   "AUDUSD": {
@@ -117,10 +117,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (AUDUSD=X)",
-   "p": 0.664761,
+   "p": 0.664319,
    "prev": 0.661371,
-   "chg": 0.00339,
-   "pct": 0.51,
+   "chg": 0.002948,
+   "pct": 0.45,
    "ts": "2026-12-02",
    "st": "OK",
    "h": [
@@ -146,7 +146,7 @@
     0.663596,
     0.66477,
     0.661371,
-    0.664761
+    0.664319
    ]
   },
   "USDCHF": {
@@ -154,10 +154,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CHF=X)",
-   "p": 0.84917,
+   "p": 0.84874,
    "prev": 0.84143,
-   "chg": 0.00774,
-   "pct": 0.92,
+   "chg": 0.00731,
+   "pct": 0.87,
    "ts": "2026-12-02",
    "st": "OK",
    "h": [
@@ -183,7 +183,7 @@
     0.8345,
     0.83657,
     0.84143,
-    0.84917
+    0.84874
    ]
   },
   "USDCAD": {
@@ -191,10 +191,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CAD=X)",
-   "p": 1.42332,
+   "p": 1.42346,
    "prev": 1.42812,
-   "chg": -0.0048,
-   "pct": -0.34,
+   "chg": -0.00466,
+   "pct": -0.33,
    "ts": "2026-12-02",
    "st": "OK",
    "h": [
@@ -220,7 +220,7 @@
     1.42453,
     1.42525,
     1.42812,
-    1.42332
+    1.42346
    ]
   },
   "EURJPY": {
@@ -228,10 +228,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (EURJPY=X)",
-   "p": 174.335007,
+   "p": 174.216003,
    "prev": 173.699997,
-   "chg": 0.63501,
-   "pct": 0.37,
+   "chg": 0.516006,
+   "pct": 0.3,
    "ts": "2026-12-02",
    "st": "OK",
    "h": [
@@ -257,7 +257,7 @@
     174.723999,
     174.451996,
     173.699997,
-    174.335007
+    174.216003
    ]
   },
   "DXY": {
@@ -265,9 +265,9 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (DX-Y.NYB)",
-   "p": 104.822998,
+   "p": 104.825996,
    "prev": 104.720001,
-   "chg": 0.102997,
+   "chg": 0.105995,
    "pct": 0.1,
    "ts": "2026-12-02",
    "st": "OK",
@@ -293,7 +293,7 @@
     104.010002,
     104.389999,
     104.720001,
-    104.822998
+    104.825996
    ]
   },
   "USDSGD": {
@@ -301,10 +301,10 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (SGD=X)",
-   "p": 1.29418,
+   "p": 1.29386,
    "prev": 1.2902,
-   "chg": 0.00398,
-   "pct": 0.31,
+   "chg": 0.00366,
+   "pct": 0.28,
    "ts": "2026-12-02",
    "st": "OK",
    "h": [
@@ -330,7 +330,7 @@
     1.29024,
     1.29043,
     1.2902,
-    1.29418
+    1.29386
    ]
   },
   "USDHKD": {
@@ -338,9 +338,9 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (HKD=X)",
-   "p": 7.835,
+   "p": 7.8353,
    "prev": 7.83215,
-   "chg": 0.00285,
+   "chg": 0.00315,
    "pct": 0.04,
    "ts": "2026-12-02",
    "st": "OK",
@@ -367,7 +367,7 @@
     7.83646,
     7.82744,
     7.83215,
-    7.835
+    7.8353
    ]
   },
   "USDCNH": {
@@ -384,10 +384,10 @@
    "group": "FX Asie",
    "dec": 1,
    "src": "Yahoo Finance (KRW=X)",
-   "p": 1325.890015,
+   "p": 1327.300049,
    "prev": 1323.97998,
-   "chg": 1.910034,
-   "pct": 0.14,
+   "chg": 3.320068,
+   "pct": 0.25,
    "ts": "2026-12-02",
    "st": "OK",
    "h": [
@@ -413,7 +413,7 @@
     1343.530029,
     1331.469971,
     1323.97998,
-    1325.890015
+    1327.300049
    ]
   },
   "USDINR": {
@@ -672,14 +672,13 @@
    "group": "Actions US/EU",
    "dec": 2,
    "src": "Yahoo Finance (^GSPC)",
-   "p": 7414.220215,
+   "p": 7401.259766,
    "prev": 7404.200195,
-   "chg": 10.02002,
-   "pct": 0.14,
+   "chg": -2.94043,
+   "pct": -0.04,
    "ts": "2026-12-02",
    "st": "OK",
    "h": [
-    7541.399902,
     7568.919922,
     7688.620117,
     7353.72998,
@@ -700,7 +699,7 @@
     7297.490234,
     7344.72998,
     7404.200195,
-    7414.220215
+    7401.259766
    ]
   },
   "NDX": {
@@ -708,14 +707,13 @@
    "group": "Actions US/EU",
    "dec": 2,
    "src": "Yahoo Finance (^NDX)",
-   "p": 27444.005859,
+   "p": 27367.554688,
    "prev": 27523.769531,
-   "chg": -79.763672,
-   "pct": -0.29,
+   "chg": -156.214844,
+   "pct": -0.57,
    "ts": "2026-12-02",
    "st": "OK",
    "h": [
-    27989.820312,
     28180.259766,
     28437.169922,
     26629.810547,
@@ -736,7 +734,7 @@
     26726.390625,
     27065.429688,
     27523.769531,
-    27444.005859
+    27367.554688
    ]
   },
   "SX5E": {
@@ -892,10 +890,10 @@
    "group": "Actions US/EU",
    "dec": 2,
    "src": "Yahoo Finance (^VIX)",
-   "p": 18.34,
+   "p": 18.379999,
    "prev": 19.26,
-   "chg": -0.92,
-   "pct": -4.78,
+   "chg": -0.880001,
+   "pct": -4.57,
    "ts": "2026-12-02",
    "st": "OK",
    "h": [
@@ -921,7 +919,7 @@
     23.809999,
     21.959999,
     19.26,
-    18.34
+    18.379999
    ]
   },
   "US3M": {
@@ -1073,10 +1071,10 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (GC=F)",
-   "p": 3693.899902,
+   "p": 3686.100098,
    "prev": 3627.699951,
-   "chg": 66.199951,
-   "pct": 1.82,
+   "chg": 58.400146,
+   "pct": 1.61,
    "ts": "2026-12-02",
    "st": "OK",
    "h": [
@@ -1101,7 +1099,7 @@
     3639.600098,
     3665.800049,
     3627.699951,
-    3693.899902
+    3686.100098
    ]
   },
   "BRENT": {
@@ -1109,10 +1107,10 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (BZ=F)",
-   "p": 92.489998,
+   "p": 93.010002,
    "prev": 94.790001,
-   "chg": -2.300003,
-   "pct": -2.43,
+   "chg": -1.779999,
+   "pct": -1.88,
    "ts": "2026-12-02",
    "st": "OK",
    "h": [
@@ -1137,7 +1135,7 @@
     95.440002,
     95.660004,
     94.790001,
-    92.489998
+    93.010002
    ]
   },
   "WTI": {
@@ -1145,10 +1143,10 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (CL=F)",
-   "p": 87.040001,
+   "p": 87.440002,
    "prev": 86.410004,
-   "chg": 0.629997,
-   "pct": 0.73,
+   "chg": 1.029999,
+   "pct": 1.19,
    "ts": "2026-12-02",
    "st": "OK",
    "h": [
@@ -1173,7 +1171,7 @@
     83.080002,
     82.400002,
     86.410004,
-    87.040001
+    87.440002
    ]
   },
   "HG": {
@@ -1181,10 +1179,10 @@
    "group": "Commos & Crypto",
    "dec": 3,
    "src": "Yahoo Finance (HG=F)",
-   "p": 5.668,
+   "p": 5.659,
    "prev": 5.504,
-   "chg": 0.164,
-   "pct": 2.98,
+   "chg": 0.155,
+   "pct": 2.82,
    "ts": "2026-12-02",
    "st": "OK",
    "h": [
@@ -1209,7 +1207,7 @@
     5.517,
     5.462,
     5.504,
-    5.668
+    5.659
    ]
   },
   "BTC": {
@@ -1217,10 +1215,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 59602.710938,
+   "p": 59167.410156,
    "prev": 59621.582031,
-   "chg": -18.871094,
-   "pct": -0.03,
+   "chg": -454.171875,
+   "pct": -0.76,
    "ts": "2026-12-02",
    "st": "OK",
    "h": [
@@ -1254,7 +1252,7 @@
     59959.484375,
     59535.660156,
     59621.582031,
-    59602.710938
+    59167.410156
    ]
   }
  },
@@ -1278,10 +1276,28 @@
  ],
  "news": [
   {
+   "title": "Decision on Rosebank oil field likely to be pushed into next year",
+   "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2026-12-02T22:37:03+00:00"
+  },
+  {
    "title": "Anthropic gives the encryption industry a scare. What investors need to know",
    "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
    "src": "CNBC Markets",
-   "ts": "2026-12-02T19:35:11+00:00"
+   "ts": "2026-12-02T22:36:39+00:00"
+  },
+  {
+   "title": "Government confirm 'historic' £1.7bn rail fleet deal",
+   "url": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2026-12-02T22:00:36+00:00"
+  },
+  {
+   "title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
+   "url": "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2026-12-02T21:35:09+00:00"
   },
   {
    "title": "L’Elysée promeut une « équipe d’Europe » de l’IA industrielle, face à la domination sino-américaine",
@@ -1294,12 +1310,6 @@
    "url": "https://www.lemonde.fr/societe/article/2026/12/02/en-france-la-duree-des-arrets-maladie-a-augmente-plus-fortement-qu-ailleurs-selon-l-ocde_6817591_3224.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-02T17:35:02+00:00"
-  },
-  {
-   "title": "Decision on Rosebank oil field likely to be pushed into next year",
-   "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-02T17:11:36+00:00"
   },
   {
    "title": "Les dépenses fiscales pour l’agriculture doivent être mieux orientées, estime un rapport remis au premier ministre",
@@ -1422,12 +1432,6 @@
    "ts": "2026-12-02T00:09:36+00:00"
   },
   {
-   "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
-   "url": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-01T22:23:25+00:00"
-  },
-  {
    "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
    "url": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
    "src": "CNBC Markets",
@@ -1450,12 +1454,6 @@
    "url": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html",
    "src": "CNBC Markets",
    "ts": "2026-12-01T13:19:09+00:00"
-  },
-  {
-   "title": "How Nvidia became a money-making machine worth trillions",
-   "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-01T10:22:28+00:00"
   },
   {
    "title": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings",
