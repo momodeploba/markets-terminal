@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T22:39:54+00:00",
+ "generated_at": "2026-12-04T23:40:51+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -191,10 +191,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CAD=X)",
-   "p": 1.4231,
+   "p": 1.4234,
    "prev": 1.42324,
-   "chg": -0.00014,
-   "pct": -0.01,
+   "chg": 0.00016,
+   "pct": 0.01,
    "ts": "2026-12-04",
    "st": "OK",
    "h": [
@@ -220,7 +220,7 @@
     1.42812,
     1.42731,
     1.42324,
-    1.4231
+    1.4234
    ]
   },
   "EURJPY": {
@@ -743,11 +743,11 @@
    "group": "Actions US/EU",
    "dec": 2,
    "src": "Yahoo Finance (^STOXX50E)",
-   "p": 6201.540039,
-   "prev": 6221.009766,
-   "chg": -19.469727,
-   "pct": -0.31,
-   "ts": "2026-12-04",
+   "p": 6221.009766,
+   "prev": 6210.589844,
+   "chg": 10.419922,
+   "pct": 0.17,
+   "ts": "2026-12-03",
    "st": "OK",
    "h": [
     6265.709961,
@@ -771,8 +771,7 @@
     6092.089844,
     6137.359863,
     6210.589844,
-    6221.009766,
-    6201.540039
+    6221.009766
    ]
   },
   "CAC": {
@@ -780,11 +779,11 @@
    "group": "Actions US/EU",
    "dec": 2,
    "src": "Yahoo Finance (^FCHI)",
-   "p": 8347.400391,
-   "prev": 8365.589844,
-   "chg": -18.189453,
-   "pct": -0.22,
-   "ts": "2026-12-04",
+   "p": 8365.589844,
+   "prev": 8359.089844,
+   "chg": 6.5,
+   "pct": 0.08,
+   "ts": "2026-12-03",
    "st": "OK",
    "h": [
     8177.890137,
@@ -808,8 +807,7 @@
     8150.109863,
     8217.69043,
     8359.089844,
-    8365.589844,
-    8347.400391
+    8365.589844
    ]
   },
   "DAX": {
@@ -817,11 +815,11 @@
    "group": "Actions US/EU",
    "dec": 2,
    "src": "Yahoo Finance (^GDAXI)",
-   "p": 25917.050781,
-   "prev": 25812.679688,
-   "chg": 104.371094,
-   "pct": 0.4,
-   "ts": "2026-12-04",
+   "p": 25812.679688,
+   "prev": 25801.240234,
+   "chg": 11.439453,
+   "pct": 0.04,
+   "ts": "2026-12-03",
    "st": "OK",
    "h": [
     26437.669922,
@@ -845,8 +843,7 @@
     25373.679688,
     25558.800781,
     25801.240234,
-    25812.679688,
-    25917.050781
+    25812.679688
    ]
   },
   "UKX": {
@@ -1216,10 +1213,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 47679.28125,
+   "p": 45624.160156,
    "prev": 52760.890625,
-   "chg": -5081.609375,
-   "pct": -9.63,
+   "chg": -7136.730469,
+   "pct": -13.53,
    "ts": "2026-12-04",
    "st": "OK",
    "h": [
@@ -1253,7 +1250,7 @@
     59621.582031,
     58867.992188,
     52760.890625,
-    47679.28125
+    45624.160156
    ]
   }
  },
@@ -1276,6 +1273,12 @@
   }
  ],
  "news": [
+  {
+   "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+   "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+   "src": "CNBC Markets",
+   "ts": "2026-12-04T22:49:18+00:00"
+  },
   {
    "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
    "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
@@ -1305,12 +1308,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
    "ts": "2026-12-04T20:51:29+00:00"
-  },
-  {
-   "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-   "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-   "src": "CNBC Markets",
-   "ts": "2026-12-04T20:45:30+00:00"
   },
   {
    "title": "Options bulls flock to overlooked cybersecurity ETFs as tech stocks suffer",
