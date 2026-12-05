@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T08:26:14+00:00",
+ "generated_at": "2026-12-05T09:27:09+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1222,10 +1222,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 44864.75,
+   "p": 44622.441406,
    "prev": 45358.289062,
-   "chg": -493.539062,
-   "pct": -1.09,
+   "chg": -735.847656,
+   "pct": -1.62,
    "ts": "2026-12-05",
    "st": "OK",
    "h": [
@@ -1259,7 +1259,7 @@
     58867.992188,
     52760.890625,
     45358.289062,
-    44864.75
+    44622.441406
    ]
   }
  },
@@ -1283,10 +1283,16 @@
  ],
  "news": [
   {
+   "title": "Patrick Artus : « C’est une double crise financière qu’il faut aujourd’hui redouter dans les pays de l’OCDE »",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/05/patrick-artus-c-est-une-double-crise-financiere-qu-il-faut-aujourd-hui-redouter-dans-les-pays-de-l-ocde_6818537_3232.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-05T09:15:06+00:00"
+  },
+  {
    "title": "« Butter tourism » : comment le beurre français est devenu le plaisir gourmet que les touristes s’arrachent",
    "url": "https://www.lemonde.fr/m-perso/article/2026/12/05/butter-tourism-comment-le-beurre-francais-est-devenu-le-plaisir-gourmet-que-les-touristes-s-arrachent_6818511_4497916.html",
    "src": "Le Monde Éco",
-   "ts": "2026-12-05T05:00:45+00:00"
+   "ts": "2026-12-05T05:00:43+00:00"
   },
   {
    "title": "Faut-il assurer ses achats de smartphone ou d’électroménager ?",
@@ -1407,12 +1413,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/04/la-planete-finance-bousculee-par-les-cyberattaques-dopees-a-l-ia-c-est-une-course-contre-la-montre-entre-les-banques-et-leurs-attaquants_6818252_3234.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-04T14:13:21+00:00"
-  },
-  {
-   "title": "Climat : l’agence maritime de l’ONU repousse son projet mondial de décarbonation du secteur maritime",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/04/climat-l-agence-maritime-de-l-onu-repousse-son-projet-mondial-de-decarbonation-du-secteur-maritime_6818251_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-04T14:07:09+00:00"
   },
   {
    "title": "Wall Street to launch all-night share trading",
