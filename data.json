@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T00:45:58+00:00",
+ "generated_at": "2026-12-05T02:30:44+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -462,11 +462,11 @@
    "group": "Actions Asie",
    "dec": 2,
    "src": "Yahoo Finance (^STI)",
-   "p": 5014.839844,
-   "prev": 4972.75,
-   "chg": 42.089844,
-   "pct": 0.85,
-   "ts": "2026-12-03",
+   "p": 5008.410156,
+   "prev": 5014.839844,
+   "chg": -6.429688,
+   "pct": -0.13,
+   "ts": "2026-12-04",
    "st": "OK",
    "h": [
     5268.629883,
@@ -489,7 +489,8 @@
     4988.560059,
     4998.689941,
     4972.75,
-    5014.839844
+    5014.839844,
+    5008.410156
    ]
   },
   "HSI": {
@@ -497,11 +498,11 @@
    "group": "Actions Asie",
    "dec": 2,
    "src": "Yahoo Finance (^HSI)",
-   "p": 22536.619141,
-   "prev": 22663.349609,
-   "chg": -126.730469,
-   "pct": -0.56,
-   "ts": "2026-12-03",
+   "p": 22272.519531,
+   "prev": 22536.619141,
+   "chg": -264.099609,
+   "pct": -1.17,
+   "ts": "2026-12-04",
    "st": "OK",
    "h": [
     23919.5,
@@ -525,7 +526,8 @@
     22902.429688,
     22800.890625,
     22663.349609,
-    22536.619141
+    22536.619141,
+    22272.519531
    ]
   },
   "N225": {
@@ -533,11 +535,11 @@
    "group": "Actions Asie",
    "dec": 2,
    "src": "Yahoo Finance (^N225)",
-   "p": 61609.898438,
-   "prev": 60632.730469,
-   "chg": 977.167969,
-   "pct": 1.61,
-   "ts": "2026-12-03",
+   "p": 59944.730469,
+   "prev": 61609.898438,
+   "chg": -1665.167969,
+   "pct": -2.7,
+   "ts": "2026-12-04",
    "st": "OK",
    "h": [
     62188.628906,
@@ -560,7 +562,8 @@
     60070.75,
     60355.851562,
     60632.730469,
-    61609.898438
+    61609.898438,
+    59944.730469
    ]
   },
   "SHCOMP": {
@@ -568,11 +571,11 @@
    "group": "Actions Asie",
    "dec": 2,
    "src": "Yahoo Finance (000001.SS)",
-   "p": 3664.020996,
-   "prev": 3667.754883,
-   "chg": -3.733887,
-   "pct": -0.1,
-   "ts": "2026-12-03",
+   "p": 3618.688965,
+   "prev": 3664.020996,
+   "chg": -45.332031,
+   "pct": -1.24,
+   "ts": "2026-12-04",
    "st": "OK",
    "h": [
     3686.173096,
@@ -596,7 +599,8 @@
     3674.491943,
     3653.221924,
     3667.754883,
-    3664.020996
+    3664.020996,
+    3618.688965
    ]
   },
   "KOSPI": {
@@ -604,11 +608,11 @@
    "group": "Actions Asie",
    "dec": 2,
    "src": "Yahoo Finance (^KS11)",
-   "p": 5518.27002,
-   "prev": 5348.859863,
-   "chg": 169.410156,
-   "pct": 3.17,
-   "ts": "2026-12-03",
+   "p": 5241.549805,
+   "prev": 5518.27002,
+   "chg": -276.720215,
+   "pct": -5.01,
+   "ts": "2026-12-04",
    "st": "OK",
    "h": [
     5683.799805,
@@ -632,7 +636,8 @@
     5221.169922,
     5284.580078,
     5348.859863,
-    5518.27002
+    5518.27002,
+    5241.549805
    ]
   },
   "AS51": {
@@ -747,11 +752,11 @@
    "group": "Actions US/EU",
    "dec": 2,
    "src": "Yahoo Finance (^STOXX50E)",
-   "p": 6221.009766,
-   "prev": 6210.589844,
-   "chg": 10.419922,
-   "pct": 0.17,
-   "ts": "2026-12-03",
+   "p": 6201.540039,
+   "prev": 6221.009766,
+   "chg": -19.469727,
+   "pct": -0.31,
+   "ts": "2026-12-04",
    "st": "OK",
    "h": [
     6265.709961,
@@ -775,7 +780,8 @@
     6092.089844,
     6137.359863,
     6210.589844,
-    6221.009766
+    6221.009766,
+    6201.540039
    ]
   },
   "CAC": {
@@ -783,11 +789,11 @@
    "group": "Actions US/EU",
    "dec": 2,
    "src": "Yahoo Finance (^FCHI)",
-   "p": 8365.589844,
-   "prev": 8359.089844,
-   "chg": 6.5,
-   "pct": 0.08,
-   "ts": "2026-12-03",
+   "p": 8347.400391,
+   "prev": 8365.589844,
+   "chg": -18.189453,
+   "pct": -0.22,
+   "ts": "2026-12-04",
    "st": "OK",
    "h": [
     8177.890137,
@@ -811,7 +817,8 @@
     8150.109863,
     8217.69043,
     8359.089844,
-    8365.589844
+    8365.589844,
+    8347.400391
    ]
   },
   "DAX": {
@@ -819,11 +826,11 @@
    "group": "Actions US/EU",
    "dec": 2,
    "src": "Yahoo Finance (^GDAXI)",
-   "p": 25812.679688,
-   "prev": 25801.240234,
-   "chg": 11.439453,
-   "pct": 0.04,
-   "ts": "2026-12-03",
+   "p": 25917.050781,
+   "prev": 25812.679688,
+   "chg": 104.371094,
+   "pct": 0.4,
+   "ts": "2026-12-04",
    "st": "OK",
    "h": [
     26437.669922,
@@ -847,7 +854,8 @@
     25373.679688,
     25558.800781,
     25801.240234,
-    25812.679688
+    25812.679688,
+    25917.050781
    ]
   },
   "UKX": {
@@ -855,11 +863,11 @@
    "group": "Actions US/EU",
    "dec": 2,
    "src": "Yahoo Finance (^FTSE)",
-   "p": 10926.5,
-   "prev": 10924.099609,
-   "chg": 2.400391,
-   "pct": 0.02,
-   "ts": "2026-12-03",
+   "p": 10976.299805,
+   "prev": 10926.5,
+   "chg": 49.799805,
+   "pct": 0.46,
+   "ts": "2026-12-04",
    "st": "OK",
    "h": [
     10829.200195,
@@ -883,7 +891,8 @@
     10695.200195,
     10785.400391,
     10924.099609,
-    10926.5
+    10926.5,
+    10976.299805
    ]
   },
   "VIX": {
@@ -1216,10 +1225,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 44368.300781,
+   "p": 43883.421875,
    "prev": 52760.890625,
-   "chg": -8392.589844,
-   "pct": -15.91,
+   "chg": -8877.46875,
+   "pct": -16.83,
    "ts": "2026-12-05",
    "st": "OK",
    "h": [
@@ -1252,7 +1261,7 @@
     59621.582031,
     58867.992188,
     52760.890625,
-    44368.300781
+    43883.421875
    ]
   }
  },
@@ -1275,6 +1284,18 @@
   }
  ],
  "news": [
+  {
+   "title": "The biggest revelations of Jensen Huang's week in Washington",
+   "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2026-12-05T02:08:26+00:00"
+  },
+  {
+   "title": "Affaire Nvidia : le groupe reconnaît des « faiblesses importantes » dans ses contrôles internes ; Donald Trump continue de soutenir Jensen Huang",
+   "url": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-05T00:42:11+00:00"
+  },
   {
    "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
    "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
@@ -1342,7 +1363,7 @@
    "ts": "2026-12-04T18:00:13+00:00"
   },
   {
-   "title": "« Nous ferons le ménage dans le corps préfectoral » : tensions entre LFI et les préfets après l’interdiction d’une conférence du député Raphaël Arnault",
+   "title": "Tensions entre LFI et les préfets après les menaces d’un député de « faire le ménage dans le corps préfectoral »",
    "url": "https://www.lemonde.fr/politique/article/2026/12/04/nous-ferons-le-menage-dans-le-corps-prefectoral-tensions-entre-lfi-et-les-prefets-apres-l-interdiction-d-une-conference-du-depute-raphael-arnault_6818290_823448.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-04T18:00:03+00:00"
@@ -1408,12 +1429,6 @@
    "ts": "2026-12-04T12:17:21+00:00"
   },
   {
-   "title": "En Chine, le numérique règne sur le marché des produits de beauté, entre live streaming et influenceurs aux 100 millions d’adeptes",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/04/en-chine-le-numerique-regne-sur-le-marche-des-produits-de-beaute-entre-live-streaming-et-influenceurs-aux-100-millions-d-adeptes_6818230_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-04T12:00:07+00:00"
-  },
-  {
    "title": "Bitcoin hits two-year low over AI encryption fears",
    "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
@@ -1436,12 +1451,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
    "ts": "2026-12-04T00:09:49+00:00"
-  },
-  {
-   "title": "The biggest revelations of Jensen Huang's week in Washington",
-   "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-03T22:51:27+00:00"
   },
   {
    "title": "Buffett's best advice for most individual investors",
