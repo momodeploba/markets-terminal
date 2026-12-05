@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T09:27:09+00:00",
+ "generated_at": "2026-12-05T10:30:02+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1222,10 +1222,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 44622.441406,
+   "p": 43611.0,
    "prev": 45358.289062,
-   "chg": -735.847656,
-   "pct": -1.62,
+   "chg": -1747.289062,
+   "pct": -3.85,
    "ts": "2026-12-05",
    "st": "OK",
    "h": [
@@ -1259,7 +1259,7 @@
     58867.992188,
     52760.890625,
     45358.289062,
-    44622.441406
+    43611.0
    ]
   }
  },
@@ -1282,6 +1282,12 @@
   }
  ],
  "news": [
+  {
+   "title": "Le tour du monde en avion privé, un tourisme très polluant pour voyageurs très riches",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/05/le-tour-du-monde-en-avion-prive-un-tourisme-tres-polluant-pour-voyageurs-tres-riches_6818546_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-05T10:15:06+00:00"
+  },
   {
    "title": "Patrick Artus : « C’est une double crise financière qu’il faut aujourd’hui redouter dans les pays de l’OCDE »",
    "url": "https://www.lemonde.fr/idees/article/2026/12/05/patrick-artus-c-est-une-double-crise-financiere-qu-il-faut-aujourd-hui-redouter-dans-les-pays-de-l-ocde_6818537_3232.html",
@@ -1407,12 +1413,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
    "ts": "2026-12-04T14:59:42+00:00"
-  },
-  {
-   "title": "La planète finance bousculée par les cyberattaques dopées à l’IA : « C’est une course contre la montre entre les banques et leurs attaquants »",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/04/la-planete-finance-bousculee-par-les-cyberattaques-dopees-a-l-ia-c-est-une-course-contre-la-montre-entre-les-banques-et-leurs-attaquants_6818252_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-04T14:13:21+00:00"
   },
   {
    "title": "Wall Street to launch all-night share trading",
