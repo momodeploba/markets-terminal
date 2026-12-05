@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T17:32:08+00:00",
+ "generated_at": "2026-12-05T18:29:48+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1223,10 +1223,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 44188.039062,
+   "p": 43980.53125,
    "prev": 45358.289062,
-   "chg": -1170.25,
-   "pct": -2.58,
+   "chg": -1377.757812,
+   "pct": -3.04,
    "ts": "2026-12-05",
    "st": "OK",
    "h": [
@@ -1260,7 +1260,7 @@
     58867.992188,
     52760.890625,
     45358.289062,
-    44188.039062
+    43980.53125
    ]
   }
  },
@@ -1283,6 +1283,12 @@
   }
  ],
  "news": [
+  {
+   "title": "Avec « Monsieur et les siens », la journaliste Emilie Lanez plonge dans les secrets de la famille Arnault",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/05/avec-monsieur-et-les-siens-la-journaliste-emilie-lanez-plonge-dans-les-secrets-de-la-famille-arnault_6818583_3232.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-05T18:00:11+00:00"
+  },
   {
    "title": "« Plus rien qui rentre, plus rien qui sort » : la grève des marins remorqueurs français reconduite dans les principaux ports",
    "url": "https://www.lemonde.fr/economie-francaise/article/2026/12/05/plus-rien-qui-rentre-plus-rien-qui-sort-la-greve-des-marins-remorqueurs-francais-reconduite-dans-les-principaux-ports_6818580_1656968.html",
@@ -1402,12 +1408,6 @@
    "url": "https://www.lemonde.fr/politique/article/2026/12/04/nous-ferons-le-menage-dans-le-corps-prefectoral-tensions-entre-lfi-et-les-prefets-apres-l-interdiction-d-une-conference-du-depute-raphael-arnault_6818290_823448.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-04T18:00:03+00:00"
-  },
-  {
-   "title": "Christine Lagarde élue à la tête du Forum économique mondial de Davos",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/04/christine-lagarde-elue-a-la-tete-du-forum-economique-mondial-de-davos_6818287_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-04T17:42:04+00:00"
   },
   {
    "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
