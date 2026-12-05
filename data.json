@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T16:33:33+00:00",
+ "generated_at": "2026-12-05T17:32:08+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1223,10 +1223,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 42186.691406,
+   "p": 44188.039062,
    "prev": 45358.289062,
-   "chg": -3171.597656,
-   "pct": -6.99,
+   "chg": -1170.25,
+   "pct": -2.58,
    "ts": "2026-12-05",
    "st": "OK",
    "h": [
@@ -1260,7 +1260,7 @@
     58867.992188,
     52760.890625,
     45358.289062,
-    42186.691406
+    44188.039062
    ]
   }
  },
@@ -1283,6 +1283,12 @@
   }
  ],
  "news": [
+  {
+   "title": "« Plus rien qui rentre, plus rien qui sort » : la grève des marins remorqueurs français reconduite dans les principaux ports",
+   "url": "https://www.lemonde.fr/economie-francaise/article/2026/12/05/plus-rien-qui-rentre-plus-rien-qui-sort-la-greve-des-marins-remorqueurs-francais-reconduite-dans-les-principaux-ports_6818580_1656968.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-05T17:10:42+00:00"
+  },
   {
    "title": "Data centers : dans l’Essonne, les millions d’euros de l’opérateur Data4 pour faire accepter ses centres de données",
    "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/05/dans-l-essonne-les-millions-d-euros-de-l-operateur-data4-pour-faire-accepter-ses-data-centers_6818553_4355770.html",
@@ -1402,12 +1408,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/04/christine-lagarde-elue-a-la-tete-du-forum-economique-mondial-de-davos_6818287_3234.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-04T17:42:04+00:00"
-  },
-  {
-   "title": "En « colère », les pompiers professionnels manifestent devant les préfectures",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/04/en-colere-les-pompiers-professionnels-manifestent-devant-les-prefectures_6818261_3224.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-04T15:37:11+00:00"
   },
   {
    "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
