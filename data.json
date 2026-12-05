@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T04:45:35+00:00",
+ "generated_at": "2026-12-05T05:57:32+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -267,14 +267,13 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (DX-Y.NYB)",
-   "p": 104.945,
+   "p": 104.900002,
    "prev": 105.040001,
-   "chg": -0.095001,
-   "pct": -0.09,
+   "chg": -0.139999,
+   "pct": -0.13,
    "ts": "2026-12-04",
    "st": "OK",
    "h": [
-    101.510002,
     101.550003,
     102.300003,
     101.650002,
@@ -295,7 +294,7 @@
     104.720001,
     104.839996,
     105.040001,
-    104.945
+    104.900002
    ]
   },
   "USDSGD": {
@@ -719,9 +718,9 @@
    "group": "Actions US/EU",
    "dec": 2,
    "src": "Yahoo Finance (^NDX)",
-   "p": 26895.386719,
+   "p": 26895.390625,
    "prev": 27610.990234,
-   "chg": -715.603516,
+   "chg": -715.599609,
    "pct": -2.59,
    "ts": "2026-12-04",
    "st": "OK",
@@ -746,7 +745,7 @@
     27523.769531,
     27367.560547,
     27610.990234,
-    26895.386719
+    26895.390625
    ]
   },
   "SX5E": {
@@ -1090,7 +1089,6 @@
    "ts": "2026-12-04",
    "st": "OK",
    "h": [
-    4073.0,
     4113.5,
     4074.899902,
     4114.5,
@@ -1119,14 +1117,13 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (BZ=F)",
-   "p": 91.440002,
+   "p": 91.629997,
    "prev": 92.940002,
-   "chg": -1.5,
-   "pct": -1.61,
+   "chg": -1.310005,
+   "pct": -1.41,
    "ts": "2026-12-04",
    "st": "OK",
    "h": [
-    94.620003,
     98.290001,
     98.32,
     92.57,
@@ -1147,7 +1144,7 @@
     94.790001,
     95.330002,
     92.940002,
-    91.440002
+    91.629997
    ]
   },
   "WTI": {
@@ -1155,14 +1152,13 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (CL=F)",
-   "p": 83.07,
+   "p": 83.150002,
    "prev": 84.360001,
-   "chg": -1.290001,
-   "pct": -1.53,
+   "chg": -1.209999,
+   "pct": -1.43,
    "ts": "2026-12-04",
    "st": "OK",
    "h": [
-    88.120003,
     90.519997,
     90.830002,
     86.849998,
@@ -1183,7 +1179,7 @@
     86.410004,
     86.989998,
     84.360001,
-    83.07
+    83.150002
    ]
   },
   "HG": {
@@ -1191,14 +1187,13 @@
    "group": "Commos & Crypto",
    "dec": 3,
    "src": "Yahoo Finance (HG=F)",
-   "p": 5.6555,
+   "p": 5.578,
    "prev": 5.618,
-   "chg": 0.0375,
-   "pct": 0.67,
+   "chg": -0.04,
+   "pct": -0.71,
    "ts": "2026-12-04",
    "st": "OK",
    "h": [
-    6.403,
     6.249,
     6.218,
     6.3285,
@@ -1219,7 +1214,7 @@
     5.504,
     5.589,
     5.618,
-    5.6555
+    5.578
    ]
   },
   "BTC": {
@@ -1227,10 +1222,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 44510.898438,
+   "p": 44213.199219,
    "prev": 52760.890625,
-   "chg": -8249.992188,
-   "pct": -15.64,
+   "chg": -8547.691406,
+   "pct": -16.2,
    "ts": "2026-12-05",
    "st": "OK",
    "h": [
@@ -1263,7 +1258,7 @@
     59621.582031,
     58867.992188,
     52760.890625,
-    44510.898438
+    44213.199219
    ]
   }
  },
@@ -1286,6 +1281,18 @@
   }
  ],
  "news": [
+  {
+   "title": "« Butter tourism » : comment le beurre français est devenu le plaisir gourmet que les touristes s’arrachent",
+   "url": "https://www.lemonde.fr/m-perso/article/2026/12/05/butter-tourism-comment-le-beurre-francais-est-devenu-le-plaisir-gourmet-que-les-touristes-s-arrachent_6818511_4497916.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-05T05:00:45+00:00"
+  },
+  {
+   "title": "Faut-il assurer ses achats de smartphone ou d’électroménager ?",
+   "url": "https://www.lemonde.fr/argent/article/2026/12/05/faut-il-assurer-ses-achats-de-smartphone-ou-d-electromenager_6818507_1657007.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-05T05:00:25+00:00"
+  },
   {
    "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
    "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
@@ -1411,18 +1418,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
    "ts": "2026-12-04T13:26:00+00:00"
-  },
-  {
-   "title": "La Suède confrontée à une nouvelle envolée des prix de l’électricité",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/04/la-suede-confrontee-a-une-nouvelle-envolee-des-prix-de-l-electricite_6818240_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-04T13:00:01+00:00"
-  },
-  {
-   "title": "Le BHV Marais, fermé depuis le 9 novembre, rouvrira samedi",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/04/le-bhv-marais-ferme-depuis-le-9-novembre-rouvrira-samedi_6818234_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-04T12:42:31+00:00"
   },
   {
    "title": "OECD upgrades UK growth outlook but  says inflation risks remain",
