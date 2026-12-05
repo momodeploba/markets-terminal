@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T11:29:59+00:00",
+ "generated_at": "2026-12-05T12:31:41+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1222,10 +1222,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 43887.210938,
+   "p": 41851.640625,
    "prev": 45358.289062,
-   "chg": -1471.078125,
-   "pct": -3.24,
+   "chg": -3506.648438,
+   "pct": -7.73,
    "ts": "2026-12-05",
    "st": "OK",
    "h": [
@@ -1259,7 +1259,7 @@
     58867.992188,
     52760.890625,
     45358.289062,
-    43887.210938
+    41851.640625
    ]
   }
  },
@@ -1282,6 +1282,12 @@
   }
  ],
  "news": [
+  {
+   "title": "Dans l’Essonne, les millions d’euros de l’opérateur Data4 pour faire accepter ses data centers",
+   "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/05/dans-l-essonne-les-millions-d-euros-de-l-operateur-data4-pour-faire-accepter-ses-data-centers_6818553_4355770.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-05T12:00:05+00:00"
+  },
   {
    "title": "Le tour du monde en avion privé, un tourisme très polluant pour voyageurs très riches",
    "url": "https://www.lemonde.fr/economie/article/2026/12/05/le-tour-du-monde-en-avion-prive-un-tourisme-tres-polluant-pour-voyageurs-tres-riches_6818546_3234.html",
@@ -1401,12 +1407,6 @@
    "url": "https://www.lemonde.fr/societe/article/2026/12/04/en-colere-les-pompiers-professionnels-manifestent-devant-les-prefectures_6818261_3224.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-04T15:37:11+00:00"
-  },
-  {
-   "title": "Les « entreprises de l’arrière » profitent de la montée en cadence de l’industrie de la défense",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/04/les-entreprises-de-l-arriere-profitent-de-la-montee-en-cadence-de-l-industrie-de-la-defense_6818258_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-04T15:00:05+00:00"
   },
   {
    "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
