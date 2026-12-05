@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T13:54:20+00:00",
+ "generated_at": "2026-12-05T14:47:24+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -230,11 +230,11 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (EURJPY=X)",
-   "p": 174.016998,
-   "prev": 174.149002,
-   "chg": -0.132004,
-   "pct": -0.08,
-   "ts": "2026-12-04",
+   "p": 173.25,
+   "prev": 174.016998,
+   "chg": -0.766998,
+   "pct": -0.44,
+   "ts": "2026-12-05",
    "st": "OK",
    "h": [
     177.595001,
@@ -259,7 +259,8 @@
     173.699997,
     174.498993,
     174.149002,
-    174.016998
+    174.016998,
+    173.25
    ]
   },
   "DXY": {
@@ -1222,10 +1223,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 42268.78125,
+   "p": 42645.148438,
    "prev": 45358.289062,
-   "chg": -3089.507812,
-   "pct": -6.81,
+   "chg": -2713.140625,
+   "pct": -5.98,
    "ts": "2026-12-05",
    "st": "OK",
    "h": [
@@ -1259,7 +1260,7 @@
     58867.992188,
     52760.890625,
     45358.289062,
-    42268.78125
+    42645.148438
    ]
   }
  },
@@ -1283,10 +1284,10 @@
  ],
  "news": [
   {
-   "title": "Dans l’Essonne, les millions d’euros de l’opérateur Data4 pour faire accepter ses data centers",
+   "title": "Data centers : dans l’Essonne, les millions d’euros de l’opérateur Data4 pour faire accepter ses centres de données",
    "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/05/dans-l-essonne-les-millions-d-euros-de-l-operateur-data4-pour-faire-accepter-ses-data-centers_6818553_4355770.html",
    "src": "Le Monde Éco",
-   "ts": "2026-12-05T12:00:05+00:00"
+   "ts": "2026-12-05T12:00:03+00:00"
   },
   {
    "title": "Le tour du monde en avion privé, un tourisme très polluant pour voyageurs très riches",
@@ -1298,7 +1299,7 @@
    "title": "Patrick Artus : « C’est une double crise financière qu’il faut aujourd’hui redouter dans les pays de l’OCDE »",
    "url": "https://www.lemonde.fr/idees/article/2026/12/05/patrick-artus-c-est-une-double-crise-financiere-qu-il-faut-aujourd-hui-redouter-dans-les-pays-de-l-ocde_6818537_3232.html",
    "src": "Le Monde Éco",
-   "ts": "2026-12-05T09:15:06+00:00"
+   "ts": "2026-12-05T09:15:04+00:00"
   },
   {
    "title": "« Butter tourism » : comment le beurre français est devenu le plaisir gourmet que les touristes s’arrachent",
