@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T18:29:48+00:00",
+ "generated_at": "2026-12-05T19:33:32+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1223,10 +1223,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 43980.53125,
+   "p": 43373.320312,
    "prev": 45358.289062,
-   "chg": -1377.757812,
-   "pct": -3.04,
+   "chg": -1984.96875,
+   "pct": -4.38,
    "ts": "2026-12-05",
    "st": "OK",
    "h": [
@@ -1260,7 +1260,7 @@
     58867.992188,
     52760.890625,
     45358.289062,
-    43980.53125
+    43373.320312
    ]
   }
  },
@@ -1283,6 +1283,12 @@
   }
  ],
  "news": [
+  {
+   "title": "Le retour en force des discours climatosceptiques fragilise les métiers du développement durable : « Les entreprises qui n’étaient pas gagnées à la cause ont vite retourné leur veste »",
+   "url": "https://www.lemonde.fr/vie-au-travail/article/2026/12/05/le-retour-en-force-des-discours-climatosceptiques-fragilise-les-metiers-du-developpement-durable-les-entreprises-qui-n-etaient-pas-gagnees-a-la-cause-ont-vite-retourne-leur-veste_6818587_6768900.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-05T18:30:10+00:00"
+  },
   {
    "title": "Avec « Monsieur et les siens », la journaliste Emilie Lanez plonge dans les secrets de la famille Arnault",
    "url": "https://www.lemonde.fr/idees/article/2026/12/05/avec-monsieur-et-les-siens-la-journaliste-emilie-lanez-plonge-dans-les-secrets-de-la-famille-arnault_6818583_3232.html",
@@ -1402,12 +1408,6 @@
    "url": "https://www.lemonde.fr/idees/article/2026/12/04/mettre-a-bas-le-clientelisme-francais-et-augmenter-les-salaires-de-10-le-big-bang-de-l-economiste-david-spector-dans-le-choc-liberal-egalitaire_6818291_3232.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-04T18:00:13+00:00"
-  },
-  {
-   "title": "Tensions entre LFI et les préfets après les menaces d’un député de « faire le ménage dans le corps préfectoral »",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/04/nous-ferons-le-menage-dans-le-corps-prefectoral-tensions-entre-lfi-et-les-prefets-apres-l-interdiction-d-une-conference-du-depute-raphael-arnault_6818290_823448.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-04T18:00:03+00:00"
   },
   {
    "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
