@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T02:30:44+00:00",
+ "generated_at": "2026-12-05T03:44:44+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -267,10 +267,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (DX-Y.NYB)",
-   "p": 104.945,
+   "p": 104.898003,
    "prev": 105.040001,
-   "chg": -0.095001,
-   "pct": -0.09,
+   "chg": -0.141998,
+   "pct": -0.14,
    "ts": "2026-12-04",
    "st": "OK",
    "h": [
@@ -295,7 +295,7 @@
     104.720001,
     104.839996,
     105.040001,
-    104.945
+    104.898003
    ]
   },
   "USDSGD": {
@@ -388,11 +388,11 @@
    "group": "FX Asie",
    "dec": 1,
    "src": "Yahoo Finance (KRW=X)",
-   "p": 1316.390015,
-   "prev": 1325.579956,
-   "chg": -9.189941,
-   "pct": -0.69,
-   "ts": "2026-12-04",
+   "p": 1322.699951,
+   "prev": 1316.390015,
+   "chg": 6.309937,
+   "pct": 0.48,
+   "ts": "2026-12-05",
    "st": "OK",
    "h": [
     1342.900024,
@@ -417,7 +417,8 @@
     1323.97998,
     1327.47998,
     1325.579956,
-    1316.390015
+    1316.390015,
+    1322.699951
    ]
   },
   "USDINR": {
@@ -425,11 +426,11 @@
    "group": "FX Asie",
    "dec": 2,
    "src": "Yahoo Finance (INR=X)",
-   "p": 92.25,
-   "prev": 92.985901,
-   "chg": -0.735901,
-   "pct": -0.79,
-   "ts": "2026-12-04",
+   "p": 92.980003,
+   "prev": 92.25,
+   "chg": 0.730003,
+   "pct": 0.79,
+   "ts": "2026-12-05",
    "st": "OK",
    "h": [
     94.748398,
@@ -454,7 +455,8 @@
     92.269302,
     92.5252,
     92.985901,
-    92.25
+    92.25,
+    92.980003
    ]
   },
   "STI": {
@@ -1225,10 +1227,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 43883.421875,
+   "p": 44025.210938,
    "prev": 52760.890625,
-   "chg": -8877.46875,
-   "pct": -16.83,
+   "chg": -8735.679688,
+   "pct": -16.56,
    "ts": "2026-12-05",
    "st": "OK",
    "h": [
@@ -1261,7 +1263,7 @@
     59621.582031,
     58867.992188,
     52760.890625,
-    43883.421875
+    44025.210938
    ]
   }
  },
@@ -1284,6 +1286,12 @@
   }
  ],
  "news": [
+  {
+   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2026-12-05T02:34:15+00:00"
+  },
   {
    "title": "The biggest revelations of Jensen Huang's week in Washington",
    "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
@@ -1319,12 +1327,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
    "ts": "2026-12-04T21:14:42+00:00"
-  },
-  {
-   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-04T21:13:36+00:00"
   },
   {
    "title": "Chancellor confirms £1.2bn miners' pension cash move",
