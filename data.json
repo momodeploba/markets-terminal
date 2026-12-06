@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T10:39:25+00:00",
+ "generated_at": "2026-12-06T11:36:10+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1219,10 +1219,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 44734.089844,
+   "p": 45025.390625,
    "prev": 43018.335938,
-   "chg": 1715.753906,
-   "pct": 3.99,
+   "chg": 2007.054688,
+   "pct": 4.67,
    "ts": "2026-12-06",
    "st": "OK",
    "h": [
@@ -1256,7 +1256,7 @@
     52760.890625,
     45358.289062,
     43018.335938,
-    44734.089844
+    45025.390625
    ]
   }
  },
@@ -1280,6 +1280,18 @@
  ],
  "news": [
   {
+   "title": "Two British men freed after 18 years in Dubai prison",
+   "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2026-12-06T11:04:08+00:00"
+  },
+  {
+   "title": "« Au lieu de réfléchir aux défauts de l’euro, on s’en prend aux fonctionnaires, aux pauvres et à la protection sociale »",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/06/au-lieu-de-reflechir-aux-defauts-de-l-euro-on-s-en-prend-aux-fonctionnaires-aux-pauvres-et-a-la-protection-sociale_6818801_3232.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-06T11:00:10+00:00"
+  },
+  {
    "title": "« Plutôt que de critiquer l’existence de l’euro ou sa gestion, il serait préférable de compléter son architecture »",
    "url": "https://www.lemonde.fr/idees/article/2026/12/06/plutot-que-de-critiquer-l-existence-de-l-euro-ou-sa-gestion-il-serait-preferable-de-completer-son-architecture_6818799_3232.html",
    "src": "Le Monde Éco",
@@ -1290,12 +1302,6 @@
    "url": "https://www.lemonde.fr/m-perso/article/2026/12/06/les-concept-stores-canins-une-reconversion-de-niche-pour-des-cadres-lasses-de-leurs-bullshit-jobs_6818798_4497916.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-06T10:00:04+00:00"
-  },
-  {
-   "title": "Two British men freed after 18 years in Dubai prison",
-   "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-06T07:34:17+00:00"
   },
   {
    "title": "Assurance-vie : les questions à se poser avant de déléguer la gestion de son contrat",
@@ -1368,12 +1374,6 @@
    "url": "https://www.lemonde.fr/m-perso/article/2026/12/05/butter-tourism-comment-le-beurre-francais-est-devenu-le-plaisir-gourmet-que-les-touristes-s-arrachent_6818511_4497916.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-05T05:00:43+00:00"
-  },
-  {
-   "title": "Faut-il assurer ses achats de smartphone ou d’électroménager ?",
-   "url": "https://www.lemonde.fr/argent/article/2026/12/05/faut-il-assurer-ses-achats-de-smartphone-ou-d-electromenager_6818507_1657007.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-05T05:00:25+00:00"
   },
   {
    "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
