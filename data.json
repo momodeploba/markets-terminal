@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T11:36:10+00:00",
+ "generated_at": "2026-12-06T12:37:29+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1219,10 +1219,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 45025.390625,
+   "p": 46648.800781,
    "prev": 43018.335938,
-   "chg": 2007.054688,
-   "pct": 4.67,
+   "chg": 3630.464844,
+   "pct": 8.44,
    "ts": "2026-12-06",
    "st": "OK",
    "h": [
@@ -1256,7 +1256,7 @@
     52760.890625,
     45358.289062,
     43018.335938,
-    45025.390625
+    46648.800781
    ]
   }
  },
@@ -1279,6 +1279,18 @@
   }
  ],
  "news": [
+  {
+   "title": "Après la mort d’un proche, quelles sont les étapes pour régler la succession ?",
+   "url": "https://www.lemonde.fr/argent/article/2026/12/06/apres-la-mort-d-un-proche-quelles-sont-les-etapes-pour-regler-la-succession_6818808_1657007.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-06T12:00:13+00:00"
+  },
+  {
+   "title": "Business secretary warns against laws to slow AI development",
+   "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2026-12-06T11:56:35+00:00"
+  },
   {
    "title": "Two British men freed after 18 years in Dubai prison",
    "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
@@ -1370,12 +1382,6 @@
    "ts": "2026-12-05T09:15:04+00:00"
   },
   {
-   "title": "« Butter tourism » : comment le beurre français est devenu le plaisir gourmet que les touristes s’arrachent",
-   "url": "https://www.lemonde.fr/m-perso/article/2026/12/05/butter-tourism-comment-le-beurre-francais-est-devenu-le-plaisir-gourmet-que-les-touristes-s-arrachent_6818511_4497916.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-05T05:00:43+00:00"
-  },
-  {
    "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
    "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
@@ -1404,12 +1410,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
    "ts": "2026-12-04T21:14:42+00:00"
-  },
-  {
-   "title": "Chancellor confirms £1.2bn miners' pension cash move",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-04T20:51:29+00:00"
   },
   {
    "title": "Options bulls flock to overlooked cybersecurity ETFs as tech stocks suffer",
