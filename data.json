@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T07:32:06+00:00",
+ "generated_at": "2026-12-06T08:36:18+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1219,10 +1219,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 43775.199219,
+   "p": 43938.929688,
    "prev": 43018.335938,
-   "chg": 756.863281,
-   "pct": 1.76,
+   "chg": 920.59375,
+   "pct": 2.14,
    "ts": "2026-12-06",
    "st": "OK",
    "h": [
@@ -1256,7 +1256,7 @@
     52760.890625,
     45358.289062,
     43018.335938,
-    43775.199219
+    43938.929688
    ]
   }
  },
@@ -1280,6 +1280,12 @@
  ],
  "news": [
   {
+   "title": "Two British men freed after 18 years in Dubai prison",
+   "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2026-12-06T07:34:17+00:00"
+  },
+  {
    "title": "Assurance-vie : les questions à se poser avant de déléguer la gestion de son contrat",
    "url": "https://www.lemonde.fr/economie/article/2026/12/06/assurance-vie-les-questions-a-se-poser-avant-de-deleguer-la-gestion-de-son-contrat_6818777_3234.html",
    "src": "Le Monde Éco",
@@ -1290,6 +1296,12 @@
    "url": "https://www.lemonde.fr/campus/article/2026/12/06/les-enseignants-kleenex-bac-8-vacataires-a-l-universite-on-finit-par-penser-qu-il-est-normal-d-etre-sous-le-seuil-de-pauvrete_6818774_4401467.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-06T05:00:13+00:00"
+  },
+  {
+   "title": "Do you need a back-up bank account? Why millions of people already have one",
+   "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2026-12-06T00:57:49+00:00"
   },
   {
    "title": "Le retour en force des discours climatosceptiques fragilise les métiers du développement durable : « Les entreprises qui n’étaient pas gagnées à la cause ont vite retourné leur veste »",
@@ -1316,6 +1328,12 @@
    "ts": "2026-12-05T12:00:03+00:00"
   },
   {
+   "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2026-12-05T10:59:40+00:00"
+  },
+  {
    "title": "Le tour du monde en avion privé, un tourisme très polluant pour voyageurs très riches",
    "url": "https://www.lemonde.fr/economie/article/2026/12/05/le-tour-du-monde-en-avion-prive-un-tourisme-tres-polluant-pour-voyageurs-tres-riches_6818546_3234.html",
    "src": "Le Monde Éco",
@@ -1340,16 +1358,16 @@
    "ts": "2026-12-05T05:00:25+00:00"
   },
   {
-   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+   "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+   "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
-   "ts": "2026-12-05T02:34:15+00:00"
+   "ts": "2026-12-05T03:44:06+00:00"
   },
   {
-   "title": "The biggest revelations of Jensen Huang's week in Washington",
-   "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+   "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+   "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
-   "ts": "2026-12-05T02:08:26+00:00"
+   "ts": "2026-12-05T01:32:28+00:00"
   },
   {
    "title": "Affaire Nvidia : le groupe reconnaît des « faiblesses importantes » dans ses contrôles internes ; Donald Trump continue de soutenir Jensen Huang",
@@ -1422,24 +1440,6 @@
    "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
    "ts": "2026-12-04T12:17:21+00:00"
-  },
-  {
-   "title": "Bitcoin hits two-year low over AI encryption fears",
-   "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-04T10:09:32+00:00"
-  },
-  {
-   "title": "Number of billionaires hits record high, banking giant says",
-   "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-04T01:51:56+00:00"
-  },
-  {
-   "title": "Why people see totally different social media comments",
-   "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-04T00:14:54+00:00"
   },
   {
    "title": "Silly, practical or thoughtful - what makes the best Secret Santa gift?",
