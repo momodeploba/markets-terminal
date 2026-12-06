@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T05:00:26+00:00",
+ "generated_at": "2026-12-06T06:10:37+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1219,10 +1219,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 43992.53125,
+   "p": 43987.148438,
    "prev": 45358.289062,
-   "chg": -1365.757812,
-   "pct": -3.01,
+   "chg": -1371.140625,
+   "pct": -3.02,
    "ts": "2026-12-06",
    "st": "OK",
    "h": [
@@ -1255,7 +1255,7 @@
     58867.992188,
     52760.890625,
     45358.289062,
-    43992.53125
+    43987.148438
    ]
   }
  },
@@ -1278,6 +1278,18 @@
   }
  ],
  "news": [
+  {
+   "title": "Assurance-vie : les questions à se poser avant de déléguer la gestion de son contrat",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/06/assurance-vie-les-questions-a-se-poser-avant-de-deleguer-la-gestion-de-son-contrat_6818777_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-06T05:00:29+00:00"
+  },
+  {
+   "title": "Les enseignants « Kleenex bac + 8 », vacataires à l’université : « On finit par penser qu’il est normal d’être sous le seuil de pauvreté »",
+   "url": "https://www.lemonde.fr/campus/article/2026/12/06/les-enseignants-kleenex-bac-8-vacataires-a-l-universite-on-finit-par-penser-qu-il-est-normal-d-etre-sous-le-seuil-de-pauvrete_6818774_4401467.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-06T05:00:13+00:00"
+  },
   {
    "title": "Le retour en force des discours climatosceptiques fragilise les métiers du développement durable : « Les entreprises qui n’étaient pas gagnées à la cause ont vite retourné leur veste »",
    "url": "https://www.lemonde.fr/vie-au-travail/article/2026/12/05/le-retour-en-force-des-discours-climatosceptiques-fragilise-les-metiers-du-developpement-durable-les-entreprises-qui-n-etaient-pas-gagnees-a-la-cause-ont-vite-retourne-leur-veste_6818587_6768900.html",
@@ -1391,18 +1403,6 @@
    "url": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html",
    "src": "CNBC Markets",
    "ts": "2026-12-04T19:28:52+00:00"
-  },
-  {
-   "title": "Aux Etats-Unis, le solde migratoire négatif contribue à la baisse du chômage",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/04/aux-etats-unis-le-solde-migratoire-negatif-contribue-a-la-baisse-du-chomage_6818296_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-04T18:30:06+00:00"
-  },
-  {
-   "title": "Mettre à bas le « clientélisme » français et augmenter les salaires de 10 % : le big bang de l’économiste David Spector dans « Le Choc libéral-égalitaire »",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/04/mettre-a-bas-le-clientelisme-francais-et-augmenter-les-salaires-de-10-le-big-bang-de-l-economiste-david-spector-dans-le-choc-liberal-egalitaire_6818291_3232.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-04T18:00:13+00:00"
   },
   {
    "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
