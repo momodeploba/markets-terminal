@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-06T19:29:31+00:00",
+ "generated_at": "2026-12-06T20:25:39+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (EURUSD=X)",
-   "p": 1.082251,
+   "p": 1.082368,
    "prev": 1.081315,
-   "chg": 0.000936,
-   "pct": 0.09,
+   "chg": 0.001053,
+   "pct": 0.1,
    "ts": "2026-12-06",
    "st": "OK",
    "h": [
@@ -36,7 +36,7 @@
     1.085847,
     1.08441,
     1.081315,
-    1.082251
+    1.082368
    ]
   },
   "USDJPY": {
@@ -81,10 +81,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (GBPUSD=X)",
-   "p": 1.298297,
+   "p": 1.298381,
    "prev": 1.29658,
-   "chg": 0.001717,
-   "pct": 0.13,
+   "chg": 0.001801,
+   "pct": 0.14,
    "ts": "2026-12-06",
    "st": "OK",
    "h": [
@@ -111,7 +111,7 @@
     1.301524,
     1.301727,
     1.29658,
-    1.298297
+    1.298381
    ]
   },
   "AUDUSD": {
@@ -119,10 +119,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (AUDUSD=X)",
-   "p": 0.658848,
+   "p": 0.658631,
    "prev": 0.66204,
-   "chg": -0.003192,
-   "pct": -0.48,
+   "chg": -0.003409,
+   "pct": -0.51,
    "ts": "2026-12-06",
    "st": "OK",
    "h": [
@@ -149,7 +149,7 @@
     0.662291,
     0.66358,
     0.66204,
-    0.658848
+    0.658631
    ]
   },
   "USDCHF": {
@@ -194,10 +194,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CAD=X)",
-   "p": 1.4223,
+   "p": 1.4226,
    "prev": 1.42731,
-   "chg": -0.00501,
-   "pct": -0.35,
+   "chg": -0.00471,
+   "pct": -0.33,
    "ts": "2026-12-06",
    "st": "OK",
    "h": [
@@ -224,7 +224,7 @@
     1.42731,
     1.42324,
     1.42731,
-    1.4223
+    1.4226
    ]
   },
   "EURJPY": {
@@ -1220,10 +1220,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 46049.441406,
+   "p": 46656.570312,
    "prev": 43018.335938,
-   "chg": 3031.105469,
-   "pct": 7.05,
+   "chg": 3638.234375,
+   "pct": 8.46,
    "ts": "2026-12-06",
    "st": "OK",
    "h": [
@@ -1257,7 +1257,7 @@
     52760.890625,
     45358.289062,
     43018.335938,
-    46049.441406
+    46656.570312
    ]
   }
  },
@@ -1280,6 +1280,12 @@
   }
  ],
  "news": [
+  {
+   "title": "Marché du timbre : l’Autriche, la Guyane britannique et la France en vedette en Suisse",
+   "url": "https://www.lemonde.fr/mondephilatelique/article/2026/12/06/marche-du-timbre-l-autriche-la-guyane-britannique-et-la-france-en-vedette-en-suisse_6818860_5470897.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-06T19:30:07+00:00"
+  },
   {
    "title": "Le foie gras, bénéficiaire inattendu du dégel post-Brexit entre le Royaume-Uni et l’Union européenne",
    "url": "https://www.lemonde.fr/economie/article/2026/12/06/le-foie-gras-beneficiaire-inattendu-du-degel-post-brexit-entre-le-royaume-uni-et-l-union-europeenne_6818837_3234.html",
@@ -1363,12 +1369,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/06/assurance-vie-les-questions-a-se-poser-avant-de-deleguer-la-gestion-de-son-contrat_6818777_3234.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-06T05:00:29+00:00"
-  },
-  {
-   "title": "Les enseignants « Kleenex bac + 8 », vacataires à l’université : « On finit par penser qu’il est normal d’être sous le seuil de pauvreté »",
-   "url": "https://www.lemonde.fr/campus/article/2026/12/06/les-enseignants-kleenex-bac-8-vacataires-a-l-universite-on-finit-par-penser-qu-il-est-normal-d-etre-sous-le-seuil-de-pauvrete_6818774_4401467.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-06T05:00:02+00:00"
   },
   {
    "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
