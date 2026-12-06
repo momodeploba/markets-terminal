@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T14:47:36+00:00",
+ "generated_at": "2026-12-06T15:44:13+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -193,10 +193,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CAD=X)",
-   "p": 1.4234,
+   "p": 1.4231,
    "prev": 1.42731,
-   "chg": -0.00391,
-   "pct": -0.27,
+   "chg": -0.00421,
+   "pct": -0.29,
    "ts": "2026-12-06",
    "st": "OK",
    "h": [
@@ -223,7 +223,7 @@
     1.42731,
     1.42324,
     1.42731,
-    1.4234
+    1.4231
    ]
   },
   "EURJPY": {
@@ -341,10 +341,10 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (HKD=X)",
-   "p": 7.8346,
+   "p": 7.8343,
    "prev": 7.8341,
-   "chg": 0.0005,
-   "pct": 0.01,
+   "chg": 0.0002,
+   "pct": 0.0,
    "ts": "2026-12-06",
    "st": "OK",
    "h": [
@@ -371,7 +371,7 @@
     7.83853,
     7.8351,
     7.8341,
-    7.8346
+    7.8343
    ]
   },
   "USDCNH": {
@@ -388,10 +388,10 @@
    "group": "FX Asie",
    "dec": 1,
    "src": "Yahoo Finance (KRW=X)",
-   "p": 1322.699951,
+   "p": 1318.079956,
    "prev": 1316.390015,
-   "chg": 6.309937,
-   "pct": 0.48,
+   "chg": 1.689941,
+   "pct": 0.13,
    "ts": "2026-12-06",
    "st": "OK",
    "h": [
@@ -418,7 +418,7 @@
     1327.47998,
     1325.579956,
     1316.390015,
-    1322.699951
+    1318.079956
    ]
   },
   "USDINR": {
@@ -426,10 +426,10 @@
    "group": "FX Asie",
    "dec": 2,
    "src": "Yahoo Finance (INR=X)",
-   "p": 92.980003,
+   "p": 92.959999,
    "prev": 92.25,
-   "chg": 0.730003,
-   "pct": 0.79,
+   "chg": 0.709999,
+   "pct": 0.77,
    "ts": "2026-12-06",
    "st": "OK",
    "h": [
@@ -456,7 +456,7 @@
     92.5252,
     92.985901,
     92.25,
-    92.980003
+    92.959999
    ]
   },
   "STI": {
@@ -1219,10 +1219,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 46052.730469,
+   "p": 46747.648438,
    "prev": 43018.335938,
-   "chg": 3034.394531,
-   "pct": 7.05,
+   "chg": 3729.3125,
+   "pct": 8.67,
    "ts": "2026-12-06",
    "st": "OK",
    "h": [
@@ -1256,7 +1256,7 @@
     52760.890625,
     45358.289062,
     43018.335938,
-    46052.730469
+    46747.648438
    ]
   }
  },
@@ -1279,6 +1279,18 @@
   }
  ],
  "news": [
+  {
+   "title": "Derrière l’affaire Nvidia, la bataille de l’espionnage s’accentue entre les Etats-Unis et la Chine",
+   "url": "https://www.lemonde.fr/international/article/2026/12/06/derriere-l-affaire-nvidia-la-bataille-de-l-espionnage-s-accentue-entre-les-etats-unis-et-la-chine_6818827_3210.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-06T15:06:46+00:00"
+  },
+  {
+   "title": "Dans les ports français, la grève des remorqueurs contre l’ouverture à la concurrence bloque le trafic de « pétroliers, chimiquiers et grands porte-conteneurs »",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/06/dans-les-ports-francais-la-greve-des-remorqueurs-contre-l-ouverture-a-la-concurrence-bloque-le-trafic-de-petroliers-chimiquiers-et-grands-porte-conteneurs_6818825_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-06T15:00:11+00:00"
+  },
   {
    "title": "Business secretary warns against laws to slow AI development",
    "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
@@ -1368,18 +1380,6 @@
    "url": "https://www.lemonde.fr/idees/article/2026/12/05/avec-monsieur-et-les-siens-la-journaliste-emilie-lanez-plonge-dans-les-secrets-de-la-famille-arnault_6818583_3232.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-05T18:00:11+00:00"
-  },
-  {
-   "title": "« Plus rien qui rentre, plus rien qui sort » : la grève des marins remorqueurs français reconduite dans les principaux ports",
-   "url": "https://www.lemonde.fr/economie-francaise/article/2026/12/05/plus-rien-qui-rentre-plus-rien-qui-sort-la-greve-des-marins-remorqueurs-francais-reconduite-dans-les-principaux-ports_6818580_1656968.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-05T17:10:42+00:00"
-  },
-  {
-   "title": "Data centers : dans l’Essonne, les millions d’euros de l’opérateur Data4 pour faire accepter ses centres de données",
-   "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/05/dans-l-essonne-les-millions-d-euros-de-l-operateur-data4-pour-faire-accepter-ses-data-centers_6818553_4355770.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-05T12:00:03+00:00"
   },
   {
    "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
