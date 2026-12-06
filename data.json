@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T08:36:18+00:00",
+ "generated_at": "2026-12-06T09:37:42+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1219,10 +1219,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 43938.929688,
+   "p": 44290.929688,
    "prev": 43018.335938,
-   "chg": 920.59375,
-   "pct": 2.14,
+   "chg": 1272.59375,
+   "pct": 2.96,
    "ts": "2026-12-06",
    "st": "OK",
    "h": [
@@ -1256,7 +1256,7 @@
     52760.890625,
     45358.289062,
     43018.335938,
-    43938.929688
+    44290.929688
    ]
   }
  },
@@ -1296,6 +1296,12 @@
    "url": "https://www.lemonde.fr/campus/article/2026/12/06/les-enseignants-kleenex-bac-8-vacataires-a-l-universite-on-finit-par-penser-qu-il-est-normal-d-etre-sous-le-seuil-de-pauvrete_6818774_4401467.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-06T05:00:13+00:00"
+  },
+  {
+   "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+   "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2026-12-06T01:04:36+00:00"
   },
   {
    "title": "Do you need a back-up bank account? Why millions of people already have one",
@@ -1440,12 +1446,6 @@
    "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
    "ts": "2026-12-04T12:17:21+00:00"
-  },
-  {
-   "title": "Silly, practical or thoughtful - what makes the best Secret Santa gift?",
-   "url": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-04T00:09:49+00:00"
   },
   {
    "title": "Buffett's best advice for most individual investors",
