@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T13:51:25+00:00",
+ "generated_at": "2026-12-06T14:47:36+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -122,7 +122,7 @@
    "prev": 0.66204,
    "chg": -0.003452,
    "pct": -0.52,
-   "ts": "2026-12-05",
+   "ts": "2026-12-06",
    "st": "OK",
    "h": [
     0.69684,
@@ -1219,10 +1219,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 45806.730469,
+   "p": 46052.730469,
    "prev": 43018.335938,
-   "chg": 2788.394531,
-   "pct": 6.48,
+   "chg": 3034.394531,
+   "pct": 7.05,
    "ts": "2026-12-06",
    "st": "OK",
    "h": [
@@ -1256,7 +1256,7 @@
     52760.890625,
     45358.289062,
     43018.335938,
-    45806.730469
+    46052.730469
    ]
   }
  },
@@ -1283,7 +1283,7 @@
    "title": "Business secretary warns against laws to slow AI development",
    "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
-   "ts": "2026-12-06T13:49:15+00:00"
+   "ts": "2026-12-06T14:43:37+00:00"
   },
   {
    "title": "La biscuiterie La Mère Poulard se met aux sablés apéritifs",
@@ -1340,10 +1340,10 @@
    "ts": "2026-12-06T05:00:29+00:00"
   },
   {
-   "title": "Les enseignants « Kleenex bac + 8 », vacataires à l’université : « On finit par penser qu’il est normal d’être sous le seuil de pauvreté »",
+   "title": "Les enseignants « Kleenex bac + 8 », vacataires à l’université : « On finit par penser qu’il est normal d’être sous le seuil de pauvreté »",
    "url": "https://www.lemonde.fr/campus/article/2026/12/06/les-enseignants-kleenex-bac-8-vacataires-a-l-universite-on-finit-par-penser-qu-il-est-normal-d-etre-sous-le-seuil-de-pauvrete_6818774_4401467.html",
    "src": "Le Monde Éco",
-   "ts": "2026-12-06T05:00:13+00:00"
+   "ts": "2026-12-06T05:00:02+00:00"
   },
   {
    "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
