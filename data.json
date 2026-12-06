@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T09:37:42+00:00",
+ "generated_at": "2026-12-06T10:39:25+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1219,10 +1219,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 44290.929688,
+   "p": 44734.089844,
    "prev": 43018.335938,
-   "chg": 1272.59375,
-   "pct": 2.96,
+   "chg": 1715.753906,
+   "pct": 3.99,
    "ts": "2026-12-06",
    "st": "OK",
    "h": [
@@ -1256,7 +1256,7 @@
     52760.890625,
     45358.289062,
     43018.335938,
-    44290.929688
+    44734.089844
    ]
   }
  },
@@ -1279,6 +1279,18 @@
   }
  ],
  "news": [
+  {
+   "title": "« Plutôt que de critiquer l’existence de l’euro ou sa gestion, il serait préférable de compléter son architecture »",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/06/plutot-que-de-critiquer-l-existence-de-l-euro-ou-sa-gestion-il-serait-preferable-de-completer-son-architecture_6818799_3232.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-06T10:00:06+00:00"
+  },
+  {
+   "title": "Les concept stores canins, une reconversion de niche pour des cadres lassés de leurs « bullshit jobs »",
+   "url": "https://www.lemonde.fr/m-perso/article/2026/12/06/les-concept-stores-canins-une-reconversion-de-niche-pour-des-cadres-lasses-de-leurs-bullshit-jobs_6818798_4497916.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-06T10:00:04+00:00"
+  },
   {
    "title": "Two British men freed after 18 years in Dubai prison",
    "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
@@ -1376,12 +1388,6 @@
    "ts": "2026-12-05T01:32:28+00:00"
   },
   {
-   "title": "Affaire Nvidia : le groupe reconnaît des « faiblesses importantes » dans ses contrôles internes ; Donald Trump continue de soutenir Jensen Huang",
-   "url": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-05T00:42:11+00:00"
-  },
-  {
    "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
    "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
    "src": "CNBC Markets",
@@ -1392,12 +1398,6 @@
    "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
    "src": "CNBC Markets",
    "ts": "2026-12-04T21:42:58+00:00"
-  },
-  {
-   "title": "L’entreprise de livraison Trusk relaxée après l’accident d’un sous-traitant",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/04/l-entreprise-de-livraison-trusk-relaxee-apres-l-accident-d-un-sous-traitant_6818304_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-04T21:21:30+00:00"
   },
   {
    "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
