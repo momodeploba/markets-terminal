@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-08T21:54:54+00:00",
+ "generated_at": "2026-12-08T22:57:08+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (EURUSD=X)",
-   "p": 1.08672,
+   "p": 1.086484,
    "prev": 1.082157,
-   "chg": 0.004563,
-   "pct": 0.42,
+   "chg": 0.004327,
+   "pct": 0.4,
    "ts": "2026-12-08",
    "st": "OK",
    "h": [
@@ -34,7 +34,7 @@
     1.08441,
     1.081315,
     1.082157,
-    1.08672
+    1.086484
    ]
   },
   "USDJPY": {
@@ -42,10 +42,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (JPY=X)",
-   "p": 160.755997,
+   "p": 160.707993,
    "prev": 160.740005,
-   "chg": 0.015991,
-   "pct": 0.01,
+   "chg": -0.032013,
+   "pct": -0.02,
    "ts": "2026-12-08",
    "st": "OK",
    "h": [
@@ -70,7 +70,7 @@
     160.578003,
     160.934998,
     160.740005,
-    160.755997
+    160.707993
    ]
   },
   "GBPUSD": {
@@ -78,10 +78,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (GBPUSD=X)",
-   "p": 1.30166,
+   "p": 1.301253,
    "prev": 1.298516,
-   "chg": 0.003144,
-   "pct": 0.24,
+   "chg": 0.002737,
+   "pct": 0.21,
    "ts": "2026-12-08",
    "st": "OK",
    "h": [
@@ -106,7 +106,7 @@
     1.301727,
     1.29658,
     1.298516,
-    1.30166
+    1.301253
    ]
   },
   "AUDUSD": {
@@ -114,10 +114,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (AUDUSD=X)",
-   "p": 0.658111,
+   "p": 0.657938,
    "prev": 0.658631,
-   "chg": -0.00052,
-   "pct": -0.08,
+   "chg": -0.000693,
+   "pct": -0.11,
    "ts": "2026-12-08",
    "st": "OK",
    "h": [
@@ -142,7 +142,7 @@
     0.66358,
     0.66204,
     0.658631,
-    0.658111
+    0.657938
    ]
   },
   "USDCHF": {
@@ -150,10 +150,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CHF=X)",
-   "p": 0.85591,
+   "p": 0.85543,
    "prev": 0.85359,
-   "chg": 0.00232,
-   "pct": 0.27,
+   "chg": 0.00184,
+   "pct": 0.22,
    "ts": "2026-12-08",
    "st": "OK",
    "h": [
@@ -178,7 +178,7 @@
     0.84835,
     0.85286,
     0.85359,
-    0.85591
+    0.85543
    ]
   },
   "USDCAD": {
@@ -222,10 +222,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (EURJPY=X)",
-   "p": 174.639999,
+   "p": 174.531998,
    "prev": 173.936005,
-   "chg": 0.703995,
-   "pct": 0.4,
+   "chg": 0.595993,
+   "pct": 0.34,
    "ts": "2026-12-08",
    "st": "OK",
    "h": [
@@ -250,7 +250,7 @@
     174.149002,
     174.016998,
     173.936005,
-    174.639999
+    174.531998
    ]
   },
   "DXY": {
@@ -258,9 +258,9 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (DX-Y.NYB)",
-   "p": 104.737,
+   "p": 104.736,
    "prev": 104.639999,
-   "chg": 0.097,
+   "chg": 0.096001,
    "pct": 0.09,
    "ts": "2026-12-08",
    "st": "OK",
@@ -285,7 +285,7 @@
     105.040001,
     104.900002,
     104.639999,
-    104.737
+    104.736
    ]
   },
   "USDSGD": {
@@ -293,10 +293,10 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (SGD=X)",
-   "p": 1.29324,
+   "p": 1.29255,
    "prev": 1.29585,
-   "chg": -0.00261,
-   "pct": -0.2,
+   "chg": -0.0033,
+   "pct": -0.25,
    "ts": "2026-12-08",
    "st": "OK",
    "h": [
@@ -321,7 +321,7 @@
     1.29382,
     1.2941,
     1.29585,
-    1.29324
+    1.29255
    ]
   },
   "USDHKD": {
@@ -329,9 +329,9 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (HKD=X)",
-   "p": 7.83175,
+   "p": 7.8313,
    "prev": 7.83309,
-   "chg": -0.00134,
+   "chg": -0.00179,
    "pct": -0.02,
    "ts": "2026-12-08",
    "st": "OK",
@@ -357,7 +357,7 @@
     7.8351,
     7.8341,
     7.83309,
-    7.83175
+    7.8313
    ]
   },
   "USDCNH": {
@@ -374,10 +374,10 @@
    "group": "FX Asie",
    "dec": 1,
    "src": "Yahoo Finance (KRW=X)",
-   "p": 1318.290039,
+   "p": 1317.969971,
    "prev": 1315.910034,
-   "chg": 2.380005,
-   "pct": 0.18,
+   "chg": 2.059937,
+   "pct": 0.16,
    "ts": "2026-12-08",
    "st": "OK",
    "h": [
@@ -402,7 +402,7 @@
     1325.579956,
     1316.390015,
     1315.910034,
-    1318.290039
+    1317.969971
    ]
   },
   "USDINR": {
@@ -1045,10 +1045,10 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (GC=F)",
-   "p": 3781.0,
+   "p": 3783.600098,
    "prev": 3784.800049,
-   "chg": -3.800049,
-   "pct": -0.1,
+   "chg": -1.199951,
+   "pct": -0.03,
    "ts": "2026-12-08",
    "st": "OK",
    "h": [
@@ -1072,7 +1072,7 @@
     3770.899902,
     3783.300049,
     3784.800049,
-    3781.0
+    3783.600098
    ]
   },
   "BRENT": {
@@ -1080,10 +1080,10 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (BZ=F)",
-   "p": 90.760002,
+   "p": 90.720001,
    "prev": 89.889999,
-   "chg": 0.870003,
-   "pct": 0.97,
+   "chg": 0.830002,
+   "pct": 0.92,
    "ts": "2026-12-08",
    "st": "OK",
    "h": [
@@ -1107,7 +1107,7 @@
     92.940002,
     91.629997,
     89.889999,
-    90.760002
+    90.720001
    ]
   },
   "WTI": {
@@ -1115,10 +1115,10 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (CL=F)",
-   "p": 82.32,
+   "p": 82.279999,
    "prev": 81.589996,
-   "chg": 0.730003,
-   "pct": 0.89,
+   "chg": 0.690002,
+   "pct": 0.85,
    "ts": "2026-12-08",
    "st": "OK",
    "h": [
@@ -1142,7 +1142,7 @@
     84.360001,
     83.150002,
     81.589996,
-    82.32
+    82.279999
    ]
   },
   "HG": {
@@ -1150,10 +1150,10 @@
    "group": "Commos & Crypto",
    "dec": 3,
    "src": "Yahoo Finance (HG=F)",
-   "p": 5.5865,
+   "p": 5.581,
    "prev": 5.469,
-   "chg": 0.1175,
-   "pct": 2.15,
+   "chg": 0.112,
+   "pct": 2.05,
    "ts": "2026-12-08",
    "st": "OK",
    "h": [
@@ -1177,7 +1177,7 @@
     5.618,
     5.578,
     5.469,
-    5.5865
+    5.581
    ]
   },
   "BTC": {
@@ -1185,10 +1185,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 47412.230469,
+   "p": 47496.480469,
    "prev": 47403.433594,
-   "chg": 8.796875,
-   "pct": 0.02,
+   "chg": 93.046875,
+   "pct": 0.2,
    "ts": "2026-12-08",
    "st": "OK",
    "h": [
@@ -1222,7 +1222,7 @@
     43018.335938,
     46408.949219,
     47403.433594,
-    47412.230469
+    47496.480469
    ]
   }
  },
@@ -1246,16 +1246,22 @@
  ],
  "news": [
   {
+   "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
+   "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
+   "src": "CNBC Markets",
+   "ts": "2026-12-08T22:56:25+00:00"
+  },
+  {
+   "title": "« Une bouffée d’oxygène pour les clubs » : pour 300 millions d’euros par saison, BeIN Sports s’offre les droits TV de la Ligue 1",
+   "url": "https://www.lemonde.fr/sport/article/2026/12/08/une-bouffee-d-oxygene-pour-les-clubs-pour-300-millions-d-euros-par-saison-bein-sports-s-offre-les-droits-tv-de-la-ligue-1_6819557_3242.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-08T21:55:54+00:00"
+  },
+  {
    "title": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
    "url": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
    "src": "CNBC Markets",
    "ts": "2026-12-08T21:49:12+00:00"
-  },
-  {
-   "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
-   "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
-   "src": "CNBC Markets",
-   "ts": "2026-12-08T21:17:10+00:00"
   },
   {
    "title": "Les nouveaux réacteurs nucléaires d’EDF, un jackpot à plusieurs milliards d’euros pour cinq géants français du BTP",
@@ -1364,12 +1370,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/08/comment-l-ia-chamboule-le-metier-d-avocat_6819461_3234.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-08T11:00:05+00:00"
-  },
-  {
-   "title": "Arnaques financières : une « aggravation inédite » en 2026, alerte l’Autorité des marchés financiers",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/08/arnaques-financieres-une-aggravation-inedite-en-2026-alerte-l-autorite-des-marches-financiers_6819458_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-08T10:28:23+00:00"
   },
   {
    "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
