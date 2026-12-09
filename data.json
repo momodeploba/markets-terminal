@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T13:02:16+00:00",
+ "generated_at": "2026-12-09T15:06:49+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -43,10 +43,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (JPY=X)",
-   "p": 161.160004,
+   "p": 161.216003,
    "prev": 160.332001,
-   "chg": 0.828003,
-   "pct": 0.52,
+   "chg": 0.884003,
+   "pct": 0.55,
    "ts": "2026-12-09",
    "st": "OK",
    "h": [
@@ -72,7 +72,7 @@
     160.934998,
     160.740005,
     160.332001,
-    161.160004
+    161.216003
    ]
   },
   "GBPUSD": {
@@ -80,10 +80,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (GBPUSD=X)",
-   "p": 1.305057,
+   "p": 1.305347,
    "prev": 1.299832,
-   "chg": 0.005225,
-   "pct": 0.4,
+   "chg": 0.005514,
+   "pct": 0.42,
    "ts": "2026-12-09",
    "st": "OK",
    "h": [
@@ -109,7 +109,7 @@
     1.29658,
     1.298516,
     1.299832,
-    1.305057
+    1.305347
    ]
   },
   "AUDUSD": {
@@ -117,10 +117,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (AUDUSD=X)",
-   "p": 0.65937,
+   "p": 0.660677,
    "prev": 0.658,
-   "chg": 0.00137,
-   "pct": 0.21,
+   "chg": 0.002677,
+   "pct": 0.41,
    "ts": "2026-12-09",
    "st": "OK",
    "h": [
@@ -146,7 +146,7 @@
     0.66204,
     0.658631,
     0.658,
-    0.65937
+    0.660677
    ]
   },
   "USDCHF": {
@@ -154,10 +154,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CHF=X)",
-   "p": 0.85437,
+   "p": 0.85424,
    "prev": 0.85234,
-   "chg": 0.00203,
-   "pct": 0.24,
+   "chg": 0.0019,
+   "pct": 0.22,
    "ts": "2026-12-09",
    "st": "OK",
    "h": [
@@ -183,7 +183,7 @@
     0.85286,
     0.85359,
     0.85234,
-    0.85437
+    0.85424
    ]
   },
   "USDCAD": {
@@ -191,10 +191,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CAD=X)",
-   "p": 1.4239,
+   "p": 1.42788,
    "prev": 1.42508,
-   "chg": -0.00118,
-   "pct": -0.08,
+   "chg": 0.0028,
+   "pct": 0.2,
    "ts": "2026-12-09",
    "st": "OK",
    "h": [
@@ -220,7 +220,7 @@
     1.42731,
     1.423,
     1.42508,
-    1.4239
+    1.42788
    ]
   },
   "EURJPY": {
@@ -228,10 +228,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (EURJPY=X)",
-   "p": 175.388,
+   "p": 175.442001,
    "prev": 174.300995,
-   "chg": 1.087006,
-   "pct": 0.62,
+   "chg": 1.141006,
+   "pct": 0.65,
    "ts": "2026-12-09",
    "st": "OK",
    "h": [
@@ -257,7 +257,7 @@
     174.016998,
     173.936005,
     174.300995,
-    175.388
+    175.442001
    ]
   },
   "DXY": {
@@ -265,10 +265,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (DX-Y.NYB)",
-   "p": 104.688004,
+   "p": 104.695999,
    "prev": 104.739998,
-   "chg": -0.051994,
-   "pct": -0.05,
+   "chg": -0.043999,
+   "pct": -0.04,
    "ts": "2026-12-09",
    "st": "OK",
    "h": [
@@ -293,7 +293,7 @@
     104.900002,
     104.639999,
     104.739998,
-    104.688004
+    104.695999
    ]
   },
   "USDSGD": {
@@ -301,10 +301,10 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (SGD=X)",
-   "p": 1.29257,
+   "p": 1.29214,
    "prev": 1.29274,
-   "chg": -0.00017,
-   "pct": -0.01,
+   "chg": -0.0006,
+   "pct": -0.05,
    "ts": "2026-12-09",
    "st": "OK",
    "h": [
@@ -330,7 +330,7 @@
     1.2941,
     1.29585,
     1.29274,
-    1.29257
+    1.29214
    ]
   },
   "USDHKD": {
@@ -338,9 +338,9 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (HKD=X)",
-   "p": 7.82781,
+   "p": 7.8278,
    "prev": 7.83454,
-   "chg": -0.00673,
+   "chg": -0.00674,
    "pct": -0.09,
    "ts": "2026-12-09",
    "st": "OK",
@@ -367,7 +367,7 @@
     7.8341,
     7.83309,
     7.83454,
-    7.82781
+    7.8278
    ]
   },
   "USDCNH": {
@@ -531,11 +531,11 @@
    "group": "Actions Asie",
    "dec": 2,
    "src": "Yahoo Finance (^N225)",
-   "p": 59354.988281,
-   "prev": 60012.328125,
-   "chg": -657.339844,
-   "pct": -1.1,
-   "ts": "2026-12-09",
+   "p": 60012.328125,
+   "prev": 59623.359375,
+   "chg": 388.96875,
+   "pct": 0.65,
+   "ts": "2026-12-08",
    "st": "OK",
    "h": [
     58775.5,
@@ -558,8 +558,7 @@
     61609.898438,
     59944.730469,
     59623.359375,
-    60012.328125,
-    59354.988281
+    60012.328125
    ]
   },
   "SHCOMP": {
@@ -604,11 +603,11 @@
    "group": "Actions Asie",
    "dec": 2,
    "src": "Yahoo Finance (^KS11)",
-   "p": 5260.879883,
-   "prev": 5328.410156,
-   "chg": -67.530273,
-   "pct": -1.27,
-   "ts": "2026-12-09",
+   "p": 5328.410156,
+   "prev": 5223.939941,
+   "chg": 104.470215,
+   "pct": 2.0,
+   "ts": "2026-12-08",
    "st": "OK",
    "h": [
     5018.850098,
@@ -632,8 +631,7 @@
     5518.27002,
     5241.549805,
     5223.939941,
-    5328.410156,
-    5260.879883
+    5328.410156
    ]
   },
   "AS51": {
@@ -678,11 +676,11 @@
    "group": "Actions US/EU",
    "dec": 2,
    "src": "Yahoo Finance (^GSPC)",
-   "p": 7257.080078,
-   "prev": 7222.540039,
-   "chg": 34.540039,
-   "pct": 0.48,
-   "ts": "2026-12-08",
+   "p": 7277.330078,
+   "prev": 7257.080078,
+   "chg": 20.25,
+   "pct": 0.28,
+   "ts": "2026-12-09",
    "st": "OK",
    "h": [
     7549.939941,
@@ -705,7 +703,8 @@
     7405.97998,
     7297.069824,
     7222.540039,
-    7257.080078
+    7257.080078,
+    7277.330078
    ]
   },
   "NDX": {
@@ -713,11 +712,11 @@
    "group": "Actions US/EU",
    "dec": 2,
    "src": "Yahoo Finance (^NDX)",
-   "p": 26691.380859,
-   "prev": 26454.179688,
-   "chg": 237.201172,
-   "pct": 0.9,
-   "ts": "2026-12-08",
+   "p": 26868.042969,
+   "prev": 26691.380859,
+   "chg": 176.662109,
+   "pct": 0.66,
+   "ts": "2026-12-09",
    "st": "OK",
    "h": [
     27907.630859,
@@ -740,7 +739,8 @@
     27610.990234,
     26895.390625,
     26454.179688,
-    26691.380859
+    26691.380859,
+    26868.042969
    ]
   },
   "SX5E": {
@@ -748,10 +748,10 @@
    "group": "Actions US/EU",
    "dec": 2,
    "src": "Yahoo Finance (^STOXX50E)",
-   "p": 6185.339844,
+   "p": 6219.240234,
    "prev": 6173.870117,
-   "chg": 11.469727,
-   "pct": 0.19,
+   "chg": 45.370117,
+   "pct": 0.73,
    "ts": "2026-12-09",
    "st": "OK",
    "h": [
@@ -777,7 +777,7 @@
     6201.540039,
     6188.390137,
     6173.870117,
-    6185.339844
+    6219.240234
    ]
   },
   "CAC": {
@@ -785,10 +785,10 @@
    "group": "Actions US/EU",
    "dec": 2,
    "src": "Yahoo Finance (^FCHI)",
-   "p": 8345.339844,
+   "p": 8379.769531,
    "prev": 8310.459961,
-   "chg": 34.879883,
-   "pct": 0.42,
+   "chg": 69.30957,
+   "pct": 0.83,
    "ts": "2026-12-09",
    "st": "OK",
    "h": [
@@ -814,7 +814,7 @@
     8347.400391,
     8346.75,
     8310.459961,
-    8345.339844
+    8379.769531
    ]
   },
   "DAX": {
@@ -822,10 +822,10 @@
    "group": "Actions US/EU",
    "dec": 2,
    "src": "Yahoo Finance (^GDAXI)",
-   "p": 25893.529297,
+   "p": 26043.279297,
    "prev": 25758.990234,
-   "chg": 134.539062,
-   "pct": 0.52,
+   "chg": 284.289062,
+   "pct": 1.1,
    "ts": "2026-12-09",
    "st": "OK",
    "h": [
@@ -851,7 +851,7 @@
     25917.050781,
     25799.359375,
     25758.990234,
-    25893.529297
+    26043.279297
    ]
   },
   "UKX": {
@@ -859,10 +859,10 @@
    "group": "Actions US/EU",
    "dec": 2,
    "src": "Yahoo Finance (^FTSE)",
-   "p": 10970.929688,
+   "p": 11016.660156,
    "prev": 10951.700195,
-   "chg": 19.229492,
-   "pct": 0.18,
+   "chg": 64.959961,
+   "pct": 0.59,
    "ts": "2026-12-09",
    "st": "OK",
    "h": [
@@ -888,7 +888,7 @@
     10976.299805,
     10976.900391,
     10951.700195,
-    10970.929688
+    11016.660156
    ]
   },
   "VIX": {
@@ -896,10 +896,10 @@
    "group": "Actions US/EU",
    "dec": 2,
    "src": "Yahoo Finance (^VIX)",
-   "p": 22.25,
+   "p": 20.790001,
    "prev": 21.83,
-   "chg": 0.42,
-   "pct": 1.92,
+   "chg": -1.039999,
+   "pct": -4.76,
    "ts": "2026-12-09",
    "st": "OK",
    "h": [
@@ -925,7 +925,7 @@
     21.67,
     23.26,
     21.83,
-    22.25
+    20.790001
    ]
   },
   "US3M": {
@@ -933,11 +933,11 @@
    "group": "Taux US",
    "dec": 3,
    "src": "Yahoo Finance (^IRX)",
-   "p": 4.247,
-   "prev": 4.232,
-   "chg": 0.015,
-   "pct": 0.35,
-   "ts": "2026-12-08",
+   "p": 4.25,
+   "prev": 4.247,
+   "chg": 0.003,
+   "pct": 0.07,
+   "ts": "2026-12-09",
    "st": "OK",
    "h": [
     4.035,
@@ -960,7 +960,8 @@
     4.213,
     4.218,
     4.232,
-    4.247
+    4.247,
+    4.25
    ]
   },
   "US5Y": {
@@ -968,11 +969,11 @@
    "group": "Taux US",
    "dec": 3,
    "src": "Yahoo Finance (^FVX)",
-   "p": 4.848,
-   "prev": 4.837,
-   "chg": 0.011,
-   "pct": 0.23,
-   "ts": "2026-12-08",
+   "p": 4.823,
+   "prev": 4.848,
+   "chg": -0.025,
+   "pct": -0.52,
+   "ts": "2026-12-09",
    "st": "OK",
    "h": [
     4.659,
@@ -995,7 +996,8 @@
     4.923,
     4.859,
     4.837,
-    4.848
+    4.848,
+    4.823
    ]
   },
   "US10Y": {
@@ -1003,11 +1005,11 @@
    "group": "Taux US",
    "dec": 3,
    "src": "Yahoo Finance (^TNX)",
-   "p": 5.004,
+   "p": 4.979,
    "prev": 5.004,
-   "chg": 0.0,
-   "pct": 0.0,
-   "ts": "2026-12-08",
+   "chg": -0.025,
+   "pct": -0.5,
+   "ts": "2026-12-09",
    "st": "OK",
    "h": [
     4.864,
@@ -1030,7 +1032,8 @@
     5.076,
     5.022,
     5.004,
-    5.004
+    5.004,
+    4.979
    ]
   },
   "US30Y": {
@@ -1038,11 +1041,11 @@
    "group": "Taux US",
    "dec": 3,
    "src": "Yahoo Finance (^TYX)",
-   "p": 5.367,
-   "prev": 5.366,
-   "chg": 0.001,
-   "pct": 0.02,
-   "ts": "2026-12-08",
+   "p": 5.344,
+   "prev": 5.367,
+   "chg": -0.023,
+   "pct": -0.43,
+   "ts": "2026-12-09",
    "st": "OK",
    "h": [
     5.256,
@@ -1065,7 +1068,8 @@
     5.418,
     5.378,
     5.366,
-    5.367
+    5.367,
+    5.344
    ]
   },
   "XAU": {
@@ -1073,10 +1077,10 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (GC=F)",
-   "p": 3802.199951,
+   "p": 3818.0,
    "prev": 3797.100098,
-   "chg": 5.099854,
-   "pct": 0.13,
+   "chg": 20.899902,
+   "pct": 0.55,
    "ts": "2026-12-09",
    "st": "OK",
    "h": [
@@ -1101,7 +1105,7 @@
     3783.300049,
     3784.800049,
     3797.100098,
-    3802.199951
+    3818.0
    ]
   },
   "BRENT": {
@@ -1109,10 +1113,10 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (BZ=F)",
-   "p": 88.5,
+   "p": 88.949997,
    "prev": 90.75,
-   "chg": -2.25,
-   "pct": -2.48,
+   "chg": -1.800003,
+   "pct": -1.98,
    "ts": "2026-12-09",
    "st": "OK",
    "h": [
@@ -1137,7 +1141,7 @@
     91.629997,
     89.889999,
     90.75,
-    88.5
+    88.949997
    ]
   },
   "WTI": {
@@ -1145,10 +1149,10 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (CL=F)",
-   "p": 82.5,
+   "p": 83.129997,
    "prev": 82.290001,
-   "chg": 0.209999,
-   "pct": 0.26,
+   "chg": 0.839996,
+   "pct": 1.02,
    "ts": "2026-12-09",
    "st": "OK",
    "h": [
@@ -1173,7 +1177,7 @@
     83.150002,
     81.589996,
     82.290001,
-    82.5
+    83.129997
    ]
   },
   "HG": {
@@ -1181,10 +1185,10 @@
    "group": "Commos & Crypto",
    "dec": 3,
    "src": "Yahoo Finance (HG=F)",
-   "p": 5.629,
+   "p": 5.678,
    "prev": 5.5025,
-   "chg": 0.1265,
-   "pct": 2.3,
+   "chg": 0.1755,
+   "pct": 3.19,
    "ts": "2026-12-09",
    "st": "OK",
    "h": [
@@ -1209,7 +1213,7 @@
     5.578,
     5.469,
     5.5025,
-    5.629
+    5.678
    ]
   },
   "BTC": {
@@ -1217,10 +1221,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49642.441406,
+   "p": 50572.429688,
    "prev": 47297.519531,
-   "chg": 2344.921875,
-   "pct": 4.96,
+   "chg": 3274.910156,
+   "pct": 6.92,
    "ts": "2026-12-09",
    "st": "OK",
    "h": [
@@ -1254,7 +1258,7 @@
     46408.949219,
     47403.433594,
     47297.519531,
-    49642.441406
+    50572.429688
    ]
   }
  },
@@ -1278,6 +1282,42 @@
  ],
  "news": [
   {
+   "title": "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
+   "url": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2026-12-09T14:44:10+00:00"
+  },
+  {
+   "title": "JCB has questions to answer over claims it sold diggers to Russia, says No 10",
+   "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2026-12-09T14:31:30+00:00"
+  },
+  {
+   "title": "Cinq euros par jour de prison : « Il faut plutôt réorienter une partie du budget de l’administration pénitentiaire vers une politique sociale de prévention du crime »",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/09/cinq-euros-par-jour-de-prison-il-faut-plutot-reorienter-une-partie-du-budget-de-l-administration-penitentiaire-vers-une-politique-sociale-de-prevention-du-crime_6819801_3232.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-09T14:00:07+00:00"
+  },
+  {
+   "title": "Nucléaire : l’enjeu incontournable de la maîtrise des coûts et des délais",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/09/nucleaire-l-enjeu-incontournable-de-la-maitrise-des-couts-et-des-delais_6819799_3232.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-09T13:36:38+00:00"
+  },
+  {
+   "title": "Stéphane Séjourné, vice-président de la Commission : « Face aux menaces commerciales, l’Union européenne veut pouvoir parler le langage de la force »",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/09/stephane-sejourne-vice-president-de-la-commission-face-aux-menaces-commerciales-l-union-europeenne-veut-pouvoir-parler-le-langage-de-la-force_6819797_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-09T13:30:12+00:00"
+  },
+  {
+   "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+   "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2026-12-09T13:08:04+00:00"
+  },
+  {
    "title": "La CPI, confrontée aux sanctions promises par les Etats-Unis, veut ouvrir un compte à la Banque centrale européenne",
    "url": "https://www.lemonde.fr/international/article/2026/12/09/la-cpi-confrontee-aux-sanctions-promises-par-les-etats-unis-veut-ouvrir-un-compte-a-la-banque-centrale-europeenne_6819781_3210.html",
    "src": "Le Monde Éco",
@@ -1296,12 +1336,6 @@
    "ts": "2026-12-09T09:57:07+00:00"
   },
   {
-   "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-   "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-09T09:49:37+00:00"
-  },
-  {
    "title": "Spotify supprime 400 postes, et envisage d’autres réductions d’effectifs en 2027",
    "url": "https://www.lemonde.fr/economie/article/2026/12/09/spotify-supprime-400-postes-et-envisage-d-autres-reductions-d-effectifs-en-2027_6819766_3234.html",
    "src": "Le Monde Éco",
@@ -1318,12 +1352,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/09/le-gouvernement-francais-divise-par-deux-sa-prevision-de-croissance-pour-2027-a-0-5-contre-1-prevu-initialement_6819756_3234.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-09T08:58:47+00:00"
-  },
-  {
-   "title": "JCB boss called before MPs over claims its diggers are being sold to Russia",
-   "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-09T07:34:38+00:00"
   },
   {
    "title": "Les titres-restaurant continueront de pouvoir être utilisés pour faire ses courses, en maintenant un avantage aux restaurants",
@@ -1356,18 +1384,6 @@
    "ts": "2026-12-09T05:00:21+00:00"
   },
   {
-   "title": "Avec 35 journalistes tués dans le monde en 2026, Reporters sans frontières souligne une « baisse en trompe-l’œil »",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/09/avec-35-journalistes-tues-dans-le-monde-en-2026-reporters-sans-frontieres-souligne-une-baisse-en-trompe-l-il_6819727_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-09T05:00:03+00:00"
-  },
-  {
-   "title": "Le maire de New York, Zohran Mamdani, veut taxer les habitants les plus riches pour financer ses programmes sociaux",
-   "url": "https://www.lemonde.fr/international/article/2026/12/09/le-maire-de-new-york-zohran-mamdani-veut-taxer-les-habitants-les-plus-riches-pour-financer-ses-programmes-sociaux_6819619_3210.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-09T00:13:28+00:00"
-  },
-  {
    "title": "Are you one of the millions who will get a £10 Christmas bonus?",
    "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
@@ -1378,12 +1394,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
    "ts": "2026-12-09T00:00:08+00:00"
-  },
-  {
-   "title": "Affaire Nvidia : l’inculpation aux Etats-Unis d’un Chinois lié à Megaspeed précise les contours du trafic de puces vers la Chine",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/09/affaire-nvidia-l-inculpation-aux-etats-unis-d-un-chinois-lie-a-megaspeed-precise-les-contours-du-trafic-de-puces-vers-la-chine_6819586_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-08T23:44:30+00:00"
   },
   {
    "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
@@ -1420,12 +1430,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
    "ts": "2026-12-08T13:37:16+00:00"
-  },
-  {
-   "title": "Tories pledge to scrap stamp duty on shares for most companies",
-   "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-08T12:40:14+00:00"
   },
   {
    "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
