@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T22:38:12+00:00",
+ "generated_at": "2026-12-12T23:44:43+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1225,10 +1225,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 48059.941406,
+   "p": 47522.910156,
    "prev": 46930.445312,
-   "chg": 1129.496094,
-   "pct": 2.41,
+   "chg": 592.464844,
+   "pct": 1.26,
    "ts": "2026-12-12",
    "st": "OK",
    "h": [
@@ -1262,7 +1262,7 @@
     50420.128906,
     46876.628906,
     46930.445312,
-    48059.941406
+    47522.910156
    ]
   }
  },
@@ -1285,6 +1285,12 @@
   }
  ],
  "news": [
+  {
+   "title": "Le Canada et l’Inde signent un accord de libre-échange « historique »",
+   "url": "https://www.lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-12T23:12:42+00:00"
+  },
   {
    "title": "Les ministères de la santé, du travail et de l’économie visés par des cyberattaques, sans vol de données",
    "url": "https://www.lemonde.fr/pixels/article/2026/12/12/les-ministeres-de-la-sante-du-travail-et-de-l-economie-vises-par-des-cyberattaques-sans-vol-de-donnees_6821192_4408997.html",
@@ -1368,12 +1374,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/12/l-europe-du-nord-met-un-coup-de-frein-sur-les-data-centers_6821125_3234.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-12T05:30:17+00:00"
-  },
-  {
-   "title": "Banques en ligne, l’âge de la maturité",
-   "url": "https://www.lemonde.fr/argent/article/2026/12/12/banques-en-ligne-l-age-de-la-maturite_6821124_1657007.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-12T05:30:11+00:00"
   },
   {
    "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
