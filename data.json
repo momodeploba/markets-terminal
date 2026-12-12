@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T16:24:53+00:00",
+ "generated_at": "2026-12-12T17:33:18+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1224,10 +1224,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 48181.351562,
+   "p": 47921.121094,
    "prev": 46930.445312,
-   "chg": 1250.90625,
-   "pct": 2.67,
+   "chg": 990.675781,
+   "pct": 2.11,
    "ts": "2026-12-12",
    "st": "OK",
    "h": [
@@ -1261,7 +1261,7 @@
     50420.128906,
     46876.628906,
     46930.445312,
-    48181.351562
+    47921.121094
    ]
   }
  },
@@ -1285,6 +1285,30 @@
  ],
  "news": [
   {
+   "title": "La direction générale du Trésor à son tour visée par une cyberattaque, annonce le ministère de l’économie",
+   "url": "https://www.lemonde.fr/pixels/article/2026/12/12/la-direction-generale-du-tresor-a-son-tour-visee-par-une-cyberattaque-annonce-le-ministere-de-l-economie_6821192_4408996.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-12T17:30:24+00:00"
+  },
+  {
+   "title": "« Le bitcoin pourrait devoir s’appuyer sur des mécanismes de coordination qu’il avait voulu dépasser »",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/12/le-bitcoin-pourrait-devoir-s-appuyer-sur-des-mecanismes-de-coordination-qu-il-avait-voulu-depasser_6821191_3232.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-12T17:30:13+00:00"
+  },
+  {
+   "title": "Avec les « Panda bonds », le Brésil emprunte en yuans pour réduire sa dépendance aux Etats-Unis",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/12/avec-les-panda-bonds-le-bresil-emprunte-en-yuans-pour-reduire-sa-dependance-aux-etats-unis_6821188_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-12T16:30:07+00:00"
+  },
+  {
+   "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+   "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+   "src": "CNBC Markets",
+   "ts": "2026-12-12T16:28:45+00:00"
+  },
+  {
    "title": "« Le bitcoin n’a tenu aucune de ses promesses profondes, l’effondrement ne fait que commencer »",
    "url": "https://www.lemonde.fr/idees/article/2026/12/12/le-bitcoin-n-a-tenu-aucune-de-ses-promesses-profondes-l-effondrement-ne-fait-que-commencer_6821179_3232.html",
    "src": "Le Monde Éco",
@@ -1307,12 +1331,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
    "ts": "2026-12-12T11:14:55+00:00"
-  },
-  {
-   "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
-   "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
-   "src": "CNBC Markets",
-   "ts": "2026-12-12T11:05:01+00:00"
   },
   {
    "title": "Jean Pisani-Ferry : « L’objectif de neutralité climatique fait consensus parmi les candidats à la présidentielle 2027, mais ils divergent sur les priorités, les moyens et la stratégie pour l’atteindre »",
@@ -1349,24 +1367,6 @@
    "url": "https://www.lemonde.fr/argent/article/2026/12/12/mobilite-bancaire-une-nouvelle-facon-de-changer-de-banque-sans-la-quitter_6821120_1657007.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-12T05:00:59+00:00"
-  },
-  {
-   "title": "L’IA et le rapt du futur : comment les géants de la tech imposent au monde leur vision de l’avenir",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/12/l-ia-et-le-rapt-du-futur-comment-les-geants-de-la-tech-imposent-au-monde-leur-vision-de-l-avenir_6821116_3232.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-12T05:00:36+00:00"
-  },
-  {
-   "title": "L’affaire Nvidia-Megaspeed ralentit l’essor des data centers en Asie du sud-Est",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/12/l-affaire-nvidia-megaspeed-ralentit-l-essor-des-data-centers-en-asie-du-sud-est_6821113_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-12T05:00:30+00:00"
-  },
-  {
-   "title": "Les Etats-Unis durcissent les règles d’exportation sur l’informatique quantique pour protéger la sécurité nationale",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/12/les-etats-unis-durcissent-les-regles-d-exportation-sur-l-informatique-quantique-pour-proteger-la-securite-nationale_6820939_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-12T02:03:44+00:00"
   },
   {
    "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
