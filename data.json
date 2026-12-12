@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T06:27:42+00:00",
+ "generated_at": "2026-12-12T08:19:23+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1224,10 +1224,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 47596.988281,
-   "prev": 46876.628906,
-   "chg": 720.359375,
-   "pct": 1.54,
+   "p": 47422.128906,
+   "prev": 46930.445312,
+   "chg": 491.683594,
+   "pct": 1.05,
    "ts": "2026-12-12",
    "st": "OK",
    "h": [
@@ -1260,7 +1260,8 @@
     47297.519531,
     50420.128906,
     46876.628906,
-    47596.988281
+    46930.445312,
+    47422.128906
    ]
   }
  },
@@ -1284,6 +1285,18 @@
  ],
  "news": [
   {
+   "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2026-12-12T07:37:42+00:00"
+  },
+  {
+   "title": "Mark Carney reçoit Narendra Modi pour parachever la réconciliation entre le Canada et l’Inde après une grave crise diplomatique",
+   "url": "https://www.lemonde.fr/international/article/2026/12/12/mark-carney-recoit-narendra-modi-pour-parachever-la-reconciliation-entre-le-canada-et-l-inde-apres-une-grave-crise-diplomatique_6821132_3210.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-12T06:51:37+00:00"
+  },
+  {
    "title": "Vétuste et surchargé, le réseau électrique britannique peine à alimenter les centres de données",
    "url": "https://www.lemonde.fr/economie/article/2026/12/12/vetuste-et-surcharge-le-reseau-electrique-britannique-peine-a-alimenter-les-centres-de-donnees_6821127_3234.html",
    "src": "Le Monde Éco",
@@ -1293,7 +1306,7 @@
    "title": "L’Europe du Nord met un coup de frein sur les data centers",
    "url": "https://www.lemonde.fr/economie/article/2026/12/12/l-europe-du-nord-met-un-coup-de-frein-sur-les-data-centers_6821125_3234.html",
    "src": "Le Monde Éco",
-   "ts": "2026-12-12T05:30:24+00:00"
+   "ts": "2026-12-12T05:30:17+00:00"
   },
   {
    "title": "Banques en ligne, l’âge de la maturité",
@@ -1326,12 +1339,6 @@
    "ts": "2026-12-12T02:03:44+00:00"
   },
   {
-   "title": "Ryanair reports data breach, affecting half a million passengers",
-   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-12T00:28:04+00:00"
-  },
-  {
    "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
    "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
@@ -1353,19 +1360,13 @@
    "title": "Le renforcement des pouvoirs des préfets attaqué devant le Conseil d’Etat",
    "url": "https://www.lemonde.fr/politique/article/2026/12/11/le-renforcement-des-pouvoirs-des-prefets-attaque-devant-le-conseil-d-etat_6820767_823448.html",
    "src": "Le Monde Éco",
-   "ts": "2026-12-11T18:43:32+00:00"
+   "ts": "2026-12-11T18:43:31+00:00"
   },
   {
    "title": "La Poste : les maires opposés à la réduction des services postaux, les négociations sont au point mort",
    "url": "https://www.lemonde.fr/economie/article/2026/12/11/la-poste-les-maires-opposes-a-la-reduction-des-services-postaux-les-negociations-sont-au-point-mort_6820761_3234.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-11T18:04:55+00:00"
-  },
-  {
-   "title": "Vincent Bolloré et Alpha Condé comparaîtront le 22 mars, en Guinée, pour corruption autour du port de Conakry",
-   "url": "https://www.lemonde.fr/afrique/article/2026/12/11/vincent-bollore-et-alpha-conde-comparaitront-le-22-mars-en-guinee-pour-corruption-autour-du-port-de-conakry_6820735_3212.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-11T16:53:59+00:00"
   },
   {
    "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
