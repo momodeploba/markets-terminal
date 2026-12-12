@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T20:00:52+00:00",
+ "generated_at": "2026-12-12T21:25:45+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1225,10 +1225,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 47763.058594,
+   "p": 47865.449219,
    "prev": 46930.445312,
-   "chg": 832.613281,
-   "pct": 1.77,
+   "chg": 935.003906,
+   "pct": 1.99,
    "ts": "2026-12-12",
    "st": "OK",
    "h": [
@@ -1262,7 +1262,7 @@
     50420.128906,
     46876.628906,
     46930.445312,
-    47763.058594
+    47865.449219
    ]
   }
  },
@@ -1286,10 +1286,16 @@
  ],
  "news": [
   {
-   "title": "La direction générale du Trésor à son tour visée par une cyberattaque, annonce le ministère de l’économie",
-   "url": "https://www.lemonde.fr/pixels/article/2026/12/12/la-direction-generale-du-tresor-a-son-tour-visee-par-une-cyberattaque-annonce-le-ministere-de-l-economie_6821192_4408996.html",
+   "title": "Les ministères de la santé, du travail et de l’économie visés par des cyberattaques, sans vol de données",
+   "url": "https://www.lemonde.fr/pixels/article/2026/12/12/les-ministeres-de-la-sante-du-travail-et-de-l-economie-vises-par-des-cyberattaques-sans-vol-de-donnees_6821192_4408997.html",
    "src": "Le Monde Éco",
-   "ts": "2026-12-12T17:30:22+00:00"
+   "ts": "2026-12-12T20:39:54+00:00"
+  },
+  {
+   "title": "Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le ministre de l’économie, Roland Lescure",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-l-etat-et-ses-operateurs-assumeront-plus-de-la-moitie-de-l-effort-supplementaire-de-4-milliards-d-euros-annonce-le-ministre-de-l-economie-roland-lescure_6821203_823448.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-12T20:05:45+00:00"
   },
   {
    "title": "« Le bitcoin pourrait devoir s’appuyer sur des mécanismes de coordination qu’il avait voulu dépasser »",
@@ -1368,12 +1374,6 @@
    "url": "https://www.lemonde.fr/argent/article/2026/12/12/banques-en-ligne-l-age-de-la-maturite_6821124_1657007.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-12T05:30:11+00:00"
-  },
-  {
-   "title": "Mobilité bancaire : une nouvelle façon de changer de banque, sans la quitter",
-   "url": "https://www.lemonde.fr/argent/article/2026/12/12/mobilite-bancaire-une-nouvelle-facon-de-changer-de-banque-sans-la-quitter_6821120_1657007.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-12T05:00:59+00:00"
   },
   {
    "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
