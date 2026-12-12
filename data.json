@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T12:21:36+00:00",
+ "generated_at": "2026-12-12T13:54:30+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1224,10 +1224,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 47692.191406,
+   "p": 47772.449219,
    "prev": 46930.445312,
-   "chg": 761.746094,
-   "pct": 1.62,
+   "chg": 842.003906,
+   "pct": 1.79,
    "ts": "2026-12-12",
    "st": "OK",
    "h": [
@@ -1261,7 +1261,7 @@
     50420.128906,
     46876.628906,
     46930.445312,
-    47692.191406
+    47772.449219
    ]
   }
  },
@@ -1285,10 +1285,22 @@
  ],
  "news": [
   {
+   "title": "En France, la difficile course aux petits réacteurs nucléaires",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/12/en-france-la-difficile-course-aux-petits-reacteurs-nucleaires_6821166_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-12T13:00:20+00:00"
+  },
+  {
    "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
    "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
    "ts": "2026-12-12T11:14:55+00:00"
+  },
+  {
+   "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+   "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+   "src": "CNBC Markets",
+   "ts": "2026-12-12T11:05:01+00:00"
   },
   {
    "title": "Jean Pisani-Ferry : « L’objectif de neutralité climatique fait consensus parmi les candidats à la présidentielle 2027, mais ils divergent sur les priorités, les moyens et la stratégie pour l’atteindre »",
@@ -1361,12 +1373,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/11/le-vapotage-bientot-taxe-dans-toute-l-europe_6820771_3234.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-11T19:24:25+00:00"
-  },
-  {
-   "title": "Le renforcement des pouvoirs des préfets attaqué devant le Conseil d’Etat",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/11/le-renforcement-des-pouvoirs-des-prefets-attaque-devant-le-conseil-d-etat_6820767_823448.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-11T18:43:31+00:00"
   },
   {
    "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
@@ -1493,12 +1499,6 @@
    "url": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html",
    "src": "CNBC Markets",
    "ts": "2026-12-01T13:19:09+00:00"
-  },
-  {
-   "title": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings",
-   "url": "https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html",
-   "src": "CNBC Markets",
-   "ts": "2026-11-30T17:37:30+00:00"
   }
  ]
 }
