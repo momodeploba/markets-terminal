@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T08:19:23+00:00",
+ "generated_at": "2026-12-12T09:55:03+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1224,10 +1224,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 47422.128906,
+   "p": 47595.449219,
    "prev": 46930.445312,
-   "chg": 491.683594,
-   "pct": 1.05,
+   "chg": 665.003906,
+   "pct": 1.42,
    "ts": "2026-12-12",
    "st": "OK",
    "h": [
@@ -1261,7 +1261,7 @@
     50420.128906,
     46876.628906,
     46930.445312,
-    47422.128906
+    47595.449219
    ]
   }
  },
@@ -1284,6 +1284,12 @@
   }
  ],
  "news": [
+  {
+   "title": "Jean Pisani-Ferry : « L’objectif de neutralité climatique fait consensus parmi les candidats à la présidentielle 2027, mais ils divergent sur les priorités, les moyens et la stratégie pour l’atteindre »",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/12/jean-pisani-ferry-l-objectif-de-neutralite-climatique-fait-consensus-parmi-les-candidats-a-la-presidentielle-2027-mais-ils-divergent-sur-les-priorites-les-moyens-et-la-strategie-pour-l-atteindre_6821145_3232.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-12T09:00:21+00:00"
+  },
   {
    "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
    "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
@@ -1361,12 +1367,6 @@
    "url": "https://www.lemonde.fr/politique/article/2026/12/11/le-renforcement-des-pouvoirs-des-prefets-attaque-devant-le-conseil-d-etat_6820767_823448.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-11T18:43:31+00:00"
-  },
-  {
-   "title": "La Poste : les maires opposés à la réduction des services postaux, les négociations sont au point mort",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/11/la-poste-les-maires-opposes-a-la-reduction-des-services-postaux-les-negociations-sont-au-point-mort_6820761_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-11T18:04:55+00:00"
   },
   {
    "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
