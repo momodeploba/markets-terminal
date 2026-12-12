@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T04:47:43+00:00",
+ "generated_at": "2026-12-12T06:27:42+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -155,11 +155,11 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CHF=X)",
-   "p": 0.86505,
-   "prev": 0.85341,
-   "chg": 0.01164,
-   "pct": 1.36,
-   "ts": "2026-12-11",
+   "p": 0.8625,
+   "prev": 0.86505,
+   "chg": -0.00255,
+   "pct": -0.29,
+   "ts": "2026-12-12",
    "st": "OK",
    "h": [
     0.8249,
@@ -184,7 +184,8 @@
     0.85234,
     0.85581,
     0.85341,
-    0.86505
+    0.86505,
+    0.8625
    ]
   },
   "USDCAD": {
@@ -267,14 +268,13 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (DX-Y.NYB)",
-   "p": 105.492996,
+   "p": 105.510002,
    "prev": 105.669998,
-   "chg": -0.177002,
-   "pct": -0.17,
+   "chg": -0.159996,
+   "pct": -0.15,
    "ts": "2026-12-11",
    "st": "OK",
    "h": [
-    102.910004,
     103.169998,
     103.410004,
     103.550003,
@@ -295,7 +295,7 @@
     104.739998,
     104.650002,
     105.669998,
-    105.492996
+    105.510002
    ]
   },
   "USDSGD": {
@@ -720,9 +720,9 @@
    "group": "Actions US/EU",
    "dec": 2,
    "src": "Yahoo Finance (^NDX)",
-   "p": 26312.845703,
+   "p": 26312.849609,
    "prev": 25980.119141,
-   "chg": 332.726562,
+   "chg": 332.730469,
    "pct": 1.28,
    "ts": "2026-12-11",
    "st": "OK",
@@ -747,7 +747,7 @@
     26691.380859,
     26852.439453,
     25980.119141,
-    26312.845703
+    26312.849609
    ]
   },
   "SX5E": {
@@ -1084,14 +1084,13 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (GC=F)",
-   "p": 3753.399902,
+   "p": 3743.699951,
    "prev": 3745.800049,
-   "chg": 7.599854,
-   "pct": 0.2,
+   "chg": -2.100098,
+   "pct": -0.06,
    "ts": "2026-12-11",
    "st": "OK",
    "h": [
-    4000.5,
     3885.300049,
     3886.300049,
     3853.0,
@@ -1112,7 +1111,7 @@
     3797.100098,
     3801.800049,
     3745.800049,
-    3753.399902
+    3743.699951
    ]
   },
   "BRENT": {
@@ -1120,14 +1119,13 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (BZ=F)",
-   "p": 82.739998,
+   "p": 84.769997,
    "prev": 90.18,
-   "chg": -7.440002,
-   "pct": -8.25,
+   "chg": -5.410004,
+   "pct": -6.0,
    "ts": "2026-12-11",
    "st": "OK",
    "h": [
-    92.760002,
     95.82,
     95.839996,
     92.440002,
@@ -1148,7 +1146,7 @@
     90.75,
     89.699997,
     90.18,
-    82.739998
+    84.769997
    ]
   },
   "WTI": {
@@ -1156,14 +1154,13 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (CL=F)",
-   "p": 76.949997,
+   "p": 77.199997,
    "prev": 81.910004,
-   "chg": -4.960007,
-   "pct": -6.06,
+   "chg": -4.710007,
+   "pct": -5.75,
    "ts": "2026-12-11",
    "st": "OK",
    "h": [
-    86.529999,
     88.739998,
     88.559998,
     85.720001,
@@ -1184,7 +1181,7 @@
     82.290001,
     82.010002,
     81.910004,
-    76.949997
+    77.199997
    ]
   },
   "HG": {
@@ -1192,14 +1189,13 @@
    "group": "Commos & Crypto",
    "dec": 3,
    "src": "Yahoo Finance (HG=F)",
-   "p": 5.4885,
+   "p": 5.389,
    "prev": 5.475,
-   "chg": 0.0135,
-   "pct": 0.25,
+   "chg": -0.086,
+   "pct": -1.57,
    "ts": "2026-12-11",
    "st": "OK",
    "h": [
-    6.2745,
     6.1825,
     6.0795,
     5.9975,
@@ -1220,7 +1216,7 @@
     5.5025,
     5.5785,
     5.475,
-    5.4885
+    5.389
    ]
   },
   "BTC": {
@@ -1228,10 +1224,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 47586.089844,
+   "p": 47596.988281,
    "prev": 46876.628906,
-   "chg": 709.460938,
-   "pct": 1.51,
+   "chg": 720.359375,
+   "pct": 1.54,
    "ts": "2026-12-12",
    "st": "OK",
    "h": [
@@ -1264,7 +1260,7 @@
     47297.519531,
     50420.128906,
     46876.628906,
-    47586.089844
+    47596.988281
    ]
   }
  },
@@ -1287,6 +1283,42 @@
   }
  ],
  "news": [
+  {
+   "title": "Vétuste et surchargé, le réseau électrique britannique peine à alimenter les centres de données",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/12/vetuste-et-surcharge-le-reseau-electrique-britannique-peine-a-alimenter-les-centres-de-donnees_6821127_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-12T06:00:11+00:00"
+  },
+  {
+   "title": "L’Europe du Nord met un coup de frein sur les data centers",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/12/l-europe-du-nord-met-un-coup-de-frein-sur-les-data-centers_6821125_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-12T05:30:24+00:00"
+  },
+  {
+   "title": "Banques en ligne, l’âge de la maturité",
+   "url": "https://www.lemonde.fr/argent/article/2026/12/12/banques-en-ligne-l-age-de-la-maturite_6821124_1657007.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-12T05:30:11+00:00"
+  },
+  {
+   "title": "Mobilité bancaire : une nouvelle façon de changer de banque, sans la quitter",
+   "url": "https://www.lemonde.fr/argent/article/2026/12/12/mobilite-bancaire-une-nouvelle-facon-de-changer-de-banque-sans-la-quitter_6821120_1657007.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-12T05:00:59+00:00"
+  },
+  {
+   "title": "L’IA et le rapt du futur : comment les géants de la tech imposent au monde leur vision de l’avenir",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/12/l-ia-et-le-rapt-du-futur-comment-les-geants-de-la-tech-imposent-au-monde-leur-vision-de-l-avenir_6821116_3232.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-12T05:00:36+00:00"
+  },
+  {
+   "title": "L’affaire Nvidia-Megaspeed ralentit l’essor des data centers en Asie du sud-Est",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/12/l-affaire-nvidia-megaspeed-ralentit-l-essor-des-data-centers-en-asie-du-sud-est_6821113_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-12T05:00:30+00:00"
+  },
   {
    "title": "Les Etats-Unis durcissent les règles d’exportation sur l’informatique quantique pour protéger la sécurité nationale",
    "url": "https://www.lemonde.fr/economie/article/2026/12/12/les-etats-unis-durcissent-les-regles-d-exportation-sur-l-informatique-quantique-pour-proteger-la-securite-nationale_6820939_3234.html",
@@ -1336,24 +1368,6 @@
    "ts": "2026-12-11T16:53:59+00:00"
   },
   {
-   "title": "A l’ESAT Bastille, des travailleurs handicapés mènent leur première grève : « On fait 35 heures mais on dépend des allocations »",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/11/a-l-esat-bastille-des-travailleurs-handicapes-menent-leur-premiere-greve-on-fait-35-heures-mais-on-depend-des-allocations_6820733_3224.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-11T16:32:52+00:00"
-  },
-  {
-   "title": "L’Europe cible l’épargne des ménages, mais peine à les protéger davantage",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/11/l-europe-cible-l-epargne-des-menages-mais-peine-a-les-proteger-davantage_6820720_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-11T15:30:01+00:00"
-  },
-  {
-   "title": "La création d’une « clause de confiance » dans l’édition, demandée par plus de 300 auteurs, est dans l’impasse",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/11/la-creation-d-une-clause-de-confiance-dans-l-edition-demandee-par-plus-de-300-auteurs-est-dans-l-impasse_6820713_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-11T14:21:18+00:00"
-  },
-  {
    "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
    "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
@@ -1370,24 +1384,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
    "ts": "2026-12-11T13:44:53+00:00"
-  },
-  {
-   "title": "L’UE relève les taxes sur le tabac et en instaure sur le vapotage et d’autres produits nicotiniques, à partir de juillet 2028",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/11/l-union-europeenne-releve-les-taxes-sur-le-tabac-et-en-instaure-sur-le-vapotage-et-d-autres-produits-nicotiniques-a-partir-de-juillet-2028_6820705_3224.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-11T12:15:27+00:00"
-  },
-  {
-   "title": "L’insertion professionnelle après les études, enjeu déterminant pour lutter contre le chômage des jeunes",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/11/l-insertion-professionnelle-apres-les-etudes-enjeu-determinant-pour-lutter-contre-le-chomage-des-jeunes_6820702_823448.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-11T12:00:08+00:00"
-  },
-  {
-   "title": "L’utilisation de l’intelligence artificielle au travail peine à décoller, selon l’OCDE",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/11/l-utilisation-de-l-intelligence-artificielle-au-travail-peine-a-decoller-selon-l-ocde_6820699_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-11T11:30:06+00:00"
   },
   {
    "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
