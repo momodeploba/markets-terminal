@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T11:00:30+00:00",
+ "generated_at": "2026-12-12T12:21:36+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1224,10 +1224,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 47681.140625,
+   "p": 47692.191406,
    "prev": 46930.445312,
-   "chg": 750.695312,
-   "pct": 1.6,
+   "chg": 761.746094,
+   "pct": 1.62,
    "ts": "2026-12-12",
    "st": "OK",
    "h": [
@@ -1261,7 +1261,7 @@
     50420.128906,
     46876.628906,
     46930.445312,
-    47681.140625
+    47692.191406
    ]
   }
  },
@@ -1285,16 +1285,16 @@
  ],
  "news": [
   {
+   "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2026-12-12T11:14:55+00:00"
+  },
+  {
    "title": "Jean Pisani-Ferry : « L’objectif de neutralité climatique fait consensus parmi les candidats à la présidentielle 2027, mais ils divergent sur les priorités, les moyens et la stratégie pour l’atteindre »",
    "url": "https://www.lemonde.fr/idees/article/2026/12/12/jean-pisani-ferry-l-objectif-de-neutralite-climatique-fait-consensus-parmi-les-candidats-a-la-presidentielle-2027-mais-ils-divergent-sur-les-priorites-les-moyens-et-la-strategie-pour-l-atteindre_6821145_3232.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-12T09:00:21+00:00"
-  },
-  {
-   "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-12T07:37:42+00:00"
   },
   {
    "title": "Mark Carney reçoit Narendra Modi pour parachever la réconciliation entre le Canada et l’Inde après une grave crise diplomatique",
