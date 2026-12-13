@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T17:26:05+00:00",
+ "generated_at": "2026-12-13T18:24:44+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -118,10 +118,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (AUDUSD=X)",
-   "p": 0.652614,
+   "p": 0.652358,
    "prev": 0.64927,
-   "chg": 0.003344,
-   "pct": 0.51,
+   "chg": 0.003088,
+   "pct": 0.48,
    "ts": "2026-12-13",
    "st": "OK",
    "h": [
@@ -148,7 +148,7 @@
     0.6577,
     0.66008,
     0.64927,
-    0.652614
+    0.652358
    ]
   },
   "USDCHF": {
@@ -194,10 +194,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CAD=X)",
-   "p": 1.4382,
+   "p": 1.4374,
    "prev": 1.44069,
-   "chg": -0.00249,
-   "pct": -0.17,
+   "chg": -0.00329,
+   "pct": -0.23,
    "ts": "2026-12-13",
    "st": "OK",
    "h": [
@@ -224,7 +224,7 @@
     1.42473,
     1.42895,
     1.44069,
-    1.4382
+    1.4374
    ]
   },
   "EURJPY": {
@@ -232,11 +232,11 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (EURJPY=X)",
-   "p": 173.865005,
-   "prev": 175.451004,
-   "chg": -1.585999,
-   "pct": -0.9,
-   "ts": "2026-12-11",
+   "p": 173.867004,
+   "prev": 173.865005,
+   "chg": 0.001999,
+   "pct": 0.0,
+   "ts": "2026-12-13",
    "st": "OK",
    "h": [
     177.253006,
@@ -261,7 +261,8 @@
     174.300995,
     174.645996,
     175.451004,
-    173.865005
+    173.865005,
+    173.867004
    ]
   },
   "DXY": {
@@ -341,9 +342,9 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (HKD=X)",
-   "p": 7.83,
+   "p": 7.8297,
    "prev": 7.833,
-   "chg": -0.003,
+   "chg": -0.0033,
    "pct": -0.04,
    "ts": "2026-12-13",
    "st": "OK",
@@ -371,7 +372,7 @@
     7.83107,
     7.82706,
     7.833,
-    7.83
+    7.8297
    ]
   },
   "USDCNH": {
@@ -388,10 +389,10 @@
    "group": "FX Asie",
    "dec": 1,
    "src": "Yahoo Finance (KRW=X)",
-   "p": 1323.699951,
+   "p": 1324.969971,
    "prev": 1325.910034,
-   "chg": -2.210083,
-   "pct": -0.17,
+   "chg": -0.940063,
+   "pct": -0.07,
    "ts": "2026-12-13",
    "st": "OK",
    "h": [
@@ -418,7 +419,7 @@
     1317.26001,
     1317.099976,
     1325.910034,
-    1323.699951
+    1324.969971
    ]
   },
   "USDINR": {
@@ -426,10 +427,10 @@
    "group": "FX Asie",
    "dec": 2,
    "src": "Yahoo Finance (INR=X)",
-   "p": 92.419998,
+   "p": 92.318001,
    "prev": 92.746002,
-   "chg": -0.326004,
-   "pct": -0.35,
+   "chg": -0.428001,
+   "pct": -0.46,
    "ts": "2026-12-13",
    "st": "OK",
    "h": [
@@ -456,7 +457,7 @@
     92.542297,
     92.497597,
     92.746002,
-    92.419998
+    92.318001
    ]
   },
   "STI": {
@@ -1220,10 +1221,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 47807.269531,
+   "p": 48061.558594,
    "prev": 47602.0625,
-   "chg": 205.207031,
-   "pct": 0.43,
+   "chg": 459.496094,
+   "pct": 0.97,
    "ts": "2026-12-13",
    "st": "OK",
    "h": [
@@ -1257,7 +1258,7 @@
     46876.628906,
     46930.445312,
     47602.0625,
-    47807.269531
+    48061.558594
    ]
   }
  },
@@ -1284,7 +1285,7 @@
    "title": "Extension des aéroports parisiens : des compagnies aériennes françaises veulent lancer un recours contre le projet",
    "url": "https://www.lemonde.fr/economie/article/2026/12/13/extension-des-aeroports-parisiens-des-compagnies-aeriennes-francaises-veulent-lancer-un-recours-contre-le-projet_6821400_3234.html",
    "src": "Le Monde Éco",
-   "ts": "2026-12-13T17:00:11+00:00"
+   "ts": "2026-12-13T17:00:09+00:00"
   },
   {
    "title": "En Espagne, le port de Carthagène est en passe de sauver le chimiquier « Med Emre » naufragé au large d’Ibiza",
