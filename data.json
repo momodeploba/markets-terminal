@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T19:48:17+00:00",
+ "generated_at": "2026-12-13T20:53:24+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -232,10 +232,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (EURJPY=X)",
-   "p": 173.940002,
+   "p": 173.854004,
    "prev": 173.865005,
-   "chg": 0.074997,
-   "pct": 0.04,
+   "chg": -0.011002,
+   "pct": -0.01,
    "ts": "2026-12-13",
    "st": "OK",
    "h": [
@@ -262,7 +262,7 @@
     174.645996,
     175.451004,
     173.865005,
-    173.940002
+    173.854004
    ]
   },
   "DXY": {
@@ -1221,10 +1221,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 47900.230469,
+   "p": 47944.03125,
    "prev": 47602.0625,
-   "chg": 298.167969,
-   "pct": 0.63,
+   "chg": 341.96875,
+   "pct": 0.72,
    "ts": "2026-12-13",
    "st": "OK",
    "h": [
@@ -1258,7 +1258,7 @@
     46876.628906,
     46930.445312,
     47602.0625,
-    47900.230469
+    47944.03125
    ]
   }
  },
@@ -1281,6 +1281,12 @@
   }
  ],
  "news": [
+  {
+   "title": "Grève sur le RER A et les lignes L et J du Transilien : le trafic perturbé lundi par un mouvement social opposé à la concurrence",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/13/plusieurs-lignes-de-rer-et-trains-de-l-ouest-francilien-fortement-perturbees-lundi-14-decembre-par-une-greve-contre-la-concurrence_6821420_3224.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-13T20:03:04+00:00"
+  },
   {
    "title": "Extension des aéroports parisiens : des compagnies aériennes françaises veulent lancer un recours contre le projet",
    "url": "https://www.lemonde.fr/economie/article/2026/12/13/extension-des-aeroports-parisiens-des-compagnies-aeriennes-francaises-veulent-lancer-un-recours-contre-le-projet_6821400_3234.html",
@@ -1370,12 +1376,6 @@
    "url": "https://www.lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-12T23:12:42+00:00"
-  },
-  {
-   "title": "Les ministères de la santé, du travail et de l’économie visés par des cyberattaques, sans vol de données",
-   "url": "https://www.lemonde.fr/pixels/article/2026/12/12/les-ministeres-de-la-sante-du-travail-et-de-l-economie-vises-par-des-cyberattaques-sans-vol-de-donnees_6821192_4408997.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-12T20:39:51+00:00"
   },
   {
    "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
