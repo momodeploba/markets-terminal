@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T10:56:05+00:00",
+ "generated_at": "2026-12-13T12:04:48+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1220,10 +1220,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 47703.488281,
+   "p": 47569.628906,
    "prev": 47602.0625,
-   "chg": 101.425781,
-   "pct": 0.21,
+   "chg": -32.433594,
+   "pct": -0.07,
    "ts": "2026-12-13",
    "st": "OK",
    "h": [
@@ -1257,7 +1257,7 @@
     46876.628906,
     46930.445312,
     47602.0625,
-    47703.488281
+    47569.628906
    ]
   }
  },
@@ -1281,10 +1281,16 @@
  ],
  "news": [
   {
+   "title": "L’Etat accorde un prêt de quatre millions d’euros à Duralex",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/13/l-etat-accorde-un-pret-de-quatre-millions-d-euros-a-duralex_6821374_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-13T11:26:32+00:00"
+  },
+  {
    "title": "Mont-Saint-Michel : la réforme de la gouvernance de l’abbaye et des remparts formalisée par décret",
    "url": "https://www.lemonde.fr/economie/article/2026/12/13/mont-saint-michel-la-reforme-de-la-gouvernance-de-l-abbaye-et-des-remparts-formalisee-par-decret_6821369_3234.html",
    "src": "Le Monde Éco",
-   "ts": "2026-12-13T10:25:02+00:00"
+   "ts": "2026-12-13T10:25:00+00:00"
   },
   {
    "title": "Affaire Nvidia : « Pour gagner la course à l’IA, les Etats-Unis comptent plus sur leur puissance militaire et économique que sur leur supériorité technologique »",
@@ -1341,6 +1347,12 @@
    "ts": "2026-12-13T00:27:57+00:00"
   },
   {
+   "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+   "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2026-12-13T00:03:30+00:00"
+  },
+  {
    "title": "Le Canada et l’Inde signent un accord de libre-échange « historique »",
    "url": "https://www.lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html",
    "src": "Le Monde Éco",
@@ -1363,12 +1375,6 @@
    "url": "https://www.lemonde.fr/idees/article/2026/12/12/le-bitcoin-pourrait-devoir-s-appuyer-sur-des-mecanismes-de-coordination-qu-il-avait-voulu-depasser_6821191_3232.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-12T17:30:13+00:00"
-  },
-  {
-   "title": "Avec les « Panda bonds », le Brésil emprunte en yuans pour réduire sa dépendance aux Etats-Unis",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/12/avec-les-panda-bonds-le-bresil-emprunte-en-yuans-pour-reduire-sa-dependance-aux-etats-unis_6821188_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-12T16:30:07+00:00"
   },
   {
    "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
@@ -1417,12 +1423,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
    "ts": "2026-12-11T10:07:51+00:00"
-  },
-  {
-   "title": "Why packaging is becoming collectable",
-   "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-11T00:02:31+00:00"
   },
   {
    "title": "From Christmas parties to leaving dos: Should you always go to work socials?",
