@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T14:53:59+00:00",
+ "generated_at": "2026-12-13T16:01:34+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1220,10 +1220,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 47927.011719,
+   "p": 47815.679688,
    "prev": 47602.0625,
-   "chg": 324.949219,
-   "pct": 0.68,
+   "chg": 213.617188,
+   "pct": 0.45,
    "ts": "2026-12-13",
    "st": "OK",
    "h": [
@@ -1257,7 +1257,7 @@
     46876.628906,
     46930.445312,
     47602.0625,
-    47927.011719
+    47815.679688
    ]
   }
  },
@@ -1280,6 +1280,12 @@
   }
  ],
  "news": [
+  {
+   "title": "En Espagne, le port de Carthagène est en passe de sauver le chimiquier « Med Emre » naufragé au large d’Ibiza",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/13/en-espagne-le-port-de-carthagene-est-en-passe-de-sauver-le-chimiquier-med-emre-naufrage-au-large-d-ibiza_6821391_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-13T15:00:03+00:00"
+  },
   {
    "title": "L’Etat accorde un prêt de quatre millions d’euros à Duralex",
    "url": "https://www.lemonde.fr/economie/article/2026/12/13/l-etat-accorde-un-pret-de-quatre-millions-d-euros-a-duralex_6821374_3234.html",
@@ -1323,7 +1329,7 @@
    "ts": "2026-12-13T05:00:09+00:00"
   },
   {
-   "title": "En Seine-Maritime et dans l’Eure, deux maires mettent en place une aide au carburant : « J’ai déjà fait un plein avec, c’est toujours bon à prendre »",
+   "title": "En Seine-Maritime et dans l’Eure, des maires mettent en place une aide au carburant : « J’ai déjà fait un plein avec, c’est toujours bon à prendre »",
    "url": "https://www.lemonde.fr/politique/article/2026/12/13/en-seine-maritime-et-dans-l-eure-deux-maires-mettent-en-place-une-aide-au-carburant-j-ai-deja-fait-un-plein-avec-c-est-toujours-bon-a-prendre_6821336_823448.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-13T04:00:09+00:00"
@@ -1369,12 +1375,6 @@
    "url": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-l-etat-et-ses-operateurs-assumeront-plus-de-la-moitie-de-l-effort-supplementaire-de-4-milliards-d-euros-annonce-le-ministre-de-l-economie-roland-lescure_6821203_823448.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-12T20:05:45+00:00"
-  },
-  {
-   "title": "« Le bitcoin pourrait devoir s’appuyer sur des mécanismes de coordination qu’il avait voulu dépasser »",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/12/le-bitcoin-pourrait-devoir-s-appuyer-sur-des-mecanismes-de-coordination-qu-il-avait-voulu-depasser_6821191_3232.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-12T17:30:13+00:00"
   },
   {
    "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
