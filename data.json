@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T12:04:48+00:00",
+ "generated_at": "2026-12-13T13:43:41+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1186,10 +1186,10 @@
    "group": "Commos & Crypto",
    "dec": 3,
    "src": "Yahoo Finance (HG=F)",
-   "p": 5.464,
+   "p": 5.389,
    "prev": 5.475,
-   "chg": -0.011,
-   "pct": -0.2,
+   "chg": -0.086,
+   "pct": -1.57,
    "ts": "2026-12-11",
    "st": "OK",
    "h": [
@@ -1212,7 +1212,7 @@
     5.5025,
     5.5785,
     5.475,
-    5.464
+    5.389
    ]
   },
   "BTC": {
@@ -1220,10 +1220,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 47569.628906,
+   "p": 47937.519531,
    "prev": 47602.0625,
-   "chg": -32.433594,
-   "pct": -0.07,
+   "chg": 335.457031,
+   "pct": 0.7,
    "ts": "2026-12-13",
    "st": "OK",
    "h": [
@@ -1257,7 +1257,7 @@
     46876.628906,
     46930.445312,
     47602.0625,
-    47569.628906
+    47937.519531
    ]
   }
  },
@@ -1332,7 +1332,7 @@
    "title": "Au Vietnam, bienvenue à « VinCity », la ville où tout est construit et contrôlé par Vingroup : immeubles, écoles, hôpital, université, voitures…",
    "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/13/au-vietnam-bienvenue-a-vincity-la-ville-ou-tout-est-construit-et-controle-par-vingroup-immeubles-ecoles-hopital-universite-voitures_6821302_4500055.html",
    "src": "Le Monde Éco",
-   "ts": "2026-12-13T03:00:09+00:00"
+   "ts": "2026-12-13T03:00:05+00:00"
   },
   {
    "title": "How to keep your parcels safe from thieves ahead of Christmas",
