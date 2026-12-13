@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T03:02:31+00:00",
+ "generated_at": "2026-12-13T05:12:14+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -122,7 +122,7 @@
    "prev": 0.64927,
    "chg": 0.003344,
    "pct": 0.51,
-   "ts": "2026-12-12",
+   "ts": "2026-12-13",
    "st": "OK",
    "h": [
     0.686964,
@@ -276,7 +276,6 @@
    "ts": "2026-12-11",
    "st": "OK",
    "h": [
-    103.169998,
     103.410004,
     103.550003,
     103.489998,
@@ -393,7 +392,7 @@
    "prev": 1325.910034,
    "chg": -2.210083,
    "pct": -0.17,
-   "ts": "2026-12-12",
+   "ts": "2026-12-13",
    "st": "OK",
    "h": [
     1341.910034,
@@ -431,7 +430,7 @@
    "prev": 92.746002,
    "chg": -0.326004,
    "pct": -0.35,
-   "ts": "2026-12-12",
+   "ts": "2026-12-13",
    "st": "OK",
    "h": [
     93.925003,
@@ -1092,7 +1091,6 @@
    "ts": "2026-12-11",
    "st": "OK",
    "h": [
-    3885.300049,
     3886.300049,
     3853.0,
     3864.199951,
@@ -1120,14 +1118,13 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (BZ=F)",
-   "p": 84.769997,
+   "p": 83.040001,
    "prev": 90.18,
-   "chg": -5.410004,
-   "pct": -6.0,
+   "chg": -7.139999,
+   "pct": -7.92,
    "ts": "2026-12-11",
    "st": "OK",
    "h": [
-    95.82,
     95.839996,
     92.440002,
     93.139999,
@@ -1147,7 +1144,7 @@
     90.75,
     89.699997,
     90.18,
-    84.769997
+    83.040001
    ]
   },
   "WTI": {
@@ -1162,7 +1159,6 @@
    "ts": "2026-12-11",
    "st": "OK",
    "h": [
-    88.739998,
     88.559998,
     85.720001,
     86.010002,
@@ -1190,14 +1186,13 @@
    "group": "Commos & Crypto",
    "dec": 3,
    "src": "Yahoo Finance (HG=F)",
-   "p": 5.389,
+   "p": 5.464,
    "prev": 5.475,
-   "chg": -0.086,
-   "pct": -1.57,
+   "chg": -0.011,
+   "pct": -0.2,
    "ts": "2026-12-11",
    "st": "OK",
    "h": [
-    6.1825,
     6.0795,
     5.9975,
     5.976,
@@ -1217,7 +1212,7 @@
     5.5025,
     5.5785,
     5.475,
-    5.389
+    5.464
    ]
   },
   "BTC": {
@@ -1225,10 +1220,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 47960.929688,
+   "p": 48408.679688,
    "prev": 46930.445312,
-   "chg": 1030.484375,
-   "pct": 2.2,
+   "chg": 1478.234375,
+   "pct": 3.15,
    "ts": "2026-12-13",
    "st": "OK",
    "h": [
@@ -1261,7 +1256,7 @@
     50420.128906,
     46876.628906,
     46930.445312,
-    47960.929688
+    48408.679688
    ]
   }
  },
@@ -1284,6 +1279,30 @@
   }
  ],
  "news": [
+  {
+   "title": "Mercedes Erra, publicitaire : « Une fois passé la frontière franco-espagnole, je n’ai plus été la même »",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/13/mercedes-erra-publicitaire-une-fois-passe-la-frontiere-franco-espagnole-je-n-ai-plus-ete-la-meme_6821348_3224.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-13T05:00:33+00:00"
+  },
+  {
+   "title": "PEA : changer de banque ou de courtier, un transfert qui peut virer au parcours du combattant",
+   "url": "https://www.lemonde.fr/argent/article/2026/12/13/pea-changer-de-banque-ou-de-courtier-un-transfert-qui-peut-virer-au-parcours-du-combattant_6821343_1657007.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-13T05:00:09+00:00"
+  },
+  {
+   "title": "En Seine-Maritime et dans l’Eure, deux maires mettent en place une aide au carburant : « J’ai déjà fait un plein avec, c’est toujours bon à prendre »",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/13/en-seine-maritime-et-dans-l-eure-deux-maires-mettent-en-place-une-aide-au-carburant-j-ai-deja-fait-un-plein-avec-c-est-toujours-bon-a-prendre_6821336_823448.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-13T04:00:09+00:00"
+  },
+  {
+   "title": "Au Vietnam, bienvenue à « VinCity », la ville où tout est construit et contrôlé par Vingroup : immeubles, écoles, hôpital, université, voitures…",
+   "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/13/au-vietnam-bienvenue-a-vincity-la-ville-ou-tout-est-construit-et-controle-par-vingroup-immeubles-ecoles-hopital-universite-voitures_6821302_4500055.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-13T03:00:09+00:00"
+  },
   {
    "title": "Le Canada et l’Inde signent un accord de libre-échange « historique »",
    "url": "https://www.lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html",
@@ -1345,34 +1364,10 @@
    "ts": "2026-12-12T11:14:55+00:00"
   },
   {
-   "title": "Jean Pisani-Ferry : « L’objectif de neutralité climatique fait consensus parmi les candidats à la présidentielle 2027, mais ils divergent sur les priorités, les moyens et la stratégie pour l’atteindre »",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/12/jean-pisani-ferry-l-objectif-de-neutralite-climatique-fait-consensus-parmi-les-candidats-a-la-presidentielle-2027-mais-ils-divergent-sur-les-priorites-les-moyens-et-la-strategie-pour-l-atteindre_6821145_3232.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-12T09:00:21+00:00"
-  },
-  {
    "title": "Lego owner set to take over UK theme park giant",
    "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
    "ts": "2026-12-12T07:25:38+00:00"
-  },
-  {
-   "title": "Mark Carney reçoit Narendra Modi pour parachever la réconciliation entre le Canada et l’Inde après une grave crise diplomatique",
-   "url": "https://www.lemonde.fr/international/article/2026/12/12/mark-carney-recoit-narendra-modi-pour-parachever-la-reconciliation-entre-le-canada-et-l-inde-apres-une-grave-crise-diplomatique_6821132_3210.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-12T06:51:37+00:00"
-  },
-  {
-   "title": "Vétuste et surchargé, le réseau électrique britannique peine à alimenter les centres de données",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/12/vetuste-et-surcharge-le-reseau-electrique-britannique-peine-a-alimenter-les-centres-de-donnees_6821127_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-12T06:00:11+00:00"
-  },
-  {
-   "title": "L’Europe du Nord met un coup de frein sur les data centers",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/12/l-europe-du-nord-met-un-coup-de-frein-sur-les-data-centers_6821125_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-12T05:30:17+00:00"
   },
   {
    "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
