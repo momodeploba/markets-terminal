@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T09:19:35+00:00",
+ "generated_at": "2026-12-13T10:56:05+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1220,10 +1220,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 48215.691406,
+   "p": 47703.488281,
    "prev": 47602.0625,
-   "chg": 613.628906,
-   "pct": 1.29,
+   "chg": 101.425781,
+   "pct": 0.21,
    "ts": "2026-12-13",
    "st": "OK",
    "h": [
@@ -1257,7 +1257,7 @@
     46876.628906,
     46930.445312,
     47602.0625,
-    48215.691406
+    47703.488281
    ]
   }
  },
@@ -1280,6 +1280,12 @@
   }
  ],
  "news": [
+  {
+   "title": "Mont-Saint-Michel : la réforme de la gouvernance de l’abbaye et des remparts formalisée par décret",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/13/mont-saint-michel-la-reforme-de-la-gouvernance-de-l-abbaye-et-des-remparts-formalisee-par-decret_6821369_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-13T10:25:02+00:00"
+  },
   {
    "title": "Affaire Nvidia : « Pour gagner la course à l’IA, les Etats-Unis comptent plus sur leur puissance militaire et économique que sur leur supériorité technologique »",
    "url": "https://www.lemonde.fr/idees/article/2026/12/13/affaire-nvidia-pour-gagner-la-course-a-l-ia-les-etats-unis-comptent-plus-sur-leur-puissance-militaire-et-economique-que-sur-leur-superiorite-technologique_6821364_3232.html",
@@ -1344,7 +1350,7 @@
    "title": "Les ministères de la santé, du travail et de l’économie visés par des cyberattaques, sans vol de données",
    "url": "https://www.lemonde.fr/pixels/article/2026/12/12/les-ministeres-de-la-sante-du-travail-et-de-l-economie-vises-par-des-cyberattaques-sans-vol-de-donnees_6821192_4408997.html",
    "src": "Le Monde Éco",
-   "ts": "2026-12-12T20:39:54+00:00"
+   "ts": "2026-12-12T20:39:51+00:00"
   },
   {
    "title": "Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le ministre de l’économie, Roland Lescure",
@@ -1369,12 +1375,6 @@
    "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
    "src": "CNBC Markets",
    "ts": "2026-12-12T16:28:45+00:00"
-  },
-  {
-   "title": "« Le bitcoin n’a tenu aucune de ses promesses profondes, l’effondrement ne fait que commencer »",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/12/le-bitcoin-n-a-tenu-aucune-de-ses-promesses-profondes-l-effondrement-ne-fait-que-commencer_6821179_3232.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-12T15:00:09+00:00"
   },
   {
    "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
