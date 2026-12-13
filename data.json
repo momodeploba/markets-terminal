@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T16:01:34+00:00",
+ "generated_at": "2026-12-13T17:26:05+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1220,10 +1220,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 47815.679688,
+   "p": 47807.269531,
    "prev": 47602.0625,
-   "chg": 213.617188,
-   "pct": 0.45,
+   "chg": 205.207031,
+   "pct": 0.43,
    "ts": "2026-12-13",
    "st": "OK",
    "h": [
@@ -1257,7 +1257,7 @@
     46876.628906,
     46930.445312,
     47602.0625,
-    47815.679688
+    47807.269531
    ]
   }
  },
@@ -1280,6 +1280,12 @@
   }
  ],
  "news": [
+  {
+   "title": "Extension des aéroports parisiens : des compagnies aériennes françaises veulent lancer un recours contre le projet",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/13/extension-des-aeroports-parisiens-des-compagnies-aeriennes-francaises-veulent-lancer-un-recours-contre-le-projet_6821400_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-13T17:00:11+00:00"
+  },
   {
    "title": "En Espagne, le port de Carthagène est en passe de sauver le chimiquier « Med Emre » naufragé au large d’Ibiza",
    "url": "https://www.lemonde.fr/economie/article/2026/12/13/en-espagne-le-port-de-carthagene-est-en-passe-de-sauver-le-chimiquier-med-emre-naufrage-au-large-d-ibiza_6821391_3234.html",
@@ -1369,12 +1375,6 @@
    "url": "https://www.lemonde.fr/pixels/article/2026/12/12/les-ministeres-de-la-sante-du-travail-et-de-l-economie-vises-par-des-cyberattaques-sans-vol-de-donnees_6821192_4408997.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-12T20:39:51+00:00"
-  },
-  {
-   "title": "Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le ministre de l’économie, Roland Lescure",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-l-etat-et-ses-operateurs-assumeront-plus-de-la-moitie-de-l-effort-supplementaire-de-4-milliards-d-euros-annonce-le-ministre-de-l-economie-roland-lescure_6821203_823448.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-12T20:05:45+00:00"
   },
   {
    "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
