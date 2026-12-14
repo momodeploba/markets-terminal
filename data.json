@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-14T11:11:44+00:00",
+ "generated_at": "2026-12-14T13:02:30+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (EURUSD=X)",
-   "p": 1.076079,
+   "p": 1.075963,
    "prev": 1.076195,
-   "chg": -0.000116,
-   "pct": -0.01,
+   "chg": -0.000232,
+   "pct": -0.02,
    "ts": "2026-12-14",
    "st": "OK",
    "h": [
@@ -33,7 +33,7 @@
     1.086602,
     1.089206,
     1.076195,
-    1.076079
+    1.075963
    ]
   },
   "USDJPY": {
@@ -41,10 +41,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (JPY=X)",
-   "p": 161.947998,
+   "p": 161.862,
    "prev": 161.559998,
-   "chg": 0.388,
-   "pct": 0.24,
+   "chg": 0.302002,
+   "pct": 0.19,
    "ts": "2026-12-14",
    "st": "OK",
    "h": [
@@ -68,7 +68,7 @@
     160.733994,
     161.093994,
     161.559998,
-    161.947998
+    161.862
    ]
   },
   "GBPUSD": {
@@ -76,10 +76,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (GBPUSD=X)",
-   "p": 1.288726,
+   "p": 1.287648,
    "prev": 1.290772,
-   "chg": -0.002046,
-   "pct": -0.16,
+   "chg": -0.003125,
+   "pct": -0.24,
    "ts": "2026-12-14",
    "st": "OK",
    "h": [
@@ -103,7 +103,7 @@
     1.301643,
     1.30504,
     1.290772,
-    1.288726
+    1.287648
    ]
   },
   "AUDUSD": {
@@ -111,10 +111,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (AUDUSD=X)",
-   "p": 0.649984,
+   "p": 0.648803,
    "prev": 0.64927,
-   "chg": 0.000714,
-   "pct": 0.11,
+   "chg": -0.000467,
+   "pct": -0.07,
    "ts": "2026-12-14",
    "st": "OK",
    "h": [
@@ -138,7 +138,7 @@
     0.6577,
     0.66008,
     0.64927,
-    0.649984
+    0.648803
    ]
   },
   "USDCHF": {
@@ -146,10 +146,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CHF=X)",
-   "p": 0.86487,
+   "p": 0.86524,
    "prev": 0.86505,
-   "chg": -0.00018,
-   "pct": -0.02,
+   "chg": 0.00019,
+   "pct": 0.02,
    "ts": "2026-12-14",
    "st": "OK",
    "h": [
@@ -173,7 +173,7 @@
     0.85581,
     0.85341,
     0.86505,
-    0.86487
+    0.86524
    ]
   },
   "USDCAD": {
@@ -181,10 +181,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CAD=X)",
-   "p": 1.43952,
+   "p": 1.44173,
    "prev": 1.44069,
-   "chg": -0.00117,
-   "pct": -0.08,
+   "chg": 0.00104,
+   "pct": 0.07,
    "ts": "2026-12-14",
    "st": "OK",
    "h": [
@@ -208,7 +208,7 @@
     1.42473,
     1.42895,
     1.44069,
-    1.43952
+    1.44173
    ]
   },
   "EURJPY": {
@@ -216,10 +216,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (EURJPY=X)",
-   "p": 174.216995,
+   "p": 174.102005,
    "prev": 173.865005,
-   "chg": 0.35199,
-   "pct": 0.2,
+   "chg": 0.237,
+   "pct": 0.14,
    "ts": "2026-12-14",
    "st": "OK",
    "h": [
@@ -243,7 +243,7 @@
     174.645996,
     175.451004,
     173.865005,
-    174.216995
+    174.102005
    ]
   },
   "DXY": {
@@ -251,10 +251,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (DX-Y.NYB)",
-   "p": 105.731003,
+   "p": 105.746002,
    "prev": 105.510002,
-   "chg": 0.221001,
-   "pct": 0.21,
+   "chg": 0.236,
+   "pct": 0.22,
    "ts": "2026-12-14",
    "st": "OK",
    "h": [
@@ -277,7 +277,7 @@
     104.650002,
     105.669998,
     105.510002,
-    105.731003
+    105.746002
    ]
   },
   "USDSGD": {
@@ -285,9 +285,9 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (SGD=X)",
-   "p": 1.29881,
+   "p": 1.29883,
    "prev": 1.2976,
-   "chg": 0.00121,
+   "chg": 0.00123,
    "pct": 0.09,
    "ts": "2026-12-14",
    "st": "OK",
@@ -312,7 +312,7 @@
     1.29316,
     1.29144,
     1.2976,
-    1.29881
+    1.29883
    ]
   },
   "USDHKD": {
@@ -364,10 +364,10 @@
    "group": "FX Asie",
    "dec": 1,
    "src": "Yahoo Finance (KRW=X)",
-   "p": 1326.300049,
+   "p": 1325.050049,
    "prev": 1325.910034,
-   "chg": 0.390015,
-   "pct": 0.03,
+   "chg": -0.859985,
+   "pct": -0.06,
    "ts": "2026-12-14",
    "st": "OK",
    "h": [
@@ -391,7 +391,7 @@
     1317.26001,
     1317.099976,
     1325.910034,
-    1326.300049
+    1325.050049
    ]
   },
   "USDINR": {
@@ -713,10 +713,10 @@
    "group": "Actions US/EU",
    "dec": 2,
    "src": "Yahoo Finance (^STOXX50E)",
-   "p": 6079.810059,
+   "p": 6090.049805,
    "prev": 6075.430176,
-   "chg": 4.379883,
-   "pct": 0.07,
+   "chg": 14.619629,
+   "pct": 0.24,
    "ts": "2026-12-14",
    "st": "OK",
    "h": [
@@ -740,7 +740,7 @@
     6210.299805,
     6120.959961,
     6075.430176,
-    6079.810059
+    6090.049805
    ]
   },
   "CAC": {
@@ -748,10 +748,10 @@
    "group": "Actions US/EU",
    "dec": 2,
    "src": "Yahoo Finance (^FCHI)",
-   "p": 8235.669922,
+   "p": 8249.179688,
    "prev": 8230.290039,
-   "chg": 5.379883,
-   "pct": 0.07,
+   "chg": 18.889648,
+   "pct": 0.23,
    "ts": "2026-12-14",
    "st": "OK",
    "h": [
@@ -775,7 +775,7 @@
     8375.780273,
     8260.80957,
     8230.290039,
-    8235.669922
+    8249.179688
    ]
   },
   "DAX": {
@@ -783,10 +783,10 @@
    "group": "Actions US/EU",
    "dec": 2,
    "src": "Yahoo Finance (^GDAXI)",
-   "p": 25297.439453,
+   "p": 25397.550781,
    "prev": 25315.599609,
-   "chg": -18.160156,
-   "pct": -0.07,
+   "chg": 81.951172,
+   "pct": 0.32,
    "ts": "2026-12-14",
    "st": "OK",
    "h": [
@@ -810,7 +810,7 @@
     25975.259766,
     25605.050781,
     25315.599609,
-    25297.439453
+    25397.550781
    ]
   },
   "UKX": {
@@ -818,10 +818,10 @@
    "group": "Actions US/EU",
    "dec": 2,
    "src": "Yahoo Finance (^FTSE)",
-   "p": 10779.05957,
+   "p": 10795.570312,
    "prev": 10790.900391,
-   "chg": -11.84082,
-   "pct": -0.11,
+   "chg": 4.669922,
+   "pct": 0.04,
    "ts": "2026-12-14",
    "st": "OK",
    "h": [
@@ -845,7 +845,7 @@
     10978.200195,
     10877.299805,
     10790.900391,
-    10779.05957
+    10795.570312
    ]
   },
   "VIX": {
@@ -853,10 +853,10 @@
    "group": "Actions US/EU",
    "dec": 2,
    "src": "Yahoo Finance (^VIX)",
-   "p": 23.82,
+   "p": 23.620001,
    "prev": 23.25,
-   "chg": 0.57,
-   "pct": 2.45,
+   "chg": 0.370001,
+   "pct": 1.59,
    "ts": "2026-12-14",
    "st": "OK",
    "h": [
@@ -880,7 +880,7 @@
     20.73,
     26.23,
     23.25,
-    23.82
+    23.620001
    ]
   },
   "US3M": {
@@ -1032,10 +1032,10 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (GC=F)",
-   "p": 3703.100098,
+   "p": 3738.600098,
    "prev": 3743.699951,
-   "chg": -40.599854,
-   "pct": -1.08,
+   "chg": -5.099854,
+   "pct": -0.14,
    "ts": "2026-12-14",
    "st": "OK",
    "h": [
@@ -1058,7 +1058,7 @@
     3801.800049,
     3745.800049,
     3743.699951,
-    3703.100098
+    3738.600098
    ]
   },
   "BRENT": {
@@ -1066,10 +1066,10 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (BZ=F)",
-   "p": 85.82,
+   "p": 85.309998,
    "prev": 84.769997,
-   "chg": 1.050003,
-   "pct": 1.24,
+   "chg": 0.540001,
+   "pct": 0.64,
    "ts": "2026-12-14",
    "st": "OK",
    "h": [
@@ -1092,7 +1092,7 @@
     89.699997,
     90.18,
     84.769997,
-    85.82
+    85.309998
    ]
   },
   "WTI": {
@@ -1100,10 +1100,10 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (CL=F)",
-   "p": 78.209999,
+   "p": 77.639999,
    "prev": 77.199997,
-   "chg": 1.010002,
-   "pct": 1.31,
+   "chg": 0.440002,
+   "pct": 0.57,
    "ts": "2026-12-14",
    "st": "OK",
    "h": [
@@ -1126,7 +1126,7 @@
     82.010002,
     81.910004,
     77.199997,
-    78.209999
+    77.639999
    ]
   },
   "HG": {
@@ -1134,10 +1134,10 @@
    "group": "Commos & Crypto",
    "dec": 3,
    "src": "Yahoo Finance (HG=F)",
-   "p": 5.372,
+   "p": 5.3935,
    "prev": 5.389,
-   "chg": -0.017,
-   "pct": -0.32,
+   "chg": 0.0045,
+   "pct": 0.08,
    "ts": "2026-12-14",
    "st": "OK",
    "h": [
@@ -1160,7 +1160,7 @@
     5.5785,
     5.475,
     5.389,
-    5.372
+    5.3935
    ]
   },
   "BTC": {
@@ -1168,10 +1168,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 46890.988281,
+   "p": 46762.988281,
    "prev": 47585.773438,
-   "chg": -694.785156,
-   "pct": -1.46,
+   "chg": -822.785156,
+   "pct": -1.73,
    "ts": "2026-12-14",
    "st": "OK",
    "h": [
@@ -1205,7 +1205,7 @@
     46930.445312,
     47602.0625,
     47585.773438,
-    46890.988281
+    46762.988281
    ]
   }
  },
@@ -1229,6 +1229,30 @@
  ],
  "news": [
   {
+   "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+   "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2026-12-14T12:53:07+00:00"
+  },
+  {
+   "title": "Paris-Amsterdam en train : la compagnie low cost GoVolta met fin au monopole d’Eurostar sur le trajet",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/14/paris-amsterdam-en-train-une-compagnie-low-cost-met-fin-au-monopole-d-eurostar-sur-le-trajet-selon-l-operateur-neerlandais_6821560_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-14T12:31:52+00:00"
+  },
+  {
+   "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+   "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2026-12-14T12:31:22+00:00"
+  },
+  {
+   "title": "Tour Eiffel : Isabelle Knafou devient nouvelle directrice générale, après l’affaire de l’éviction d’employées qui avait embarrassée son prédécesseur",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/14/tour-eiffel-isabelle-knafou-devient-nouvelle-directrice-generale-apres-l-affaire-de-l-eviction-d-employees-qui-avait-embarrassee-son-predecesseur_6821558_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-14T12:10:14+00:00"
+  },
+  {
    "title": "En Turquie, la bataille du salaire minimum sur fond de colère sociale et de calculs électoraux",
    "url": "https://www.lemonde.fr/economie/article/2026/12/14/en-turquie-la-bataille-du-salaire-minimum-sur-fond-de-colere-sociale-et-de-calculs-electoraux_6821555_3234.html",
    "src": "Le Monde Éco",
@@ -1238,19 +1262,7 @@
    "title": "Près de quatre salariés sur dix ont perdu du pouvoir d’achat depuis 2021",
    "url": "https://www.lemonde.fr/economie/article/2026/12/14/pres-de-quatre-salaries-sur-dix-ont-perdu-du-pouvoir-d-achat-depuis-2021_6821552_3234.html",
    "src": "Le Monde Éco",
-   "ts": "2026-12-14T10:26:31+00:00"
-  },
-  {
-   "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-   "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-14T10:01:31+00:00"
-  },
-  {
-   "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-   "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-14T09:52:15+00:00"
+   "ts": "2026-12-14T10:26:28+00:00"
   },
   {
    "title": "« Ouvrir la boîte de Pandore de la rémunération des dépôts, c’est remettre en cause le crédit immobilier à taux fixe pour tous »",
@@ -1265,10 +1277,10 @@
    "ts": "2026-12-14T09:14:04+00:00"
   },
   {
-   "title": "« Tout à une livre » : l’impossible promesse de Poundland rattrapé par l’inflation et la concurrence",
+   "title": "« Tout à une livre » : l’impossible promesse de Poundland, au Royaume-Uni, rattrapé par l’inflation et la concurrence",
    "url": "https://www.lemonde.fr/economie/article/2026/12/14/tout-a-une-livre-l-impossible-promesse-de-poundland-rattrape-par-l-inflation-et-la-concurrence_6821538_3234.html",
    "src": "Le Monde Éco",
-   "ts": "2026-12-14T09:00:18+00:00"
+   "ts": "2026-12-14T09:00:09+00:00"
   },
   {
    "title": "Ile-de-France : trois lignes de RER et trains régionaux perturbées par une grève contre la concurrence",
@@ -1299,18 +1311,6 @@
    "url": "https://www.lemonde.fr/afrique/article/2026/12/14/le-maroc-et-la-tunisie-victimes-collaterales-de-la-loi-sur-le-made-in-europe-dans-le-secteur-automobile_6821521_3212.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-14T06:00:15+00:00"
-  },
-  {
-   "title": "Avec ses « skattelistene », la Norvège dévoile les revenus, le patrimoine et les impôts payés par des personnalités et des citoyens ordinaires",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/14/avec-ses-skattelistene-la-norvege-devoile-les-revenus-le-patrimoine-et-les-impots-payes-par-des-personnalites-et-des-citoyens-ordinaires_6821517_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-14T05:15:08+00:00"
-  },
-  {
-   "title": "« Se préoccuper du patrimoine des enfants dès leur naissance traduit les doutes de nos sociétés sur leur capacité à assurer la prospérité des générations futures »",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/14/se-preoccuper-du-patrimoine-des-enfants-des-leur-naissance-traduit-les-doutes-de-nos-societes-sur-leur-capacite-a-assurer-la-prosperite-des-generations-futures_6821516_3232.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-14T05:10:01+00:00"
   },
   {
    "title": "Anthropic boss says 'we don't know how' AI models work",
