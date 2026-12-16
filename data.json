@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-16T21:23:02+00:00",
+ "generated_at": "2026-12-16T22:11:21+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (EURUSD=X)",
-   "p": 1.067122,
+   "p": 1.067578,
    "prev": 1.074322,
-   "chg": -0.0072,
-   "pct": -0.67,
+   "chg": -0.006744,
+   "pct": -0.63,
    "ts": "2026-12-16",
    "st": "OK",
    "h": [
@@ -35,7 +35,7 @@
     1.076195,
     1.078493,
     1.074322,
-    1.067122
+    1.067578
    ]
   },
   "USDJPY": {
@@ -43,10 +43,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (JPY=X)",
-   "p": 162.199997,
+   "p": 162.145004,
    "prev": 161.761993,
-   "chg": 0.438004,
-   "pct": 0.27,
+   "chg": 0.383011,
+   "pct": 0.24,
    "ts": "2026-12-16",
    "st": "OK",
    "h": [
@@ -72,7 +72,7 @@
     161.559998,
     161.410004,
     161.761993,
-    162.199997
+    162.145004
    ]
   },
   "GBPUSD": {
@@ -80,10 +80,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (GBPUSD=X)",
-   "p": 1.275608,
+   "p": 1.275022,
    "prev": 1.284852,
-   "chg": -0.009244,
-   "pct": -0.72,
+   "chg": -0.009829,
+   "pct": -0.77,
    "ts": "2026-12-16",
    "st": "OK",
    "h": [
@@ -109,7 +109,7 @@
     1.290772,
     1.291723,
     1.284852,
-    1.275608
+    1.275022
    ]
   },
   "AUDUSD": {
@@ -117,10 +117,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (AUDUSD=X)",
-   "p": 0.638978,
+   "p": 0.639264,
    "prev": 0.64537,
-   "chg": -0.006392,
-   "pct": -0.99,
+   "chg": -0.006106,
+   "pct": -0.95,
    "ts": "2026-12-16",
    "st": "OK",
    "h": [
@@ -146,7 +146,7 @@
     0.64927,
     0.652333,
     0.64537,
-    0.638978
+    0.639264
    ]
   },
   "USDCHF": {
@@ -154,10 +154,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CHF=X)",
-   "p": 0.87297,
+   "p": 0.872,
    "prev": 0.86658,
-   "chg": 0.00639,
-   "pct": 0.74,
+   "chg": 0.00542,
+   "pct": 0.63,
    "ts": "2026-12-16",
    "st": "OK",
    "h": [
@@ -183,7 +183,7 @@
     0.86505,
     0.86262,
     0.86658,
-    0.87297
+    0.872
    ]
   },
   "USDCAD": {
@@ -191,10 +191,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CAD=X)",
-   "p": 1.44797,
+   "p": 1.4481,
    "prev": 1.44268,
-   "chg": 0.00529,
-   "pct": 0.37,
+   "chg": 0.00542,
+   "pct": 0.38,
    "ts": "2026-12-16",
    "st": "OK",
    "h": [
@@ -220,7 +220,7 @@
     1.44069,
     1.43798,
     1.44268,
-    1.44797
+    1.4481
    ]
   },
   "EURJPY": {
@@ -228,10 +228,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (EURJPY=X)",
-   "p": 173.035995,
+   "p": 173.011002,
    "prev": 173.778,
-   "chg": -0.742004,
-   "pct": -0.43,
+   "chg": -0.766998,
+   "pct": -0.44,
    "ts": "2026-12-16",
    "st": "OK",
    "h": [
@@ -257,7 +257,7 @@
     173.865005,
     174.069,
     173.778,
-    173.035995
+    173.011002
    ]
   },
   "DXY": {
@@ -265,9 +265,9 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (DX-Y.NYB)",
-   "p": 106.592003,
+   "p": 106.586998,
    "prev": 105.720001,
-   "chg": 0.872002,
+   "chg": 0.866997,
    "pct": 0.82,
    "ts": "2026-12-16",
    "st": "OK",
@@ -293,7 +293,7 @@
     105.510002,
     105.919998,
     105.720001,
-    106.592003
+    106.586998
    ]
   },
   "USDSGD": {
@@ -301,10 +301,10 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (SGD=X)",
-   "p": 1.30437,
+   "p": 1.30273,
    "prev": 1.29908,
-   "chg": 0.00529,
-   "pct": 0.41,
+   "chg": 0.00365,
+   "pct": 0.28,
    "ts": "2026-12-16",
    "st": "OK",
    "h": [
@@ -330,7 +330,7 @@
     1.2976,
     1.29662,
     1.29908,
-    1.30437
+    1.30273
    ]
   },
   "USDHKD": {
@@ -338,9 +338,9 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (HKD=X)",
-   "p": 7.8348,
+   "p": 7.8349,
    "prev": 7.83309,
-   "chg": 0.00171,
+   "chg": 0.00181,
    "pct": 0.02,
    "ts": "2026-12-16",
    "st": "OK",
@@ -367,7 +367,7 @@
     7.833,
     7.83032,
     7.83309,
-    7.8348
+    7.8349
    ]
   },
   "USDCNH": {
@@ -384,10 +384,10 @@
    "group": "FX Asie",
    "dec": 1,
    "src": "Yahoo Finance (KRW=X)",
-   "p": 1355.130005,
+   "p": 1354.930054,
    "prev": 1323.23999,
-   "chg": 31.890015,
-   "pct": 2.41,
+   "chg": 31.690063,
+   "pct": 2.39,
    "ts": "2026-12-16",
    "st": "OK",
    "h": [
@@ -413,7 +413,7 @@
     1325.910034,
     1323.319946,
     1323.23999,
-    1355.130005
+    1354.930054
    ]
   },
   "USDINR": {
@@ -892,10 +892,10 @@
    "group": "Actions US/EU",
    "dec": 2,
    "src": "Yahoo Finance (^VIX)",
-   "p": 23.74,
+   "p": 23.77,
    "prev": 25.4,
-   "chg": -1.66,
-   "pct": -6.54,
+   "chg": -1.629999,
+   "pct": -6.42,
    "ts": "2026-12-16",
    "st": "OK",
    "h": [
@@ -921,7 +921,7 @@
     23.25,
     24.610001,
     25.4,
-    23.74
+    23.77
    ]
   },
   "US3M": {
@@ -1073,10 +1073,10 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (GC=F)",
-   "p": 3676.199951,
+   "p": 3676.5,
    "prev": 3738.100098,
-   "chg": -61.900146,
-   "pct": -1.66,
+   "chg": -61.600098,
+   "pct": -1.65,
    "ts": "2026-12-16",
    "st": "OK",
    "h": [
@@ -1101,7 +1101,7 @@
     3743.699951,
     3689.600098,
     3738.100098,
-    3676.199951
+    3676.5
    ]
   },
   "BRENT": {
@@ -1109,10 +1109,10 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (BZ=F)",
-   "p": 85.0,
+   "p": 84.889999,
    "prev": 83.169998,
-   "chg": 1.830002,
-   "pct": 2.2,
+   "chg": 1.720001,
+   "pct": 2.07,
    "ts": "2026-12-16",
    "st": "OK",
    "h": [
@@ -1137,7 +1137,7 @@
     84.769997,
     84.779999,
     83.169998,
-    85.0
+    84.889999
    ]
   },
   "WTI": {
@@ -1145,10 +1145,10 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (CL=F)",
-   "p": 78.830002,
+   "p": 78.720001,
    "prev": 76.080002,
-   "chg": 2.75,
-   "pct": 3.61,
+   "chg": 2.639999,
+   "pct": 3.47,
    "ts": "2026-12-16",
    "st": "OK",
    "h": [
@@ -1173,7 +1173,7 @@
     77.199997,
     77.519997,
     76.080002,
-    78.830002
+    78.720001
    ]
   },
   "HG": {
@@ -1181,10 +1181,10 @@
    "group": "Commos & Crypto",
    "dec": 3,
    "src": "Yahoo Finance (HG=F)",
-   "p": 5.3335,
+   "p": 5.337,
    "prev": 5.2435,
-   "chg": 0.09,
-   "pct": 1.72,
+   "chg": 0.0935,
+   "pct": 1.78,
    "ts": "2026-12-16",
    "st": "OK",
    "h": [
@@ -1209,7 +1209,7 @@
     5.389,
     5.235,
     5.2435,
-    5.3335
+    5.337
    ]
   },
   "BTC": {
@@ -1217,10 +1217,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 43794.46875,
+   "p": 43931.441406,
    "prev": 44234.394531,
-   "chg": -439.925781,
-   "pct": -0.99,
+   "chg": -302.953125,
+   "pct": -0.68,
    "ts": "2026-12-16",
    "st": "OK",
    "h": [
@@ -1254,7 +1254,7 @@
     47585.773438,
     45696.640625,
     44234.394531,
-    43794.46875
+    43931.441406
    ]
   }
  },
@@ -1278,16 +1278,28 @@
  ],
  "news": [
   {
-   "title": "Au Brésil, la semaine de travail de cinq jours entre en vigueur",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/16/au-bresil-la-semaine-de-travail-de-cinq-jours-entre-en-vigueur_6822280_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-16T20:45:30+00:00"
+   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+   "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2026-12-16T21:48:51+00:00"
   },
   {
    "title": "New BBC licence fee plan for every household set out by culture secretary",
    "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
-   "ts": "2026-12-16T20:13:46+00:00"
+   "ts": "2026-12-16T21:27:42+00:00"
+  },
+  {
+   "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+   "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2026-12-16T21:15:58+00:00"
+  },
+  {
+   "title": "Au Brésil, la semaine de travail de cinq jours entre en vigueur",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/16/au-bresil-la-semaine-de-travail-de-cinq-jours-entre-en-vigueur_6822280_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-16T20:45:30+00:00"
   },
   {
    "title": "L’Oréal et EssilorLuxottica entrent au capital d’Armani",
@@ -1408,18 +1420,6 @@
    "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
    "ts": "2026-12-16T09:11:30+00:00"
-  },
-  {
-   "title": "Tesco plans grocery deliveries by drone",
-   "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-16T07:44:32+00:00"
-  },
-  {
-   "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-   "url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-16T03:00:46+00:00"
   },
   {
    "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
