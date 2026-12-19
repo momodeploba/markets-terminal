@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T08:12:34+00:00",
+ "generated_at": "2026-12-19T08:55:21+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1226,10 +1226,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 47280.871094,
+   "p": 46955.441406,
    "prev": 45702.828125,
-   "chg": 1578.042969,
-   "pct": 3.45,
+   "chg": 1252.613281,
+   "pct": 2.74,
    "ts": "2026-12-19",
    "st": "OK",
    "h": [
@@ -1263,7 +1263,7 @@
     43988.539062,
     44772.535156,
     45702.828125,
-    47280.871094
+    46955.441406
    ]
   }
  },
@@ -1287,10 +1287,16 @@
  ],
  "news": [
   {
+   "title": "L’Allemagne signe l’acquisition de 50 % de KNDS et contrôle le groupe d’armement terrestre à parité avec la France",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/19/l-allemagne-signe-l-acquisition-de-50-de-knds-et-controle-le-groupe-d-armement-terrestre-a-parite-avec-la-france_6823397_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-19T08:40:26+00:00"
+  },
+  {
    "title": "Giorgia Meloni exige de nouvelles règles européennes favorables aux moteurs thermiques pour valider l’accord sur le « made in Europe »",
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/giorgia-meloni-exige-de-nouvelles-regles-europeennes-favorables-aux-moteurs-thermiques-pour-valider-l-accord-sur-le-made-in-europe_6823393_3234.html",
    "src": "Le Monde Éco",
-   "ts": "2026-12-19T07:34:49+00:00"
+   "ts": "2026-12-19T07:34:46+00:00"
   },
   {
    "title": "Patrimoine d’Emmanuel Macron : le président a perçu près de 975 000 euros de revenus depuis le début de son second mandat",
@@ -1302,7 +1308,7 @@
    "title": "Les nouveaux défis de Toulouse, désormais troisième ville la plus peuplée de France, devant Lyon",
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/les-nouveaux-defis-de-toulouse-desormais-troisieme-ville-la-plus-peuplee-de-france-devant-lyon_6823381_3234.html",
    "src": "Le Monde Éco",
-   "ts": "2026-12-19T05:30:03+00:00"
+   "ts": "2026-12-19T05:30:02+00:00"
   },
   {
    "title": "Dominique Méda : « A droite, la compétition est engagée pour savoir qui amputera le plus les ressources de la Sécurité sociale »",
@@ -1363,12 +1369,6 @@
    "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
    "src": "CNBC Markets",
    "ts": "2026-12-18T15:00:53+00:00"
-  },
-  {
-   "title": "Serge Moati : disparition d’un « seigneur de la prise de vue » et compagnon de route de François Mitterrand",
-   "url": "https://www.lemonde.fr/disparitions/article/2026/12/18/serge-moati-disparition-d-un-seigneur-de-la-prise-de-vue-et-compagnon-de-route-de-francois-mitterrand_6822823_3382.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-18T12:30:43+00:00"
   },
   {
    "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
