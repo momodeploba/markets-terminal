@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T06:17:19+00:00",
+ "generated_at": "2026-12-19T07:26:22+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1226,10 +1226,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 46946.5,
-   "prev": 44772.535156,
-   "chg": 2173.964844,
-   "pct": 4.86,
+   "p": 47083.589844,
+   "prev": 45702.828125,
+   "chg": 1380.761719,
+   "pct": 3.02,
    "ts": "2026-12-19",
    "st": "OK",
    "h": [
@@ -1262,7 +1262,8 @@
     44234.394531,
     43988.539062,
     44772.535156,
-    46946.5
+    45702.828125,
+    47083.589844
    ]
   }
  },
@@ -1298,14 +1299,14 @@
    "ts": "2026-12-19T05:30:03+00:00"
   },
   {
-   "title": "Le régime matrimonial est-il vraiment pour la vie ?",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/19/le-regime-matrimonial-est-il-vraiment-pour-la-vie_6823355_3234.html",
+   "title": "Dominique Méda : « A droite, la compétition est engagée pour savoir qui amputera le plus les ressources de la Sécurité sociale »",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/19/dominique-meda-a-droite-la-competition-est-engagee-pour-savoir-qui-amputera-le-plus-les-ressources-de-la-securite-sociale_6823354_3232.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-19T05:00:43+00:00"
   },
   {
-   "title": "Dominique Méda : « A droite, la compétition est engagée pour savoir qui amputera le plus les ressources de la Sécurité sociale »",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/19/dominique-meda-a-droite-la-competition-est-engagee-pour-savoir-qui-amputera-le-plus-les-ressources-de-la-securite-sociale_6823354_3232.html",
+   "title": "Le régime matrimonial est-il vraiment pour la vie ?",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/19/le-regime-matrimonial-est-il-vraiment-pour-la-vie_6823355_3234.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-19T05:00:43+00:00"
   },
@@ -1313,7 +1314,7 @@
    "title": "Dans les télécoms, la France perd la main sur des infrastructures critiques, comme les câbles sous-marins et l’Internet par satellite",
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/dans-les-telecoms-la-france-perd-la-main-sur-des-infrastructures-critiques-comme-les-cables-sous-marins-et-l-internet-par-satellite_6823349_3234.html",
    "src": "Le Monde Éco",
-   "ts": "2026-12-19T05:00:13+00:00"
+   "ts": "2026-12-19T05:00:08+00:00"
   },
   {
    "title": "Le BHV sera liquidé en janvier, près de 660 salariés vont être licenciés",
