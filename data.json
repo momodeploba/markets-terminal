@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T13:00:26+00:00",
+ "generated_at": "2026-12-19T13:42:08+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1226,10 +1226,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 47164.488281,
+   "p": 47170.328125,
    "prev": 45702.828125,
-   "chg": 1461.660156,
-   "pct": 3.2,
+   "chg": 1467.5,
+   "pct": 3.21,
    "ts": "2026-12-19",
    "st": "OK",
    "h": [
@@ -1263,7 +1263,7 @@
     43988.539062,
     44772.535156,
     45702.828125,
-    47164.488281
+    47170.328125
    ]
   }
  },
@@ -1286,6 +1286,12 @@
   }
  ],
  "news": [
+  {
+   "title": "Toulouse, perpétuellement embouteillée, cherche des voies de sortie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/19/toulouse-perpetuellement-embouteillee-cherche-des-voies-de-sortie_6823426_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-19T13:00:29+00:00"
+  },
   {
    "title": "« Frontières », un organe d’influence à but très lucratif pour Erik Tegnér : « Je suis plus chef d’entreprise que journaliste »",
    "url": "https://www.lemonde.fr/politique/article/2026/12/19/frontieres-un-organe-d-influence-a-but-lucratif-pour-erik-tegner-je-suis-plus-chef-d-entreprise-que-journaliste_6823418_823448.html",
@@ -1317,7 +1323,7 @@
    "ts": "2026-12-19T08:54:10+00:00"
   },
   {
-   "title": "L’Allemagne signe l’acquisition de 50 % de KNDS et contrôle le groupe d’armement terrestre à parité avec la France",
+   "title": "L’Allemagne signe l’acquisition de 50 % de KNDS et contrôle le groupe d’armement terrestre à parité avec la France",
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/l-allemagne-signe-l-acquisition-de-50-de-knds-et-controle-le-groupe-d-armement-terrestre-a-parite-avec-la-france_6823397_3234.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-19T08:40:24+00:00"
@@ -1351,12 +1357,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/le-regime-matrimonial-est-il-vraiment-pour-la-vie_6823355_3234.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-19T05:00:43+00:00"
-  },
-  {
-   "title": "Dans les télécoms, la France perd la main sur des infrastructures critiques, comme les câbles sous-marins et l’Internet par satellite",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/19/dans-les-telecoms-la-france-perd-la-main-sur-des-infrastructures-critiques-comme-les-cables-sous-marins-et-l-internet-par-satellite_6823349_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-19T05:00:08+00:00"
   },
   {
    "title": "We have never seen this many cyber-attacks. This is why they're happening",
