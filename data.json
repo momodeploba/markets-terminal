@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T08:55:21+00:00",
+ "generated_at": "2026-12-19T09:34:48+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1226,10 +1226,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 46955.441406,
+   "p": 46963.710938,
    "prev": 45702.828125,
-   "chg": 1252.613281,
-   "pct": 2.74,
+   "chg": 1260.882812,
+   "pct": 2.76,
    "ts": "2026-12-19",
    "st": "OK",
    "h": [
@@ -1263,7 +1263,7 @@
     43988.539062,
     44772.535156,
     45702.828125,
-    46955.441406
+    46963.710938
    ]
   }
  },
@@ -1287,10 +1287,22 @@
  ],
  "news": [
   {
+   "title": "Un avion d’Air France reliant Paris à Miami a atterri en urgence en Islande",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/19/un-avion-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande_6823402_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-19T09:10:24+00:00"
+  },
+  {
+   "title": "Bouygues Telecom, Free et Orange concluent un accord final avec Patrick Drahi pour racheter SFR",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-19T08:54:10+00:00"
+  },
+  {
    "title": "L’Allemagne signe l’acquisition de 50 % de KNDS et contrôle le groupe d’armement terrestre à parité avec la France",
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/l-allemagne-signe-l-acquisition-de-50-de-knds-et-controle-le-groupe-d-armement-terrestre-a-parite-avec-la-france_6823397_3234.html",
    "src": "Le Monde Éco",
-   "ts": "2026-12-19T08:40:26+00:00"
+   "ts": "2026-12-19T08:40:24+00:00"
   },
   {
    "title": "Giorgia Meloni exige de nouvelles règles européennes favorables aux moteurs thermiques pour valider l’accord sur le « made in Europe »",
@@ -1347,22 +1359,10 @@
    "ts": "2026-12-18T17:29:28+00:00"
   },
   {
-   "title": "Airbags Takata : l’accord de médiation contesté",
-   "url": "https://www.lemonde.fr/argent/article/2026/12/18/airbags-takata-l-accord-de-mediation-conteste_6822870_1657007.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-18T17:23:39+00:00"
-  },
-  {
    "title": "We have never seen this many cyber-attacks. This is why they're happening",
    "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
    "ts": "2026-12-18T16:25:48+00:00"
-  },
-  {
-   "title": "Agriculture : Agrial et Terrena fusionnent pour former Orizera, la première coopérative de France",
-   "url": "https://www.lemonde.fr/economie-francaise/article/2026/12/18/agriculture-agrial-et-terrena-fusionnent-pour-former-orizera-la-premiere-cooperative-de-france_6822857_1656968.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-18T16:11:13+00:00"
   },
   {
    "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
