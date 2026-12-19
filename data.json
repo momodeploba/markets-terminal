@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T11:28:51+00:00",
+ "generated_at": "2026-12-19T12:02:07+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1226,10 +1226,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 47216.550781,
+   "p": 47135.75,
    "prev": 45702.828125,
-   "chg": 1513.722656,
-   "pct": 3.31,
+   "chg": 1432.921875,
+   "pct": 3.14,
    "ts": "2026-12-19",
    "st": "OK",
    "h": [
@@ -1263,7 +1263,7 @@
     43988.539062,
     44772.535156,
     45702.828125,
-    47216.550781
+    47135.75
    ]
   }
  },
@@ -1286,6 +1286,12 @@
   }
  ],
  "news": [
+  {
+   "title": "Budget 2027 : des économies sur les politiques de l’emploi et une taxation plus forte des indemnités",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-des-economies-sur-les-politiques-de-l-emploi-et-une-taxation-plus-forte-des-indemnites_6823415_823448.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-19T11:30:10+00:00"
+  },
   {
    "title": "Un avion d’Air France reliant Paris à Miami a atterri en urgence en Islande",
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/un-avion-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande_6823402_3234.html",
@@ -1351,12 +1357,6 @@
    "url": "https://www.lemonde.fr/idees/article/2026/12/18/dans-le-visage-du-capital-laurent-binet-relate-sans-temps-mort-le-proces-lafarge_6822875_3232.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-18T18:00:04+00:00"
-  },
-  {
-   "title": "SNCF : le déraillement d’une rame d’essai Oxygène perturbe la ligne Paris-Orléans-Limoges-Toulouse et menace le calendrier du renouvellement des vieux trains Corail",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/18/sncf-le-deraillement-d-une-rame-d-essai-oxygene-perturbe-la-ligne-paris-orleans-limoges-toulouse-et-menace-le-calendrier-du-renouvellement-des-vieux-trains-corail_6822872_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-18T17:29:28+00:00"
   },
   {
    "title": "We have never seen this many cyber-attacks. This is why they're happening",
