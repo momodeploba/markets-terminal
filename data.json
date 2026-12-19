@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-19T04:56:51+00:00",
+ "generated_at": "2026-12-19T05:35:10+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (EURUSD=X)",
-   "p": 1.073065,
-   "prev": 1.067168,
-   "chg": 0.005898,
-   "pct": 0.55,
-   "ts": "2026-12-18",
+   "p": 1.066894,
+   "prev": 1.073065,
+   "chg": -0.006171,
+   "pct": -0.58,
+   "ts": "2026-12-19",
    "st": "OK",
    "h": [
     1.099288,
@@ -35,7 +35,8 @@
     1.074322,
     1.075963,
     1.067168,
-    1.073065
+    1.073065,
+    1.066894
    ]
   },
   "USDJPY": {
@@ -80,11 +81,11 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (GBPUSD=X)",
-   "p": 1.27923,
-   "prev": 1.276047,
-   "chg": 0.003183,
-   "pct": 0.25,
-   "ts": "2026-12-18",
+   "p": 1.277205,
+   "prev": 1.27923,
+   "chg": -0.002026,
+   "pct": -0.16,
+   "ts": "2026-12-19",
    "st": "OK",
    "h": [
     1.320498,
@@ -109,7 +110,8 @@
     1.284852,
     1.28406,
     1.276047,
-    1.27923
+    1.27923,
+    1.277205
    ]
   },
   "AUDUSD": {
@@ -192,9 +194,9 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CAD=X)",
-   "p": 1.4422,
+   "p": 1.4423,
    "prev": 1.44382,
-   "chg": -0.00162,
+   "chg": -0.00152,
    "pct": -0.11,
    "ts": "2026-12-19",
    "st": "OK",
@@ -222,7 +224,7 @@
     1.44235,
     1.44808,
     1.44382,
-    1.4422
+    1.4423
    ]
   },
   "EURJPY": {
@@ -230,11 +232,11 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (EURJPY=X)",
-   "p": 173.285995,
-   "prev": 173.031006,
-   "chg": 0.25499,
-   "pct": 0.15,
-   "ts": "2026-12-18",
+   "p": 172.304993,
+   "prev": 173.285995,
+   "chg": -0.981003,
+   "pct": -0.57,
+   "ts": "2026-12-19",
    "st": "OK",
    "h": [
     175.335007,
@@ -259,7 +261,8 @@
     173.778,
     174.080994,
     173.031006,
-    173.285995
+    173.285995,
+    172.304993
    ]
   },
   "DXY": {
@@ -267,14 +270,13 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (DX-Y.NYB)",
-   "p": 106.441002,
+   "p": 106.290001,
    "prev": 106.050003,
-   "chg": 0.390999,
-   "pct": 0.37,
+   "chg": 0.239998,
+   "pct": 0.23,
    "ts": "2026-12-18",
    "st": "OK",
    "h": [
-    103.860001,
     103.900002,
     103.809998,
     104.32,
@@ -295,7 +297,7 @@
     105.720001,
     106.620003,
     106.050003,
-    106.441002
+    106.290001
    ]
   },
   "USDSGD": {
@@ -341,9 +343,9 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (HKD=X)",
-   "p": 7.8349,
+   "p": 7.8352,
    "prev": 7.8342,
-   "chg": 0.0007,
+   "chg": 0.001,
    "pct": 0.01,
    "ts": "2026-12-19",
    "st": "OK",
@@ -371,7 +373,7 @@
     7.8344,
     7.83399,
     7.8342,
-    7.8349
+    7.8352
    ]
   },
   "USDCNH": {
@@ -720,9 +722,9 @@
    "group": "Actions US/EU",
    "dec": 2,
    "src": "Yahoo Finance (^NDX)",
-   "p": 27826.761719,
+   "p": 27826.759766,
    "prev": 27406.289062,
-   "chg": 420.472656,
+   "chg": 420.470703,
    "pct": 1.53,
    "ts": "2026-12-18",
    "st": "OK",
@@ -747,7 +749,7 @@
     25728.480469,
     26252.679688,
     27406.289062,
-    27826.761719
+    27826.759766
    ]
   },
   "SX5E": {
@@ -1082,14 +1084,13 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (GC=F)",
-   "p": 3675.100098,
+   "p": 3677.899902,
    "prev": 3734.600098,
-   "chg": -59.5,
-   "pct": -1.59,
+   "chg": -56.700195,
+   "pct": -1.52,
    "ts": "2026-12-18",
    "st": "OK",
    "h": [
-    3741.899902,
     3685.5,
     3515.399902,
     3651.399902,
@@ -1110,7 +1111,7 @@
     3738.100098,
     3638.800049,
     3734.600098,
-    3675.100098
+    3677.899902
    ]
   },
   "BRENT": {
@@ -1118,14 +1119,13 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (BZ=F)",
-   "p": 88.230003,
+   "p": 90.019997,
    "prev": 89.660004,
-   "chg": -1.43,
-   "pct": -1.59,
+   "chg": 0.359993,
+   "pct": 0.4,
    "ts": "2026-12-18",
    "st": "OK",
    "h": [
-    91.949997,
     91.980003,
     92.57,
     89.370003,
@@ -1146,7 +1146,7 @@
     83.169998,
     86.18,
     89.660004,
-    88.230003
+    90.019997
    ]
   },
   "WTI": {
@@ -1154,14 +1154,13 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (CL=F)",
-   "p": 81.050003,
+   "p": 81.25,
    "prev": 81.510002,
-   "chg": -0.459999,
-   "pct": -0.56,
+   "chg": -0.260002,
+   "pct": -0.32,
    "ts": "2026-12-18",
    "st": "OK",
    "h": [
-    83.260002,
     83.209999,
     83.980003,
     80.169998,
@@ -1182,7 +1181,7 @@
     76.080002,
     78.339996,
     81.510002,
-    81.050003
+    81.25
    ]
   },
   "HG": {
@@ -1190,14 +1189,13 @@
    "group": "Commos & Crypto",
    "dec": 3,
    "src": "Yahoo Finance (HG=F)",
-   "p": 5.4665,
+   "p": 5.383,
    "prev": 5.4115,
-   "chg": 0.055,
-   "pct": 1.02,
+   "chg": -0.0285,
+   "pct": -0.53,
    "ts": "2026-12-18",
    "st": "OK",
    "h": [
-    5.6595,
     5.625,
     5.477,
     5.627,
@@ -1218,7 +1216,7 @@
     5.2435,
     5.2225,
     5.4115,
-    5.4665
+    5.383
    ]
   },
   "BTC": {
@@ -1226,10 +1224,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 46901.460938,
+   "p": 46969.449219,
    "prev": 44772.535156,
-   "chg": 2128.925781,
-   "pct": 4.75,
+   "chg": 2196.914062,
+   "pct": 4.91,
    "ts": "2026-12-19",
    "st": "OK",
    "h": [
@@ -1262,7 +1260,7 @@
     44234.394531,
     43988.539062,
     44772.535156,
-    46901.460938
+    46969.449219
    ]
   }
  },
@@ -1285,6 +1283,36 @@
   }
  ],
  "news": [
+  {
+   "title": "Patrimoine d’Emmanuel Macron : le président à perçu près de 975 000 euros de revenus depuis le début de son second mandat",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/19/patrimoine-d-emmanuel-macron-le-president-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat_6823383_823448.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-19T05:30:22+00:00"
+  },
+  {
+   "title": "Les nouveaux défis de Toulouse, désormais troisième ville la plus peuplée de France, devant Lyon",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/19/les-nouveaux-defis-de-toulouse-desormais-troisieme-ville-la-plus-peuplee-de-france-devant-lyon_6823381_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-19T05:30:03+00:00"
+  },
+  {
+   "title": "Le régime matrimonial est-il vraiment pour la vie ?",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/19/le-regime-matrimonial-est-il-vraiment-pour-la-vie_6823355_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-19T05:00:43+00:00"
+  },
+  {
+   "title": "Dominique Méda : « A droite, la compétition est engagée pour savoir qui amputera le plus les ressources de la Sécurité sociale »",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/19/dominique-meda-a-droite-la-competition-est-engagee-pour-savoir-qui-amputera-le-plus-les-ressources-de-la-securite-sociale_6823354_3232.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-19T05:00:43+00:00"
+  },
+  {
+   "title": "Dans les télécoms, la France perd la main sur des infrastructures critiques, comme les câbles sous-marins et l’Internet par satellite",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/19/dans-les-telecoms-la-france-perd-la-main-sur-des-infrastructures-critiques-comme-les-cables-sous-marins-et-l-internet-par-satellite_6823349_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-19T05:00:13+00:00"
+  },
   {
    "title": "Le BHV sera liquidé en janvier, près de 660 salariés vont être licenciés",
    "url": "https://www.lemonde.fr/economie/article/2026/12/18/le-bhv-sera-liquide-en-janvier-pres-de-660-salaries-vont-etre-licencies_6822882_3234.html",
@@ -1352,18 +1380,6 @@
    "ts": "2026-12-18T10:28:07+00:00"
   },
   {
-   "title": "Stellantis met en pause 40 % de ses usines en Europe et aux Etats-Unis pour conjurer une demande anémique",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/18/stellantis-met-en-pause-40-de-ses-usines-en-europe-et-aux-etats-unis-face-a-une-demande-anemique_6822796_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-18T09:30:09+00:00"
-  },
-  {
-   "title": "Le sud de la Sarthe aux prises avec les fermetures d’entreprise : « Ça a duré un quart d’heure, on nous a présenté trois slides, et c’était terminé »",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/18/le-sud-de-la-sarthe-aux-prises-avec-les-fermetures-d-entreprise-ca-a-dure-un-quart-d-heure-on-nous-a-presente-trois-slides-et-c-etait-termine_6822791_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-18T09:00:07+00:00"
-  },
-  {
    "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
    "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
@@ -1374,24 +1390,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
    "ts": "2026-12-18T07:48:21+00:00"
-  },
-  {
-   "title": "Après la France, Patrick Drahi en passe de quitter les Etats-Unis en lâchant les rênes d’Optimum, son câblo-opérateur lourdement endetté",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/18/apres-la-france-patrick-drahi-en-passe-de-quitter-les-etats-unis-en-lachant-les-renes-d-optimum-son-cablo-operateur-lourdement-endette_6822783_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-18T07:30:08+00:00"
-  },
-  {
-   "title": "Octave Klaba, fondateur d’OVHcloud : « On n’a pas d’autre choix que de maîtriser nos technologies en Europe »",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/18/octave-klaba-fondateur-d-ovhcloud-on-n-a-pas-d-autre-choix-que-de-maitriser-nos-technologies-en-europe_6822782_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-18T07:07:36+00:00"
-  },
-  {
-   "title": "« La taxation des plus hauts patrimoines est à la fois nécessaire et juste »",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/18/la-taxation-des-plus-hauts-patrimoines-est-a-la-fois-necessaire-et-juste_6822773_3232.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-18T05:47:44+00:00"
   },
   {
    "title": "Crypto thefts soar past $9bn to new high, researchers say",
