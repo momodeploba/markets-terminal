@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T12:02:07+00:00",
+ "generated_at": "2026-12-19T13:00:26+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1226,10 +1226,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 47135.75,
+   "p": 47164.488281,
    "prev": 45702.828125,
-   "chg": 1432.921875,
-   "pct": 3.14,
+   "chg": 1461.660156,
+   "pct": 3.2,
    "ts": "2026-12-19",
    "st": "OK",
    "h": [
@@ -1263,7 +1263,7 @@
     43988.539062,
     44772.535156,
     45702.828125,
-    47135.75
+    47164.488281
    ]
   }
  },
@@ -1286,6 +1286,18 @@
   }
  ],
  "news": [
+  {
+   "title": "« Frontières », un organe d’influence à but très lucratif pour Erik Tegnér : « Je suis plus chef d’entreprise que journaliste »",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/19/frontieres-un-organe-d-influence-a-but-lucratif-pour-erik-tegner-je-suis-plus-chef-d-entreprise-que-journaliste_6823418_823448.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-19T12:39:27+00:00"
+  },
+  {
+   "title": "Airbus, à l’étroit dans ses sites de l’agglomération de Toulouse, divise les riverains avec son projet de nouvelle usine",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/19/airbus-a-l-etroit-dans-ses-sites-de-l-agglomeration-de-toulouse-divise-les-riverains-avec-son-projet-de-nouvelle-usine_6823416_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-19T12:00:00+00:00"
+  },
   {
    "title": "Budget 2027 : des économies sur les politiques de l’emploi et une taxation plus forte des indemnités",
    "url": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-des-economies-sur-les-politiques-de-l-emploi-et-une-taxation-plus-forte-des-indemnites_6823415_823448.html",
@@ -1345,18 +1357,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/dans-les-telecoms-la-france-perd-la-main-sur-des-infrastructures-critiques-comme-les-cables-sous-marins-et-l-internet-par-satellite_6823349_3234.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-19T05:00:08+00:00"
-  },
-  {
-   "title": "Le BHV sera liquidé en janvier, près de 660 salariés vont être licenciés",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/18/le-bhv-sera-liquide-en-janvier-pres-de-660-salaries-vont-etre-licencies_6822882_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-18T18:52:15+00:00"
-  },
-  {
-   "title": "Dans « Le Visage du capital », Laurent Binet relate sans temps mort le procès Lafarge",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/18/dans-le-visage-du-capital-laurent-binet-relate-sans-temps-mort-le-proces-lafarge_6822875_3232.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-18T18:00:04+00:00"
   },
   {
    "title": "We have never seen this many cyber-attacks. This is why they're happening",
