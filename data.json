@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T07:26:22+00:00",
+ "generated_at": "2026-12-19T08:12:34+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1226,10 +1226,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 47083.589844,
+   "p": 47280.871094,
    "prev": 45702.828125,
-   "chg": 1380.761719,
-   "pct": 3.02,
+   "chg": 1578.042969,
+   "pct": 3.45,
    "ts": "2026-12-19",
    "st": "OK",
    "h": [
@@ -1263,7 +1263,7 @@
     43988.539062,
     44772.535156,
     45702.828125,
-    47083.589844
+    47280.871094
    ]
   }
  },
@@ -1286,6 +1286,12 @@
   }
  ],
  "news": [
+  {
+   "title": "Giorgia Meloni exige de nouvelles règles européennes favorables aux moteurs thermiques pour valider l’accord sur le « made in Europe »",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/19/giorgia-meloni-exige-de-nouvelles-regles-europeennes-favorables-aux-moteurs-thermiques-pour-valider-l-accord-sur-le-made-in-europe_6823393_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-19T07:34:49+00:00"
+  },
   {
    "title": "Patrimoine d’Emmanuel Macron : le président a perçu près de 975 000 euros de revenus depuis le début de son second mandat",
    "url": "https://www.lemonde.fr/politique/article/2026/12/19/patrimoine-d-emmanuel-macron-le-president-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat_6823383_823448.html",
@@ -1375,12 +1381,6 @@
    "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
    "ts": "2026-12-18T10:28:56+00:00"
-  },
-  {
-   "title": "Le grossiste Metro, témoin des turbulences dans la restauration depuis le 17 octobre",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/18/le-grossiste-metro-temoin-des-turbulences-dans-la-restauration-depuis-le-17-octobre_6822806_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-18T10:28:07+00:00"
   },
   {
    "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
