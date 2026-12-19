@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T05:35:10+00:00",
+ "generated_at": "2026-12-19T06:17:19+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -912,11 +912,13 @@
    "ts": "2026-12-18",
    "st": "OK",
    "h": [
+    24.559999,
     28.440001,
     35.889999,
     26.620001,
     26.360001,
     28.290001,
+    26.799999,
     23.809999,
     21.959999,
     19.26,
@@ -1224,10 +1226,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 46969.449219,
+   "p": 46946.5,
    "prev": 44772.535156,
-   "chg": 2196.914062,
-   "pct": 4.91,
+   "chg": 2173.964844,
+   "pct": 4.86,
    "ts": "2026-12-19",
    "st": "OK",
    "h": [
@@ -1260,7 +1262,7 @@
     44234.394531,
     43988.539062,
     44772.535156,
-    46969.449219
+    46946.5
    ]
   }
  },
@@ -1284,10 +1286,10 @@
  ],
  "news": [
   {
-   "title": "Patrimoine d’Emmanuel Macron : le président à perçu près de 975 000 euros de revenus depuis le début de son second mandat",
+   "title": "Patrimoine d’Emmanuel Macron : le président a perçu près de 975 000 euros de revenus depuis le début de son second mandat",
    "url": "https://www.lemonde.fr/politique/article/2026/12/19/patrimoine-d-emmanuel-macron-le-president-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat_6823383_823448.html",
    "src": "Le Monde Éco",
-   "ts": "2026-12-19T05:30:22+00:00"
+   "ts": "2026-12-19T05:30:20+00:00"
   },
   {
    "title": "Les nouveaux défis de Toulouse, désormais troisième ville la plus peuplée de France, devant Lyon",
