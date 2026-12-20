@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T07:58:57+00:00",
+ "generated_at": "2026-12-20T08:43:22+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1153,10 +1153,10 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (CL=F)",
-   "p": 80.690002,
+   "p": 81.25,
    "prev": 81.510002,
-   "chg": -0.82,
-   "pct": -1.01,
+   "chg": -0.260002,
+   "pct": -0.32,
    "ts": "2026-12-18",
    "st": "OK",
    "h": [
@@ -1179,7 +1179,7 @@
     76.080002,
     78.339996,
     81.510002,
-    80.690002
+    81.25
    ]
   },
   "HG": {
@@ -1187,10 +1187,10 @@
    "group": "Commos & Crypto",
    "dec": 3,
    "src": "Yahoo Finance (HG=F)",
-   "p": 5.45,
+   "p": 5.383,
    "prev": 5.4115,
-   "chg": 0.0385,
-   "pct": 0.71,
+   "chg": -0.0285,
+   "pct": -0.53,
    "ts": "2026-12-18",
    "st": "OK",
    "h": [
@@ -1213,7 +1213,7 @@
     5.2435,
     5.2225,
     5.4115,
-    5.45
+    5.383
    ]
   },
   "BTC": {
@@ -1221,10 +1221,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 46541.03125,
+   "p": 46546.820312,
    "prev": 47046.839844,
-   "chg": -505.808594,
-   "pct": -1.08,
+   "chg": -500.019531,
+   "pct": -1.06,
    "ts": "2026-12-20",
    "st": "OK",
    "h": [
@@ -1258,7 +1258,7 @@
     44772.535156,
     45702.828125,
     47046.839844,
-    46541.03125
+    46546.820312
    ]
   }
  },
@@ -1282,10 +1282,16 @@
  ],
  "news": [
   {
+   "title": "« En instrumentalisant la peur d’une crise de la dette, les rentiers réclament, et obtiennent, un rendement plus élevé sur les titres souverains »",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/20/en-instrumentalisant-la-peur-d-une-crise-de-la-dette-les-rentiers-reclament-et-obtiennent-un-rendement-plus-eleve-sur-les-titres-souverains_6823717_3232.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-20T08:00:07+00:00"
+  },
+  {
    "title": "Présidentielle 2027 : d’Edouard Philippe à David Lisnard, l’errance des patrons en quête de leur champion",
    "url": "https://www.lemonde.fr/economie/article/2026/12/20/presidentielle-2027-d-edouard-philippe-a-david-lisnard-l-errance-des-patrons-en-quete-de-leur-champion_6823681_3234.html",
    "src": "Le Monde Éco",
-   "ts": "2026-12-20T05:00:26+00:00"
+   "ts": "2026-12-20T05:00:21+00:00"
   },
   {
    "title": "Dans les médicaments, la souveraineté promise par Emmanuel Macron se fait attendre",
@@ -1346,12 +1352,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/giorgia-meloni-exige-de-nouvelles-regles-europeennes-favorables-aux-moteurs-thermiques-pour-valider-l-accord-sur-le-made-in-europe_6823393_3234.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-19T07:34:46+00:00"
-  },
-  {
-   "title": "Patrimoine d’Emmanuel Macron : le président a perçu près de 975 000 euros de revenus depuis le début de son second mandat",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/19/patrimoine-d-emmanuel-macron-le-president-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat_6823383_823448.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-19T05:30:20+00:00"
   },
   {
    "title": "We have never seen this many cyber-attacks. This is why they're happening",
