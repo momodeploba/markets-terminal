@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T16:37:21+00:00",
+ "generated_at": "2026-12-20T17:35:58+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1221,10 +1221,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 46503.179688,
+   "p": 46747.710938,
    "prev": 47046.839844,
-   "chg": -543.660156,
-   "pct": -1.16,
+   "chg": -299.128906,
+   "pct": -0.64,
    "ts": "2026-12-20",
    "st": "OK",
    "h": [
@@ -1258,7 +1258,7 @@
     44772.535156,
     45702.828125,
     47046.839844,
-    46503.179688
+    46747.710938
    ]
   }
  },
@@ -1281,6 +1281,24 @@
   }
  ],
  "news": [
+  {
+   "title": "Ce que coûtent et rapportent les trottoirs et les rues de Paris, qui les financent et comment : un casse-tête exposé au grand jour",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/20/ce-que-coutent-et-rapportent-les-trottoirs-et-les-rues-de-paris-qui-les-financent-et-comment-un-casse-tete-expose-au-grand-jour_6823777_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-20T17:30:04+00:00"
+  },
+  {
+   "title": "La circulation du RER B restera « fortement perturbée » dans les prochains jours après un incendie à Massy-Palaiseau",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/20/la-circulation-du-rer-b-restera-fortement-perturbee-dans-les-prochains-jours-apres-un-incendie-a-massy-palaiseau_6823776_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-20T17:25:34+00:00"
+  },
+  {
+   "title": "A 175 ans, la maison Bouvet Ladubay continue de buller",
+   "url": "https://www.lemonde.fr/m-styles/article/2026/12/20/a-175-ans-la-maison-bouvet-ladubay-continue-de-buller_6823769_4497319.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-20T17:00:02+00:00"
+  },
   {
    "title": "Crise du logement : « La médiocrité architecturale est le fruit d’un système où chacun se défausse sur l’autre »",
    "url": "https://www.lemonde.fr/idees/article/2026/12/20/crise-du-logement-la-mediocrite-architecturale-est-le-fruit-d-un-systeme-ou-chacun-se-defausse-sur-l-autre_6823760_3232.html",
@@ -1358,24 +1376,6 @@
    "url": "https://www.lemonde.fr/politique/article/2026/12/19/frontieres-un-organe-d-influence-a-but-lucratif-pour-erik-tegner-je-suis-plus-chef-d-entreprise-que-journaliste_6823418_823448.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-19T12:39:27+00:00"
-  },
-  {
-   "title": "Airbus, à l’étroit dans ses sites de l’agglomération de Toulouse, divise les riverains avec son projet de nouvelle usine",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/19/airbus-a-l-etroit-dans-ses-sites-de-l-agglomeration-de-toulouse-divise-les-riverains-avec-son-projet-de-nouvelle-usine_6823416_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-19T12:00:00+00:00"
-  },
-  {
-   "title": "Budget 2027 : des économies sur les politiques de l’emploi et une taxation plus forte des indemnités",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-des-economies-sur-les-politiques-de-l-emploi-et-une-taxation-plus-forte-des-indemnites_6823415_823448.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-19T11:30:10+00:00"
-  },
-  {
-   "title": "Un avion d’Air France reliant Paris à Miami a atterri en urgence en Islande",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/19/un-avion-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande_6823402_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-19T09:10:24+00:00"
   },
   {
    "title": "We have never seen this many cyber-attacks. This is why they're happening",
