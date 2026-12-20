@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T17:35:58+00:00",
+ "generated_at": "2026-12-20T18:28:51+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -157,11 +157,11 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CHF=X)",
-   "p": 0.86678,
-   "prev": 0.87263,
-   "chg": -0.00585,
-   "pct": -0.67,
-   "ts": "2026-12-18",
+   "p": 0.86839,
+   "prev": 0.86678,
+   "chg": 0.00161,
+   "pct": 0.19,
+   "ts": "2026-12-20",
    "st": "OK",
    "h": [
     0.84129,
@@ -186,7 +186,8 @@
     0.86658,
     0.86801,
     0.87263,
-    0.86678
+    0.86678,
+    0.86839
    ]
   },
   "USDCAD": {
@@ -194,10 +195,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CAD=X)",
-   "p": 1.4422,
+   "p": 1.4419,
    "prev": 1.44382,
-   "chg": -0.00162,
-   "pct": -0.11,
+   "chg": -0.00192,
+   "pct": -0.13,
    "ts": "2026-12-20",
    "st": "OK",
    "h": [
@@ -224,7 +225,7 @@
     1.44235,
     1.44808,
     1.44382,
-    1.4422
+    1.4419
    ]
   },
   "EURJPY": {
@@ -232,10 +233,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (EURJPY=X)",
-   "p": 172.304993,
+   "p": 172.237,
    "prev": 173.285995,
-   "chg": -0.981003,
-   "pct": -0.57,
+   "chg": -1.048996,
+   "pct": -0.61,
    "ts": "2026-12-20",
    "st": "OK",
    "h": [
@@ -262,7 +263,7 @@
     174.080994,
     173.031006,
     173.285995,
-    172.304993
+    172.237
    ]
   },
   "DXY": {
@@ -389,10 +390,10 @@
    "group": "FX Asie",
    "dec": 1,
    "src": "Yahoo Finance (KRW=X)",
-   "p": 1344.02002,
+   "p": 1344.359985,
    "prev": 1338.800049,
-   "chg": 5.219971,
-   "pct": 0.39,
+   "chg": 5.559937,
+   "pct": 0.42,
    "ts": "2026-12-20",
    "st": "OK",
    "h": [
@@ -419,7 +420,7 @@
     1340.890015,
     1353.199951,
     1338.800049,
-    1344.02002
+    1344.359985
    ]
   },
   "USDINR": {
@@ -1221,10 +1222,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 46747.710938,
+   "p": 46717.839844,
    "prev": 47046.839844,
-   "chg": -299.128906,
-   "pct": -0.64,
+   "chg": -329.0,
+   "pct": -0.7,
    "ts": "2026-12-20",
    "st": "OK",
    "h": [
@@ -1258,7 +1259,7 @@
     44772.535156,
     45702.828125,
     47046.839844,
-    46747.710938
+    46717.839844
    ]
   }
  },
@@ -1288,7 +1289,7 @@
    "ts": "2026-12-20T17:30:04+00:00"
   },
   {
-   "title": "La circulation du RER B restera « fortement perturbée » dans les prochains jours après un incendie à Massy-Palaiseau",
+   "title": "La circulation du RER B restera « fortement perturbée » dans les prochains jours après un incendie à Massy-Palaiseau",
    "url": "https://www.lemonde.fr/economie/article/2026/12/20/la-circulation-du-rer-b-restera-fortement-perturbee-dans-les-prochains-jours-apres-un-incendie-a-massy-palaiseau_6823776_3234.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-20T17:25:34+00:00"
