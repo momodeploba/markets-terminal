@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T04:38:09+00:00",
+ "generated_at": "2026-12-20T05:18:36+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -277,7 +277,6 @@
    "ts": "2026-12-18",
    "st": "OK",
    "h": [
-    103.900002,
     103.809998,
     104.32,
     103.809998,
@@ -1093,7 +1092,6 @@
    "ts": "2026-12-18",
    "st": "OK",
    "h": [
-    3685.5,
     3515.399902,
     3651.399902,
     3561.899902,
@@ -1121,14 +1119,13 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (BZ=F)",
-   "p": 90.019997,
+   "p": 87.800003,
    "prev": 89.660004,
-   "chg": 0.359993,
-   "pct": 0.4,
+   "chg": -1.860001,
+   "pct": -2.07,
    "ts": "2026-12-18",
    "st": "OK",
    "h": [
-    91.980003,
     92.57,
     89.370003,
     91.400002,
@@ -1148,7 +1145,7 @@
     83.169998,
     86.18,
     89.660004,
-    90.019997
+    87.800003
    ]
   },
   "WTI": {
@@ -1156,14 +1153,13 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (CL=F)",
-   "p": 81.25,
+   "p": 80.690002,
    "prev": 81.510002,
-   "chg": -0.260002,
-   "pct": -0.32,
+   "chg": -0.82,
+   "pct": -1.01,
    "ts": "2026-12-18",
    "st": "OK",
    "h": [
-    83.209999,
     83.980003,
     80.169998,
     82.050003,
@@ -1183,7 +1179,7 @@
     76.080002,
     78.339996,
     81.510002,
-    81.25
+    80.690002
    ]
   },
   "HG": {
@@ -1191,14 +1187,13 @@
    "group": "Commos & Crypto",
    "dec": 3,
    "src": "Yahoo Finance (HG=F)",
-   "p": 5.383,
+   "p": 5.45,
    "prev": 5.4115,
-   "chg": -0.0285,
-   "pct": -0.53,
+   "chg": 0.0385,
+   "pct": 0.71,
    "ts": "2026-12-18",
    "st": "OK",
    "h": [
-    5.625,
     5.477,
     5.627,
     5.3625,
@@ -1218,7 +1213,7 @@
     5.2435,
     5.2225,
     5.4115,
-    5.383
+    5.45
    ]
   },
   "BTC": {
@@ -1226,10 +1221,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 46398.949219,
+   "p": 46344.378906,
    "prev": 45702.828125,
-   "chg": 696.121094,
-   "pct": 1.52,
+   "chg": 641.550781,
+   "pct": 1.4,
    "ts": "2026-12-20",
    "st": "OK",
    "h": [
@@ -1262,7 +1257,7 @@
     43988.539062,
     44772.535156,
     45702.828125,
-    46398.949219
+    46344.378906
    ]
   }
  },
@@ -1285,6 +1280,18 @@
   }
  ],
  "news": [
+  {
+   "title": "Présidentielle 2027 : d’Edouard Philippe à David Lisnard, l’errance des patrons en quête de leur champion",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/20/presidentielle-2027-d-edouard-philippe-a-david-lisnard-l-errance-des-patrons-en-quete-de-leur-champion_6823681_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-20T05:00:26+00:00"
+  },
+  {
+   "title": "Dans les médicaments, la souveraineté promise par Emmanuel Macron se fait attendre",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/20/dans-les-medicaments-la-souverainete-promise-par-emmanuel-macron-se-fait-attendre_6823679_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-20T05:00:14+00:00"
+  },
   {
    "title": "En Corée du Sud, la grande ruée sur les calendriers des banques, censés porter chance",
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/en-coree-du-sud-la-grande-ruee-sur-les-calendriers-des-banques-censes-porter-chance_6823432_3234.html",
@@ -1344,18 +1351,6 @@
    "url": "https://www.lemonde.fr/politique/article/2026/12/19/patrimoine-d-emmanuel-macron-le-president-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat_6823383_823448.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-19T05:30:20+00:00"
-  },
-  {
-   "title": "Les nouveaux défis de Toulouse, désormais troisième ville la plus peuplée de France, devant Lyon",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/19/les-nouveaux-defis-de-toulouse-desormais-troisieme-ville-la-plus-peuplee-de-france-devant-lyon_6823381_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-19T05:30:02+00:00"
-  },
-  {
-   "title": "Dominique Méda : « A droite, la compétition est engagée pour savoir qui amputera le plus les ressources de la Sécurité sociale »",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/19/dominique-meda-a-droite-la-competition-est-engagee-pour-savoir-qui-amputera-le-plus-les-ressources-de-la-securite-sociale_6823354_3232.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-19T05:00:43+00:00"
   },
   {
    "title": "We have never seen this many cyber-attacks. This is why they're happening",
