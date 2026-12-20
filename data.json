@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T00:51:15+00:00",
+ "generated_at": "2026-12-20T01:44:17+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1226,10 +1226,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 46973.648438,
+   "p": 46955.011719,
    "prev": 45702.828125,
-   "chg": 1270.820312,
-   "pct": 2.78,
+   "chg": 1252.183594,
+   "pct": 2.74,
    "ts": "2026-12-20",
    "st": "OK",
    "h": [
@@ -1262,7 +1262,7 @@
     43988.539062,
     44772.535156,
     45702.828125,
-    46973.648438
+    46955.011719
    ]
   }
  },
@@ -1289,7 +1289,7 @@
    "title": "En Corée du Sud, la grande ruée sur les calendriers des banques, censés porter chance",
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/en-coree-du-sud-la-grande-ruee-sur-les-calendriers-des-banques-censes-porter-chance_6823432_3234.html",
    "src": "Le Monde Éco",
-   "ts": "2026-12-19T16:00:16+00:00"
+   "ts": "2026-12-19T16:00:12+00:00"
   },
   {
    "title": "Toulouse, perpétuellement embouteillée, cherche des voies de sortie",
