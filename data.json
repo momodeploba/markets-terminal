@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T21:05:16+00:00",
+ "generated_at": "2026-12-20T21:58:09+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -157,9 +157,9 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CHF=X)",
-   "p": 0.86839,
+   "p": 0.8684,
    "prev": 0.86678,
-   "chg": 0.00161,
+   "chg": 0.00162,
    "pct": 0.19,
    "ts": "2026-12-20",
    "st": "OK",
@@ -187,7 +187,7 @@
     0.86801,
     0.87263,
     0.86678,
-    0.86839
+    0.8684
    ]
   },
   "USDCAD": {
@@ -195,10 +195,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CAD=X)",
-   "p": 1.4425,
+   "p": 1.4419,
    "prev": 1.44382,
-   "chg": -0.00132,
-   "pct": -0.09,
+   "chg": -0.00192,
+   "pct": -0.13,
    "ts": "2026-12-20",
    "st": "OK",
    "h": [
@@ -225,7 +225,7 @@
     1.44235,
     1.44808,
     1.44382,
-    1.4425
+    1.4419
    ]
   },
   "EURJPY": {
@@ -233,10 +233,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (EURJPY=X)",
-   "p": 172.268997,
+   "p": 172.339005,
    "prev": 173.285995,
-   "chg": -1.016998,
-   "pct": -0.59,
+   "chg": -0.946991,
+   "pct": -0.55,
    "ts": "2026-12-20",
    "st": "OK",
    "h": [
@@ -263,7 +263,7 @@
     174.080994,
     173.031006,
     173.285995,
-    172.268997
+    172.339005
    ]
   },
   "DXY": {
@@ -1222,10 +1222,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 46621.859375,
+   "p": 46375.769531,
    "prev": 47046.839844,
-   "chg": -424.980469,
-   "pct": -0.9,
+   "chg": -671.070312,
+   "pct": -1.43,
    "ts": "2026-12-20",
    "st": "OK",
    "h": [
@@ -1259,7 +1259,7 @@
     44772.535156,
     45702.828125,
     47046.839844,
-    46621.859375
+    46375.769531
    ]
   }
  },
@@ -1283,10 +1283,10 @@
  ],
  "news": [
   {
-   "title": "Ce que coûtent et rapportent les trottoirs et les rues de Paris, qui les financent et comment : un casse-tête exposé au grand jour",
+   "title": "Ce que coûtent et rapportent les trottoirs et les rues de Paris, qui les finance et comment : un casse-tête exposé au grand jour",
    "url": "https://www.lemonde.fr/economie/article/2026/12/20/ce-que-coutent-et-rapportent-les-trottoirs-et-les-rues-de-paris-qui-les-financent-et-comment-un-casse-tete-expose-au-grand-jour_6823777_3234.html",
    "src": "Le Monde Éco",
-   "ts": "2026-12-20T17:30:04+00:00"
+   "ts": "2026-12-20T17:30:03+00:00"
   },
   {
    "title": "La circulation du RER B restera « fortement perturbée » dans les prochains jours après un incendie à Massy-Palaiseau",
