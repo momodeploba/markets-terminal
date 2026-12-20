@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T12:02:03+00:00",
+ "generated_at": "2026-12-20T13:04:37+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1221,10 +1221,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 46404.039062,
+   "p": 46537.660156,
    "prev": 47046.839844,
-   "chg": -642.800781,
-   "pct": -1.37,
+   "chg": -509.179688,
+   "pct": -1.08,
    "ts": "2026-12-20",
    "st": "OK",
    "h": [
@@ -1258,7 +1258,7 @@
     44772.535156,
     45702.828125,
     47046.839844,
-    46404.039062
+    46537.660156
    ]
   }
  },
@@ -1281,6 +1281,18 @@
   }
  ],
  "news": [
+  {
+   "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+   "url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
+   "src": "CNBC Markets",
+   "ts": "2026-12-20T12:45:45+00:00"
+  },
+  {
+   "title": "New Berkshire buys push its Delta stake above 10%",
+   "url": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
+   "src": "CNBC Markets",
+   "ts": "2026-12-20T12:30:21+00:00"
+  },
   {
    "title": "Iran bans sale of GTA 6 over violence and nudity",
    "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
@@ -1456,12 +1468,6 @@
    "ts": "2026-12-12T16:28:45+00:00"
   },
   {
-   "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
-   "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
-   "src": "CNBC Markets",
-   "ts": "2026-12-10T12:42:37+00:00"
-  },
-  {
    "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
    "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
    "src": "CNBC Markets",
@@ -1478,12 +1484,6 @@
    "url": "https://www.cnbc.com/2026/12/07/prediction-markets-regulation-kalshi.html",
    "src": "CNBC Markets",
    "ts": "2026-12-07T15:32:15+00:00"
-  },
-  {
-   "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-   "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-   "src": "CNBC Markets",
-   "ts": "2026-12-04T22:49:18+00:00"
   },
   {
    "title": "Options bulls flock to overlooked cybersecurity ETFs as tech stocks suffer",
