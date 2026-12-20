@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T13:04:37+00:00",
+ "generated_at": "2026-12-20T14:03:10+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1221,10 +1221,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 46537.660156,
+   "p": 46573.019531,
    "prev": 47046.839844,
-   "chg": -509.179688,
-   "pct": -1.08,
+   "chg": -473.820312,
+   "pct": -1.01,
    "ts": "2026-12-20",
    "st": "OK",
    "h": [
@@ -1258,7 +1258,7 @@
     44772.535156,
     45702.828125,
     47046.839844,
-    46537.660156
+    46573.019531
    ]
   }
  },
@@ -1281,6 +1281,12 @@
   }
  ],
  "news": [
+  {
+   "title": "Manifestations du 19 décembre : pour le dernier samedi avant Noël, les commerçants ont perdu 40 % de chiffre d’affaires par rapport à 2025, selon CCI France",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/20/manifestations-du-19-decembre-pour-le-dernier-samedi-avant-noel-les-commercants-ont-perdu-40-de-chiffre-d-affaires-par-rapport-a-2025-selon-cci-france_6823745_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-20T13:10:07+00:00"
+  },
   {
    "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
    "url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
@@ -1370,12 +1376,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-19T08:54:10+00:00"
-  },
-  {
-   "title": "L’Allemagne signe l’acquisition de 50 % de KNDS et contrôle le groupe d’armement terrestre à parité avec la France",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/19/l-allemagne-signe-l-acquisition-de-50-de-knds-et-controle-le-groupe-d-armement-terrestre-a-parite-avec-la-france_6823397_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-19T08:40:24+00:00"
   },
   {
    "title": "We have never seen this many cyber-attacks. This is why they're happening",
