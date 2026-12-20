@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T14:58:23+00:00",
+ "generated_at": "2026-12-20T15:37:46+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1221,10 +1221,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 46144.929688,
+   "p": 46316.660156,
    "prev": 47046.839844,
-   "chg": -901.910156,
-   "pct": -1.92,
+   "chg": -730.179688,
+   "pct": -1.55,
    "ts": "2026-12-20",
    "st": "OK",
    "h": [
@@ -1258,7 +1258,7 @@
     44772.535156,
     45702.828125,
     47046.839844,
-    46144.929688
+    46316.660156
    ]
   }
  },
@@ -1281,6 +1281,12 @@
   }
  ],
  "news": [
+  {
+   "title": "Crise du logement : « La médiocrité architecturale est le fruit d’un système où chacun se défausse sur l’autre »",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/20/crise-du-logement-la-mediocrite-architecturale-est-le-fruit-d-un-systeme-ou-chacun-se-defausse-sur-l-autre_6823760_3232.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-20T15:30:08+00:00"
+  },
   {
    "title": "Manifestations du 19 décembre : pour le dernier samedi avant Noël, les commerçants ont perdu 40 % de chiffre d’affaires par rapport à 2025, selon CCI France",
    "url": "https://www.lemonde.fr/economie/article/2026/12/20/manifestations-du-19-decembre-pour-le-dernier-samedi-avant-noel-les-commercants-ont-perdu-40-de-chiffre-d-affaires-par-rapport-a-2025-selon-cci-france_6823745_3234.html",
@@ -1370,12 +1376,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/un-avion-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande_6823402_3234.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-19T09:10:24+00:00"
-  },
-  {
-   "title": "Bouygues Telecom, Free et Orange concluent un accord final avec Patrick Drahi pour racheter SFR",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-19T08:54:10+00:00"
   },
   {
    "title": "We have never seen this many cyber-attacks. This is why they're happening",
