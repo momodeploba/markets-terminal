@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T22:13:05+00:00",
+ "generated_at": "2026-12-21T22:55:58+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -41,10 +41,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (JPY=X)",
-   "p": 161.598999,
+   "p": 161.653,
    "prev": 161.496002,
-   "chg": 0.102997,
-   "pct": 0.06,
+   "chg": 0.156998,
+   "pct": 0.1,
    "ts": "2026-12-21",
    "st": "OK",
    "h": [
@@ -68,7 +68,7 @@
     161.792999,
     162.143997,
     161.496002,
-    161.598999
+    161.653
    ]
   },
   "GBPUSD": {
@@ -76,10 +76,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (GBPUSD=X)",
-   "p": 1.277531,
+   "p": 1.277351,
    "prev": 1.27923,
-   "chg": -0.0017,
-   "pct": -0.13,
+   "chg": -0.001879,
+   "pct": -0.15,
    "ts": "2026-12-21",
    "st": "OK",
    "h": [
@@ -103,7 +103,7 @@
     1.28406,
     1.276047,
     1.27923,
-    1.277531
+    1.277351
    ]
   },
   "AUDUSD": {
@@ -111,10 +111,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (AUDUSD=X)",
-   "p": 0.64914,
+   "p": 0.649266,
    "prev": 0.6446,
-   "chg": 0.00454,
-   "pct": 0.7,
+   "chg": 0.004666,
+   "pct": 0.72,
    "ts": "2026-12-21",
    "st": "OK",
    "h": [
@@ -138,7 +138,7 @@
     0.64302,
     0.63921,
     0.6446,
-    0.64914
+    0.649266
    ]
   },
   "USDCHF": {
@@ -146,9 +146,9 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CHF=X)",
-   "p": 0.86523,
+   "p": 0.8652,
    "prev": 0.86678,
-   "chg": -0.00155,
+   "chg": -0.00158,
    "pct": -0.18,
    "ts": "2026-12-21",
    "st": "OK",
@@ -173,7 +173,7 @@
     0.86801,
     0.87263,
     0.86678,
-    0.86523
+    0.8652
    ]
   },
   "USDCAD": {
@@ -181,10 +181,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CAD=X)",
-   "p": 1.43714,
+   "p": 1.4364,
    "prev": 1.44382,
-   "chg": -0.00668,
-   "pct": -0.46,
+   "chg": -0.00742,
+   "pct": -0.51,
    "ts": "2026-12-21",
    "st": "OK",
    "h": [
@@ -208,7 +208,7 @@
     1.44235,
     1.44808,
     1.44382,
-    1.43714
+    1.4364
    ]
   },
   "EURJPY": {
@@ -216,10 +216,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (EURJPY=X)",
-   "p": 172.863007,
+   "p": 172.988007,
    "prev": 173.285995,
-   "chg": -0.422989,
-   "pct": -0.24,
+   "chg": -0.297989,
+   "pct": -0.17,
    "ts": "2026-12-21",
    "st": "OK",
    "h": [
@@ -243,7 +243,7 @@
     174.080994,
     173.031006,
     173.285995,
-    172.863007
+    172.988007
    ]
   },
   "DXY": {
@@ -251,10 +251,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (DX-Y.NYB)",
-   "p": 106.175003,
+   "p": 106.134003,
    "prev": 106.290001,
-   "chg": -0.114998,
-   "pct": -0.11,
+   "chg": -0.155998,
+   "pct": -0.15,
    "ts": "2026-12-21",
    "st": "OK",
    "h": [
@@ -277,7 +277,7 @@
     106.620003,
     106.050003,
     106.290001,
-    106.175003
+    106.134003
    ]
   },
   "USDSGD": {
@@ -285,10 +285,10 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (SGD=X)",
-   "p": 1.29973,
+   "p": 1.30016,
    "prev": 1.3008,
-   "chg": -0.00107,
-   "pct": -0.08,
+   "chg": -0.00064,
+   "pct": -0.05,
    "ts": "2026-12-21",
    "st": "OK",
    "h": [
@@ -312,7 +312,7 @@
     1.30011,
     1.30385,
     1.3008,
-    1.29973
+    1.30016
    ]
   },
   "USDHKD": {
@@ -320,10 +320,10 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (HKD=X)",
-   "p": 7.8297,
+   "p": 7.8301,
    "prev": 7.8342,
-   "chg": -0.0045,
-   "pct": -0.06,
+   "chg": -0.0041,
+   "pct": -0.05,
    "ts": "2026-12-21",
    "st": "OK",
    "h": [
@@ -347,7 +347,7 @@
     7.8344,
     7.83399,
     7.8342,
-    7.8297
+    7.8301
    ]
   },
   "USDCNH": {
@@ -364,10 +364,10 @@
    "group": "FX Asie",
    "dec": 1,
    "src": "Yahoo Finance (KRW=X)",
-   "p": 1332.97998,
+   "p": 1332.280029,
    "prev": 1338.800049,
-   "chg": -5.820068,
-   "pct": -0.43,
+   "chg": -6.52002,
+   "pct": -0.49,
    "ts": "2026-12-21",
    "st": "OK",
    "h": [
@@ -391,7 +391,7 @@
     1340.890015,
     1353.199951,
     1338.800049,
-    1332.97998
+    1332.280029
    ]
   },
   "USDINR": {
@@ -1153,10 +1153,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 44928.601562,
+   "p": 45097.671875,
    "prev": 46406.328125,
-   "chg": -1477.726562,
-   "pct": -3.18,
+   "chg": -1308.65625,
+   "pct": -2.82,
    "ts": "2026-12-21",
    "st": "OK",
    "h": [
@@ -1190,7 +1190,7 @@
     45702.828125,
     47046.839844,
     46406.328125,
-    44928.601562
+    45097.671875
    ]
   }
  },
@@ -1217,7 +1217,13 @@
    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
-   "ts": "2026-12-21T21:43:20+00:00"
+   "ts": "2026-12-21T22:52:24+00:00"
+  },
+  {
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2026-12-21T22:46:57+00:00"
   },
   {
    "title": "Après la hausse de la TVA, Canal+ ouvre la voie à une remise en cause des accords de financement du cinéma",
@@ -1266,12 +1272,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/21/automobile-les-pays-de-l-ue-echouent-a-se-mettre-d-accord-sur-une-definition-du-made-in-europe_6824093_3234.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-21T14:54:09+00:00"
-  },
-  {
-   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-21T14:53:39+00:00"
   },
   {
    "title": "Derrière les investissements en cryptomonnaies, de jeunes hommes toujours aussi convaincus par la performance du bitcoin",
