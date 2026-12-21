@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-21T21:22:52+00:00",
+ "generated_at": "2026-12-21T22:13:05+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (EURUSD=X)",
-   "p": 1.070091,
+   "p": 1.070778,
    "prev": 1.073065,
-   "chg": -0.002974,
-   "pct": -0.28,
+   "chg": -0.002287,
+   "pct": -0.21,
    "ts": "2026-12-21",
    "st": "OK",
    "h": [
@@ -33,7 +33,7 @@
     1.075963,
     1.067168,
     1.073065,
-    1.070091
+    1.070778
    ]
   },
   "USDJPY": {
@@ -41,10 +41,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (JPY=X)",
-   "p": 161.701996,
+   "p": 161.598999,
    "prev": 161.496002,
-   "chg": 0.205994,
-   "pct": 0.13,
+   "chg": 0.102997,
+   "pct": 0.06,
    "ts": "2026-12-21",
    "st": "OK",
    "h": [
@@ -68,7 +68,7 @@
     161.792999,
     162.143997,
     161.496002,
-    161.701996
+    161.598999
    ]
   },
   "GBPUSD": {
@@ -76,10 +76,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (GBPUSD=X)",
-   "p": 1.277188,
+   "p": 1.277531,
    "prev": 1.27923,
-   "chg": -0.002042,
-   "pct": -0.16,
+   "chg": -0.0017,
+   "pct": -0.13,
    "ts": "2026-12-21",
    "st": "OK",
    "h": [
@@ -103,7 +103,7 @@
     1.28406,
     1.276047,
     1.27923,
-    1.277188
+    1.277531
    ]
   },
   "AUDUSD": {
@@ -111,10 +111,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (AUDUSD=X)",
-   "p": 0.649266,
+   "p": 0.64914,
    "prev": 0.6446,
-   "chg": 0.004666,
-   "pct": 0.72,
+   "chg": 0.00454,
+   "pct": 0.7,
    "ts": "2026-12-21",
    "st": "OK",
    "h": [
@@ -138,7 +138,7 @@
     0.64302,
     0.63921,
     0.6446,
-    0.649266
+    0.64914
    ]
   },
   "USDCHF": {
@@ -146,10 +146,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CHF=X)",
-   "p": 0.86624,
+   "p": 0.86523,
    "prev": 0.86678,
-   "chg": -0.00054,
-   "pct": -0.06,
+   "chg": -0.00155,
+   "pct": -0.18,
    "ts": "2026-12-21",
    "st": "OK",
    "h": [
@@ -173,7 +173,7 @@
     0.86801,
     0.87263,
     0.86678,
-    0.86624
+    0.86523
    ]
   },
   "USDCAD": {
@@ -181,10 +181,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CAD=X)",
-   "p": 1.43788,
+   "p": 1.43714,
    "prev": 1.44382,
-   "chg": -0.00594,
-   "pct": -0.41,
+   "chg": -0.00668,
+   "pct": -0.46,
    "ts": "2026-12-21",
    "st": "OK",
    "h": [
@@ -208,7 +208,7 @@
     1.44235,
     1.44808,
     1.44382,
-    1.43788
+    1.43714
    ]
   },
   "EURJPY": {
@@ -216,10 +216,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (EURJPY=X)",
-   "p": 172.975006,
+   "p": 172.863007,
    "prev": 173.285995,
-   "chg": -0.310989,
-   "pct": -0.18,
+   "chg": -0.422989,
+   "pct": -0.24,
    "ts": "2026-12-21",
    "st": "OK",
    "h": [
@@ -243,7 +243,7 @@
     174.080994,
     173.031006,
     173.285995,
-    172.975006
+    172.863007
    ]
   },
   "DXY": {
@@ -251,10 +251,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (DX-Y.NYB)",
-   "p": 106.217003,
+   "p": 106.175003,
    "prev": 106.290001,
-   "chg": -0.072998,
-   "pct": -0.07,
+   "chg": -0.114998,
+   "pct": -0.11,
    "ts": "2026-12-21",
    "st": "OK",
    "h": [
@@ -277,7 +277,7 @@
     106.620003,
     106.050003,
     106.290001,
-    106.217003
+    106.175003
    ]
   },
   "USDSGD": {
@@ -285,10 +285,10 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (SGD=X)",
-   "p": 1.30106,
+   "p": 1.29973,
    "prev": 1.3008,
-   "chg": 0.00026,
-   "pct": 0.02,
+   "chg": -0.00107,
+   "pct": -0.08,
    "ts": "2026-12-21",
    "st": "OK",
    "h": [
@@ -312,7 +312,7 @@
     1.30011,
     1.30385,
     1.3008,
-    1.30106
+    1.29973
    ]
   },
   "USDHKD": {
@@ -320,9 +320,9 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (HKD=X)",
-   "p": 7.82967,
+   "p": 7.8297,
    "prev": 7.8342,
-   "chg": -0.00453,
+   "chg": -0.0045,
    "pct": -0.06,
    "ts": "2026-12-21",
    "st": "OK",
@@ -347,7 +347,7 @@
     7.8344,
     7.83399,
     7.8342,
-    7.82967
+    7.8297
    ]
   },
   "USDCNH": {
@@ -364,9 +364,9 @@
    "group": "FX Asie",
    "dec": 1,
    "src": "Yahoo Finance (KRW=X)",
-   "p": 1333.069946,
+   "p": 1332.97998,
    "prev": 1338.800049,
-   "chg": -5.730103,
+   "chg": -5.820068,
    "pct": -0.43,
    "ts": "2026-12-21",
    "st": "OK",
@@ -391,7 +391,7 @@
     1340.890015,
     1353.199951,
     1338.800049,
-    1333.069946
+    1332.97998
    ]
   },
   "USDINR": {
@@ -846,10 +846,10 @@
    "group": "Actions US/EU",
    "dec": 2,
    "src": "Yahoo Finance (^VIX)",
-   "p": 16.969999,
+   "p": 17.0,
    "prev": 17.389999,
-   "chg": -0.42,
-   "pct": -2.42,
+   "chg": -0.389999,
+   "pct": -2.24,
    "ts": "2026-12-21",
    "st": "OK",
    "h": [
@@ -873,7 +873,7 @@
     23.77,
     20.379999,
     17.389999,
-    16.969999
+    17.0
    ]
   },
   "US3M": {
@@ -1017,10 +1017,10 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (GC=F)",
-   "p": 3635.399902,
+   "p": 3634.600098,
    "prev": 3677.899902,
-   "chg": -42.5,
-   "pct": -1.16,
+   "chg": -43.299805,
+   "pct": -1.18,
    "ts": "2026-12-21",
    "st": "OK",
    "h": [
@@ -1043,7 +1043,7 @@
     3638.800049,
     3734.600098,
     3677.899902,
-    3635.399902
+    3634.600098
    ]
   },
   "BRENT": {
@@ -1051,10 +1051,10 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (BZ=F)",
-   "p": 88.669998,
+   "p": 88.730003,
    "prev": 90.019997,
-   "chg": -1.349998,
-   "pct": -1.5,
+   "chg": -1.289993,
+   "pct": -1.43,
    "ts": "2026-12-21",
    "st": "OK",
    "h": [
@@ -1077,7 +1077,7 @@
     86.18,
     89.660004,
     90.019997,
-    88.669998
+    88.730003
    ]
   },
   "WTI": {
@@ -1085,10 +1085,10 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (CL=F)",
-   "p": 81.769997,
+   "p": 81.809998,
    "prev": 81.25,
-   "chg": 0.519997,
-   "pct": 0.64,
+   "chg": 0.559998,
+   "pct": 0.69,
    "ts": "2026-12-21",
    "st": "OK",
    "h": [
@@ -1111,7 +1111,7 @@
     78.339996,
     81.510002,
     81.25,
-    81.769997
+    81.809998
    ]
   },
   "HG": {
@@ -1119,10 +1119,10 @@
    "group": "Commos & Crypto",
    "dec": 3,
    "src": "Yahoo Finance (HG=F)",
-   "p": 5.493,
+   "p": 5.4985,
    "prev": 5.383,
-   "chg": 0.11,
-   "pct": 2.04,
+   "chg": 0.1155,
+   "pct": 2.15,
    "ts": "2026-12-21",
    "st": "OK",
    "h": [
@@ -1145,7 +1145,7 @@
     5.2225,
     5.4115,
     5.383,
-    5.493
+    5.4985
    ]
   },
   "BTC": {
@@ -1153,10 +1153,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 44880.25,
+   "p": 44928.601562,
    "prev": 46406.328125,
-   "chg": -1526.078125,
-   "pct": -3.29,
+   "chg": -1477.726562,
+   "pct": -3.18,
    "ts": "2026-12-21",
    "st": "OK",
    "h": [
@@ -1190,7 +1190,7 @@
     45702.828125,
     47046.839844,
     46406.328125,
-    44880.25
+    44928.601562
    ]
   }
  },
@@ -1213,6 +1213,12 @@
   }
  ],
  "news": [
+  {
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2026-12-21T21:43:20+00:00"
+  },
   {
    "title": "Après la hausse de la TVA, Canal+ ouvre la voie à une remise en cause des accords de financement du cinéma",
    "url": "https://www.lemonde.fr/economie/article/2026/12/21/apres-la-hausse-de-la-tva-canal-ouvre-la-voie-a-une-remise-en-cause-des-accords-de-financement-du-cinema_6824136_3234.html",
@@ -1248,12 +1254,6 @@
    "url": "https://www.lemonde.fr/idees/article/2026/12/21/budget-assainir-nos-finances-publiques-ne-passera-pas-par-la-tronconneuse_6824109_3232.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-21T17:00:02+00:00"
-  },
-  {
-   "title": "China vows measures against US laws to restrict AI chip exports",
-   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-21T15:54:41+00:00"
   },
   {
    "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
