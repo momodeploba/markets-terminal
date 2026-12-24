@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-24T19:41:08+00:00",
+ "generated_at": "2026-12-24T20:23:49+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (EURUSD=X)",
-   "p": 1.070893,
+   "p": 1.070778,
    "prev": 1.070297,
-   "chg": 0.000596,
-   "pct": 0.06,
+   "chg": 0.000481,
+   "pct": 0.04,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -35,7 +35,7 @@
     1.068057,
     1.070664,
     1.070297,
-    1.070893
+    1.070778
    ]
   },
   "USDJPY": {
@@ -80,10 +80,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (GBPUSD=X)",
-   "p": 1.279378,
+   "p": 1.279738,
    "prev": 1.279771,
-   "chg": -0.000393,
-   "pct": -0.03,
+   "chg": -3.3e-05,
+   "pct": -0.0,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -109,7 +109,7 @@
     1.278347,
     1.27781,
     1.279771,
-    1.279378
+    1.279738
    ]
   },
   "AUDUSD": {
@@ -117,10 +117,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (AUDUSD=X)",
-   "p": 0.651933,
+   "p": 0.651848,
    "prev": 0.65053,
-   "chg": 0.001403,
-   "pct": 0.22,
+   "chg": 0.001318,
+   "pct": 0.2,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -146,7 +146,7 @@
     0.64646,
     0.649372,
     0.65053,
-    0.651933
+    0.651848
    ]
   },
   "USDCHF": {
@@ -154,10 +154,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CHF=X)",
-   "p": 0.86243,
+   "p": 0.86268,
    "prev": 0.86484,
-   "chg": -0.00241,
-   "pct": -0.28,
+   "chg": -0.00216,
+   "pct": -0.25,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -183,7 +183,7 @@
     0.86828,
     0.86571,
     0.86484,
-    0.86243
+    0.86268
    ]
   },
   "USDCAD": {
@@ -191,10 +191,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CAD=X)",
-   "p": 1.4342,
+   "p": 1.4348,
    "prev": 1.4343,
-   "chg": -0.0001,
-   "pct": -0.01,
+   "chg": 0.0005,
+   "pct": 0.03,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -220,7 +220,7 @@
     1.44217,
     1.4364,
     1.4343,
-    1.4342
+    1.4348
    ]
   },
   "EURJPY": {
@@ -228,10 +228,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (EURJPY=X)",
-   "p": 173.332001,
+   "p": 173.304993,
    "prev": 172.940002,
-   "chg": 0.391998,
-   "pct": 0.23,
+   "chg": 0.36499,
+   "pct": 0.21,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -257,7 +257,7 @@
     172.688004,
     173.076996,
     172.940002,
-    173.332001
+    173.304993
    ]
   },
   "DXY": {
@@ -300,10 +300,10 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (SGD=X)",
-   "p": 1.29834,
+   "p": 1.29843,
    "prev": 1.30052,
-   "chg": -0.00218,
-   "pct": -0.17,
+   "chg": -0.00209,
+   "pct": -0.16,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -329,7 +329,7 @@
     1.30206,
     1.30062,
     1.30052,
-    1.29834
+    1.29843
    ]
   },
   "USDHKD": {
@@ -337,10 +337,10 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (HKD=X)",
-   "p": 7.83836,
+   "p": 7.8378,
    "prev": 7.83384,
-   "chg": 0.00452,
-   "pct": 0.06,
+   "chg": 0.00396,
+   "pct": 0.05,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -366,7 +366,7 @@
     7.83441,
     7.83059,
     7.83384,
-    7.83836
+    7.8378
    ]
   },
   "USDCNH": {
@@ -383,10 +383,10 @@
    "group": "FX Asie",
    "dec": 1,
    "src": "Yahoo Finance (KRW=X)",
-   "p": 1333.640015,
+   "p": 1333.48999,
    "prev": 1336.329956,
-   "chg": -2.689941,
-   "pct": -0.2,
+   "chg": -2.839966,
+   "pct": -0.21,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -412,7 +412,7 @@
     1342.400024,
     1331.51001,
     1336.329956,
-    1333.640015
+    1333.48999
    ]
   },
   "USDINR": {
@@ -930,10 +930,10 @@
    "group": "Taux US",
    "dec": 3,
    "src": "Yahoo Finance (^IRX)",
-   "p": 4.335,
+   "p": 4.33,
    "prev": 4.335,
-   "chg": 0.0,
-   "pct": 0.0,
+   "chg": -0.005,
+   "pct": -0.12,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -958,7 +958,7 @@
     4.303,
     4.33,
     4.335,
-    4.335
+    4.33
    ]
   },
   "US5Y": {
@@ -966,10 +966,10 @@
    "group": "Taux US",
    "dec": 3,
    "src": "Yahoo Finance (^FVX)",
-   "p": 4.864,
+   "p": 4.862,
    "prev": 4.869,
-   "chg": -0.005,
-   "pct": -0.1,
+   "chg": -0.007,
+   "pct": -0.14,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -994,7 +994,7 @@
     4.854,
     4.853,
     4.869,
-    4.864
+    4.862
    ]
   },
   "US10Y": {
@@ -1002,10 +1002,10 @@
    "group": "Taux US",
    "dec": 3,
    "src": "Yahoo Finance (^TNX)",
-   "p": 5.03,
+   "p": 5.028,
    "prev": 5.028,
-   "chg": 0.002,
-   "pct": 0.04,
+   "chg": 0.0,
+   "pct": 0.0,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -1030,7 +1030,7 @@
     5.01,
     5.011,
     5.028,
-    5.03
+    5.028
    ]
   },
   "US30Y": {
@@ -1038,10 +1038,10 @@
    "group": "Taux US",
    "dec": 3,
    "src": "Yahoo Finance (^TYX)",
-   "p": 5.434,
+   "p": 5.432,
    "prev": 5.426,
-   "chg": 0.008,
-   "pct": 0.15,
+   "chg": 0.006,
+   "pct": 0.11,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -1066,7 +1066,7 @@
     5.399,
     5.41,
     5.426,
-    5.434
+    5.432
    ]
   },
   "XAU": {
@@ -1214,10 +1214,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 48367.390625,
+   "p": 48379.25,
    "prev": 46998.785156,
-   "chg": 1368.605469,
-   "pct": 2.91,
+   "chg": 1380.464844,
+   "pct": 2.94,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -1251,7 +1251,7 @@
     44984.320312,
     47983.519531,
     46998.785156,
-    48367.390625
+    48379.25
    ]
   }
  },
@@ -1274,6 +1274,12 @@
   }
  ],
  "news": [
+  {
+   "title": "Le BHV Marais et son antenne de Parly 2 vont définitivement fermer leurs portes le 27 décembre au soir",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/24/le-bhv-marais-et-son-antenne-de-parly-2-vont-definitivement-fermer-leurs-portes-le-27-decembre-au-soir_6825127_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-24T20:12:23+00:00"
+  },
   {
    "title": "Donald Trump ne mettra pas son veto à la loi restreignant les exportations de puces informatiques",
    "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-s-abstient-de-mettre-son-veto-a-la-loi-restreignant-les-exportations-de-puces-informatiques_6825125_3210.html",
@@ -1375,12 +1381,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/24/eoliennes-et-panneaux-solaires-un-essor-inegalement-reparti-sur-le-territoire_6825060_3234.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-24T09:00:09+00:00"
-  },
-  {
-   "title": "« L’IA annonce une nouvelle ère dont elle sera la signature, mais l’année 2026 a été celle des avertissements »",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/24/l-ia-annonce-une-nouvelle-ere-dont-elle-sera-la-signature-mais-l-annee-2026-a-ete-celle-des-avertissements_6825058_3232.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-24T08:59:28+00:00"
   },
   {
    "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
