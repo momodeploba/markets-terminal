@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-24T06:34:53+00:00",
+ "generated_at": "2026-12-24T07:52:11+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (EURUSD=X)",
-   "p": 1.069176,
+   "p": 1.068947,
    "prev": 1.070297,
-   "chg": -0.001121,
-   "pct": -0.1,
+   "chg": -0.00135,
+   "pct": -0.13,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -35,7 +35,7 @@
     1.068057,
     1.070664,
     1.070297,
-    1.069176
+    1.068947
    ]
   },
   "USDJPY": {
@@ -43,10 +43,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (JPY=X)",
-   "p": 161.878006,
+   "p": 161.914993,
    "prev": 161.608994,
-   "chg": 0.269012,
-   "pct": 0.17,
+   "chg": 0.306,
+   "pct": 0.19,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -72,7 +72,7 @@
     161.690994,
     161.692001,
     161.608994,
-    161.878006
+    161.914993
    ]
   },
   "GBPUSD": {
@@ -80,10 +80,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (GBPUSD=X)",
-   "p": 1.277009,
+   "p": 1.277139,
    "prev": 1.279771,
-   "chg": -0.002762,
-   "pct": -0.22,
+   "chg": -0.002631,
+   "pct": -0.21,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -109,7 +109,7 @@
     1.278347,
     1.27781,
     1.279771,
-    1.277009
+    1.277139
    ]
   },
   "AUDUSD": {
@@ -117,10 +117,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (AUDUSD=X)",
-   "p": 0.652103,
+   "p": 0.651806,
    "prev": 0.65053,
-   "chg": 0.001573,
-   "pct": 0.24,
+   "chg": 0.001275,
+   "pct": 0.2,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -146,7 +146,7 @@
     0.64646,
     0.649372,
     0.65053,
-    0.652103
+    0.651806
    ]
   },
   "USDCHF": {
@@ -154,10 +154,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CHF=X)",
-   "p": 0.86396,
+   "p": 0.86471,
    "prev": 0.86484,
-   "chg": -0.00088,
-   "pct": -0.1,
+   "chg": -0.00013,
+   "pct": -0.02,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -183,7 +183,7 @@
     0.86828,
     0.86571,
     0.86484,
-    0.86396
+    0.86471
    ]
   },
   "USDCAD": {
@@ -191,10 +191,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CAD=X)",
-   "p": 1.435,
+   "p": 1.4357,
    "prev": 1.4343,
-   "chg": 0.0007,
-   "pct": 0.05,
+   "chg": 0.0014,
+   "pct": 0.1,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -220,7 +220,7 @@
     1.44217,
     1.4364,
     1.4343,
-    1.435
+    1.4357
    ]
   },
   "EURJPY": {
@@ -228,10 +228,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (EURJPY=X)",
-   "p": 172.990005,
+   "p": 173.014008,
    "prev": 172.940002,
-   "chg": 0.050003,
-   "pct": 0.03,
+   "chg": 0.074005,
+   "pct": 0.04,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -257,7 +257,7 @@
     172.688004,
     173.076996,
     172.940002,
-    172.990005
+    173.014008
    ]
   },
   "DXY": {
@@ -265,10 +265,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (DX-Y.NYB)",
-   "p": 106.226997,
+   "p": 106.254997,
    "prev": 106.370003,
-   "chg": -0.143005,
-   "pct": -0.13,
+   "chg": -0.115005,
+   "pct": -0.11,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -293,7 +293,7 @@
     106.160004,
     106.110001,
     106.370003,
-    106.226997
+    106.254997
    ]
   },
   "USDSGD": {
@@ -301,10 +301,10 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (SGD=X)",
-   "p": 1.29922,
+   "p": 1.29943,
    "prev": 1.30052,
-   "chg": -0.0013,
-   "pct": -0.1,
+   "chg": -0.00109,
+   "pct": -0.08,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -330,7 +330,7 @@
     1.30206,
     1.30062,
     1.30052,
-    1.29922
+    1.29943
    ]
   },
   "USDHKD": {
@@ -338,9 +338,9 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (HKD=X)",
-   "p": 7.836,
+   "p": 7.8361,
    "prev": 7.83384,
-   "chg": 0.00216,
+   "chg": 0.00226,
    "pct": 0.03,
    "ts": "2026-12-24",
    "st": "OK",
@@ -367,7 +367,7 @@
     7.83441,
     7.83059,
     7.83384,
-    7.836
+    7.8361
    ]
   },
   "USDCNH": {
@@ -384,10 +384,10 @@
    "group": "FX Asie",
    "dec": 1,
    "src": "Yahoo Finance (KRW=X)",
-   "p": 1335.709961,
+   "p": 1336.430054,
    "prev": 1336.329956,
-   "chg": -0.619995,
-   "pct": -0.05,
+   "chg": 0.100098,
+   "pct": 0.01,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -413,7 +413,7 @@
     1342.400024,
     1331.51001,
     1336.329956,
-    1335.709961
+    1336.430054
    ]
   },
   "USDINR": {
@@ -421,10 +421,10 @@
    "group": "FX Asie",
    "dec": 2,
    "src": "Yahoo Finance (INR=X)",
-   "p": 92.832497,
+   "p": 92.855003,
    "prev": 92.748299,
-   "chg": 0.084198,
-   "pct": 0.09,
+   "chg": 0.106705,
+   "pct": 0.12,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -450,7 +450,7 @@
     92.303001,
     92.376404,
     92.748299,
-    92.832497
+    92.855003
    ]
   },
   "STI": {
@@ -532,10 +532,10 @@
    "group": "Actions Asie",
    "dec": 2,
    "src": "Yahoo Finance (^N225)",
-   "p": 60718.078125,
+   "p": 60615.390625,
    "prev": 60196.628906,
-   "chg": 521.449219,
-   "pct": 0.87,
+   "chg": 418.761719,
+   "pct": 0.7,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -561,7 +561,7 @@
     61438.761719,
     61013.601562,
     60196.628906,
-    60718.078125
+    60615.390625
    ]
   },
   "SHCOMP": {
@@ -569,10 +569,10 @@
    "group": "Actions Asie",
    "dec": 2,
    "src": "Yahoo Finance (000001.SS)",
-   "p": 3576.66626,
+   "p": 3583.724121,
    "prev": 3578.626953,
-   "chg": -1.960693,
-   "pct": -0.05,
+   "chg": 5.097168,
+   "pct": 0.14,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -598,7 +598,7 @@
     3624.260986,
     3603.056885,
     3578.626953,
-    3576.66626
+    3583.724121
    ]
   },
   "KOSPI": {
@@ -606,10 +606,10 @@
    "group": "Actions Asie",
    "dec": 2,
    "src": "Yahoo Finance (^KS11)",
-   "p": 5269.52002,
+   "p": 5246.430176,
    "prev": 5223.439941,
-   "chg": 46.080078,
-   "pct": 0.88,
+   "chg": 22.990234,
+   "pct": 0.44,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -635,7 +635,7 @@
     5290.339844,
     5173.410156,
     5223.439941,
-    5269.52002
+    5246.430176
    ]
   },
   "AS51": {
@@ -1079,10 +1079,10 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (GC=F)",
-   "p": 3674.399902,
+   "p": 3667.600098,
    "prev": 3618.600098,
-   "chg": 55.799805,
-   "pct": 1.54,
+   "chg": 49.0,
+   "pct": 1.35,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -1107,7 +1107,7 @@
     3635.899902,
     3607.300049,
     3618.600098,
-    3674.399902
+    3667.600098
    ]
   },
   "BRENT": {
@@ -1115,10 +1115,10 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (BZ=F)",
-   "p": 87.459999,
+   "p": 87.870003,
    "prev": 90.650002,
-   "chg": -3.190002,
-   "pct": -3.52,
+   "chg": -2.779999,
+   "pct": -3.07,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -1143,7 +1143,7 @@
     90.610001,
     93.900002,
     90.650002,
-    87.459999
+    87.870003
    ]
   },
   "WTI": {
@@ -1151,10 +1151,10 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (CL=F)",
-   "p": 80.580002,
+   "p": 80.910004,
    "prev": 81.290001,
-   "chg": -0.709999,
-   "pct": -0.87,
+   "chg": -0.379997,
+   "pct": -0.47,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -1179,7 +1179,7 @@
     81.940002,
     84.339996,
     81.290001,
-    80.580002
+    80.910004
    ]
   },
   "HG": {
@@ -1187,10 +1187,10 @@
    "group": "Commos & Crypto",
    "dec": 3,
    "src": "Yahoo Finance (HG=F)",
-   "p": 5.5415,
+   "p": 5.518,
    "prev": 5.411,
-   "chg": 0.1305,
-   "pct": 2.41,
+   "chg": 0.107,
+   "pct": 1.98,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -1215,7 +1215,7 @@
     5.416,
     5.3885,
     5.411,
-    5.5415
+    5.518
    ]
   },
   "BTC": {
@@ -1223,10 +1223,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 47766.5,
-   "prev": 47983.519531,
-   "chg": -217.019531,
-   "pct": -0.45,
+   "p": 47787.910156,
+   "prev": 46998.785156,
+   "chg": 789.125,
+   "pct": 1.68,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -1259,7 +1259,8 @@
     46406.328125,
     44984.320312,
     47983.519531,
-    47766.5
+    46998.785156,
+    47787.910156
    ]
   }
  },
@@ -1283,16 +1284,16 @@
  ],
  "news": [
   {
-   "title": "Mélange des genres, conflit d’intérêts, enrichissement personnel : les bonnes affaires de la famille Trump sous surveillance à la veille de Noël",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/24/melange-des-genres-conflit-d-interets-enrichissement-personnel-les-bonnes-affaires-de-la-famille-trump-sous-surveillance-a-la-veille-de-noel_6825043_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-24T05:00:09+00:00"
-  },
-  {
    "title": "Quand le transporteur de lingots d’or censé livrer en main propre dépose le colis dans la boîte aux lettres",
    "url": "https://www.lemonde.fr/argent/article/2026/12/24/quand-le-transporteur-de-lingots-d-or-cense-livrer-en-main-propre-depose-le-colis-dans-la-boite-aux-lettres_6825042_1657007.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-24T05:00:06+00:00"
+  },
+  {
+   "title": "Les bonnes affaires de la famille Trump, entre mélange des genres et enrichissement personnel,  sous surveillance à la veille de Noël",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/24/melange-des-genres-conflit-d-interets-enrichissement-personnel-les-bonnes-affaires-de-la-famille-trump-sous-surveillance-a-la-veille-de-noel_6825043_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-24T05:00:04+00:00"
   },
   {
    "title": "US and China agree to extend trade truce by six months",
@@ -1304,7 +1305,7 @@
    "title": "Série « Harry Potter » : avant même sa sortie, des polémiques en pagaille",
    "url": "https://www.lemonde.fr/pixels/article/2026/12/24/serie-harry-potter-avant-meme-sa-sortie-des-polemiques-en-pagaille_6825033_4408996.html",
    "src": "Le Monde Éco",
-   "ts": "2026-12-24T04:00:12+00:00"
+   "ts": "2026-12-24T04:00:07+00:00"
   },
   {
    "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
