@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T16:25:17+00:00",
+ "generated_at": "2026-12-25T17:11:35+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -300,10 +300,10 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (SGD=X)",
-   "p": 1.2988,
+   "p": 1.2987,
    "prev": 1.30111,
-   "chg": -0.00231,
-   "pct": -0.18,
+   "chg": -0.00241,
+   "pct": -0.19,
    "ts": "2026-12-25",
    "st": "OK",
    "h": [
@@ -329,7 +329,7 @@
     1.30062,
     1.30052,
     1.30111,
-    1.2988
+    1.2987
    ]
   },
   "USDHKD": {
@@ -1216,10 +1216,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49392.0,
+   "p": 49494.089844,
    "prev": 49187.496094,
-   "chg": 204.503906,
-   "pct": 0.42,
+   "chg": 306.59375,
+   "pct": 0.62,
    "ts": "2026-12-25",
    "st": "OK",
    "h": [
@@ -1253,7 +1253,7 @@
     47983.519531,
     46998.785156,
     49187.496094,
-    49392.0
+    49494.089844
    ]
   }
  },
@@ -1289,10 +1289,10 @@
    "ts": "2026-12-25T14:43:55+00:00"
   },
   {
-   "title": "Avec une économie dopée aux exportations, la Chine ne parvient pas stimuler la consommation des ménages",
+   "title": "Avec une économie dopée aux exportations, la Chine ne parvient pas à stimuler la consommation des ménages",
    "url": "https://www.lemonde.fr/economie/article/2026/12/25/avec-une-economie-dopee-aux-exportations-la-chine-ne-parvient-pas-stimuler-la-consommation-des-menages_6825271_3234.html",
    "src": "Le Monde Éco",
-   "ts": "2026-12-25T14:00:09+00:00"
+   "ts": "2026-12-25T14:00:06+00:00"
   },
   {
    "title": "Comment les tradeurs de pétrole ont transformé le blocus d’Ormuz en bonus record",
