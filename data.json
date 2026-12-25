@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-25T21:34:13+00:00",
+ "generated_at": "2026-12-25T22:21:40+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (EURUSD=X)",
-   "p": 1.071582,
+   "p": 1.070435,
    "prev": 1.067464,
-   "chg": 0.004118,
-   "pct": 0.39,
+   "chg": 0.002971,
+   "pct": 0.28,
    "ts": "2026-12-25",
    "st": "OK",
    "h": [
@@ -35,7 +35,7 @@
     1.070664,
     1.070297,
     1.067464,
-    1.071582
+    1.070435
    ]
   },
   "USDJPY": {
@@ -80,10 +80,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (GBPUSD=X)",
-   "p": 1.279165,
+   "p": 1.27964,
    "prev": 1.275022,
-   "chg": 0.004143,
-   "pct": 0.32,
+   "chg": 0.004617,
+   "pct": 0.36,
    "ts": "2026-12-25",
    "st": "OK",
    "h": [
@@ -109,7 +109,7 @@
     1.27781,
     1.279771,
     1.275022,
-    1.279165
+    1.27964
    ]
   },
   "AUDUSD": {
@@ -300,10 +300,10 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (SGD=X)",
-   "p": 1.2981,
+   "p": 1.2987,
    "prev": 1.30111,
-   "chg": -0.00301,
-   "pct": -0.23,
+   "chg": -0.00241,
+   "pct": -0.19,
    "ts": "2026-12-25",
    "st": "OK",
    "h": [
@@ -329,7 +329,7 @@
     1.30062,
     1.30052,
     1.30111,
-    1.2981
+    1.2987
    ]
   },
   "USDHKD": {
@@ -337,9 +337,9 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (HKD=X)",
-   "p": 7.8377,
+   "p": 7.8374,
    "prev": 7.8361,
-   "chg": 0.0016,
+   "chg": 0.0013,
    "pct": 0.02,
    "ts": "2026-12-25",
    "st": "OK",
@@ -366,7 +366,7 @@
     7.83059,
     7.83384,
     7.8361,
-    7.8377
+    7.8374
    ]
   },
   "USDCNH": {
@@ -383,9 +383,9 @@
    "group": "FX Asie",
    "dec": 1,
    "src": "Yahoo Finance (KRW=X)",
-   "p": 1332.790039,
+   "p": 1332.780029,
    "prev": 1336.25,
-   "chg": -3.459961,
+   "chg": -3.469971,
    "pct": -0.26,
    "ts": "2026-12-25",
    "st": "OK",
@@ -412,7 +412,7 @@
     1331.51001,
     1336.329956,
     1336.25,
-    1332.790039
+    1332.780029
    ]
   },
   "USDINR": {
@@ -1216,10 +1216,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49761.628906,
+   "p": 50039.789062,
    "prev": 49187.496094,
-   "chg": 574.132812,
-   "pct": 1.17,
+   "chg": 852.292969,
+   "pct": 1.73,
    "ts": "2026-12-25",
    "st": "OK",
    "h": [
@@ -1253,7 +1253,7 @@
     47983.519531,
     46998.785156,
     49187.496094,
-    49761.628906
+    50039.789062
    ]
   }
  },
@@ -1292,7 +1292,7 @@
    "title": "La télévision contrainte de se transformer pour éviter de disparaître",
    "url": "https://www.lemonde.fr/economie/article/2026/12/25/la-television-contrainte-de-se-transformer-pour-eviter-de-disparaitre_6825276_3234.html",
    "src": "Le Monde Éco",
-   "ts": "2026-12-25T15:00:03+00:00"
+   "ts": "2026-12-25T15:00:00+00:00"
   },
   {
    "title": "Etats-Unis : la Chine promet une riposte après les nouvelles restrictions sur les exportations de puces américaines",
