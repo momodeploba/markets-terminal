@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:56:34+00:00",
+ "generated_at": "2026-12-25T15:40:47+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -531,11 +531,11 @@
    "group": "Actions Asie",
    "dec": 2,
    "src": "Yahoo Finance (^N225)",
-   "p": 60245.039062,
-   "prev": 60615.390625,
-   "chg": -370.351562,
-   "pct": -0.61,
-   "ts": "2026-12-25",
+   "p": 60615.390625,
+   "prev": 60196.628906,
+   "chg": 418.761719,
+   "pct": 0.7,
+   "ts": "2026-12-24",
    "st": "OK",
    "h": [
     57011.621094,
@@ -559,8 +559,7 @@
     61438.761719,
     61013.601562,
     60196.628906,
-    60615.390625,
-    60245.039062
+    60615.390625
    ]
   },
   "SHCOMP": {
@@ -1218,10 +1217,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49521.410156,
+   "p": 49259.390625,
    "prev": 49187.496094,
-   "chg": 333.914062,
-   "pct": 0.68,
+   "chg": 71.894531,
+   "pct": 0.15,
    "ts": "2026-12-25",
    "st": "OK",
    "h": [
@@ -1255,7 +1254,7 @@
     47983.519531,
     46998.785156,
     49187.496094,
-    49521.410156
+    49259.390625
    ]
   }
  },
@@ -1278,6 +1277,12 @@
   }
  ],
  "news": [
+  {
+   "title": "La télévision contrainte de se transformer pour éviter de disparaître",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/25/la-television-contrainte-de-se-transformer-pour-eviter-de-disparaitre_6825276_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-25T15:00:03+00:00"
+  },
   {
    "title": "Etats-Unis : la Chine promet une riposte après les nouvelles restrictions sur les exportations de puces américaines",
    "url": "https://www.lemonde.fr/international/article/2026/12/25/etats-unis-la-chine-promet-une-riposte-apres-les-nouvelles-restrictions-sur-les-exportations-de-puces-americaines_6825275_3210.html",
@@ -1379,12 +1384,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/24/sous-le-capot-des-voitures-electriques-des-logiciels-americains-des-moteurs-et-des-batteries-chinoises_6825087_3234.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-24T13:00:26+00:00"
-  },
-  {
-   "title": "Quatre patrons de club demandent au collège de Ligue 1 de réexaminer l’attribution des droits TV du championnat à BeIN Sports",
-   "url": "https://www.lemonde.fr/sport/article/2026/12/24/quatre-patrons-de-clubs-demandent-au-college-de-ligue-1-de-reexaminer-l-attribution-des-droits-tv-du-championnat-a-bein-sports_6825078_3242.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-24T11:55:54+00:00"
   },
   {
    "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
