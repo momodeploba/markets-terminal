@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:01:58+00:00",
+ "generated_at": "2026-12-25T14:56:34+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -337,9 +337,9 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (HKD=X)",
-   "p": 7.8374,
+   "p": 7.8377,
    "prev": 7.8361,
-   "chg": 0.0013,
+   "chg": 0.0016,
    "pct": 0.02,
    "ts": "2026-12-25",
    "st": "OK",
@@ -366,7 +366,7 @@
     7.83059,
     7.83384,
     7.8361,
-    7.8374
+    7.8377
    ]
   },
   "USDCNH": {
@@ -1218,10 +1218,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49720.140625,
+   "p": 49521.410156,
    "prev": 49187.496094,
-   "chg": 532.644531,
-   "pct": 1.08,
+   "chg": 333.914062,
+   "pct": 0.68,
    "ts": "2026-12-25",
    "st": "OK",
    "h": [
@@ -1255,7 +1255,7 @@
     47983.519531,
     46998.785156,
     49187.496094,
-    49720.140625
+    49521.410156
    ]
   }
  },
@@ -1278,6 +1278,18 @@
   }
  ],
  "news": [
+  {
+   "title": "Etats-Unis : la Chine promet une riposte après les nouvelles restrictions sur les exportations de puces américaines",
+   "url": "https://www.lemonde.fr/international/article/2026/12/25/etats-unis-la-chine-promet-une-riposte-apres-les-nouvelles-restrictions-sur-les-exportations-de-puces-americaines_6825275_3210.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-25T14:43:55+00:00"
+  },
+  {
+   "title": "Avec une économie dopée aux exportations, la Chine ne parvient pas stimuler la consommation des ménages",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/25/avec-une-economie-dopee-aux-exportations-la-chine-ne-parvient-pas-stimuler-la-consommation-des-menages_6825271_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-25T14:00:09+00:00"
+  },
   {
    "title": "Comment les tradeurs de pétrole ont transformé le blocus d’Ormuz en bonus record",
    "url": "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html",
@@ -1373,18 +1385,6 @@
    "url": "https://www.lemonde.fr/sport/article/2026/12/24/quatre-patrons-de-clubs-demandent-au-college-de-ligue-1-de-reexaminer-l-attribution-des-droits-tv-du-championnat-a-bein-sports_6825078_3242.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-24T11:55:54+00:00"
-  },
-  {
-   "title": "Souveraineté économique de la France : le temps des arbitrages",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/24/souverainete-economique-de-la-france-le-temps-des-arbitrages_6825072_3232.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-24T10:45:07+00:00"
-  },
-  {
-   "title": "Titres-restaurant : la loi pérennisant leur utilisation dans les supermarchés promulguée",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/24/titres-restaurant-la-loi-perennisant-leur-utilisation-dans-les-supermarches-promulguee_6825068_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-24T10:28:28+00:00"
   },
   {
    "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
