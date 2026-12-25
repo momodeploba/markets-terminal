@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:25:26+00:00",
+ "generated_at": "2026-12-25T07:43:03+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -43,10 +43,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (JPY=X)",
-   "p": 161.932007,
+   "p": 161.744995,
    "prev": 161.809006,
-   "chg": 0.123001,
-   "pct": 0.08,
+   "chg": -0.064011,
+   "pct": -0.04,
    "ts": "2026-12-25",
    "st": "OK",
    "h": [
@@ -72,7 +72,7 @@
     161.692001,
     161.608994,
     161.809006,
-    161.932007
+    161.744995
    ]
   },
   "GBPUSD": {
@@ -80,10 +80,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (GBPUSD=X)",
-   "p": 1.278266,
+   "p": 1.277939,
    "prev": 1.275022,
-   "chg": 0.003243,
-   "pct": 0.25,
+   "chg": 0.002917,
+   "pct": 0.23,
    "ts": "2026-12-25",
    "st": "OK",
    "h": [
@@ -109,7 +109,7 @@
     1.27781,
     1.279771,
     1.275022,
-    1.278266
+    1.277939
    ]
   },
   "AUDUSD": {
@@ -117,10 +117,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (AUDUSD=X)",
-   "p": 0.651848,
+   "p": 0.652486,
    "prev": 0.650313,
-   "chg": 0.001535,
-   "pct": 0.24,
+   "chg": 0.002173,
+   "pct": 0.33,
    "ts": "2026-12-25",
    "st": "OK",
    "h": [
@@ -146,7 +146,7 @@
     0.649372,
     0.65053,
     0.650313,
-    0.651848
+    0.652486
    ]
   },
   "USDCHF": {
@@ -154,10 +154,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CHF=X)",
-   "p": 0.8621,
+   "p": 0.8629,
    "prev": 0.86542,
-   "chg": -0.00332,
-   "pct": -0.38,
+   "chg": -0.00252,
+   "pct": -0.29,
    "ts": "2026-12-25",
    "st": "OK",
    "h": [
@@ -183,7 +183,7 @@
     0.86571,
     0.86484,
     0.86542,
-    0.8621
+    0.8629
    ]
   },
   "USDCAD": {
@@ -191,10 +191,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CAD=X)",
-   "p": 1.434,
+   "p": 1.4347,
    "prev": 1.43667,
-   "chg": -0.00267,
-   "pct": -0.19,
+   "chg": -0.00197,
+   "pct": -0.14,
    "ts": "2026-12-25",
    "st": "OK",
    "h": [
@@ -220,7 +220,7 @@
     1.4364,
     1.4343,
     1.43667,
-    1.434
+    1.4347
    ]
   },
   "EURJPY": {
@@ -228,10 +228,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (EURJPY=X)",
-   "p": 173.195007,
+   "p": 172.973999,
    "prev": 172.684998,
-   "chg": 0.51001,
-   "pct": 0.3,
+   "chg": 0.289001,
+   "pct": 0.17,
    "ts": "2026-12-25",
    "st": "OK",
    "h": [
@@ -257,7 +257,7 @@
     173.076996,
     172.940002,
     172.684998,
-    173.195007
+    172.973999
    ]
   },
   "DXY": {
@@ -300,9 +300,9 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (SGD=X)",
-   "p": 1.2987,
+   "p": 1.2986,
    "prev": 1.30111,
-   "chg": -0.00241,
+   "chg": -0.00251,
    "pct": -0.19,
    "ts": "2026-12-25",
    "st": "OK",
@@ -329,7 +329,7 @@
     1.30062,
     1.30052,
     1.30111,
-    1.2987
+    1.2986
    ]
   },
   "USDHKD": {
@@ -337,10 +337,10 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (HKD=X)",
-   "p": 7.8371,
+   "p": 7.8378,
    "prev": 7.8361,
-   "chg": 0.001,
-   "pct": 0.01,
+   "chg": 0.0017,
+   "pct": 0.02,
    "ts": "2026-12-25",
    "st": "OK",
    "h": [
@@ -366,7 +366,7 @@
     7.83059,
     7.83384,
     7.8361,
-    7.8371
+    7.8378
    ]
   },
   "USDCNH": {
@@ -383,10 +383,10 @@
    "group": "FX Asie",
    "dec": 1,
    "src": "Yahoo Finance (KRW=X)",
-   "p": 1334.060059,
+   "p": 1338.01001,
    "prev": 1336.25,
-   "chg": -2.189941,
-   "pct": -0.16,
+   "chg": 1.76001,
+   "pct": 0.13,
    "ts": "2026-12-25",
    "st": "OK",
    "h": [
@@ -412,7 +412,7 @@
     1331.51001,
     1336.329956,
     1336.25,
-    1334.060059
+    1338.01001
    ]
   },
   "USDINR": {
@@ -531,10 +531,10 @@
    "group": "Actions Asie",
    "dec": 2,
    "src": "Yahoo Finance (^N225)",
-   "p": 60264.679688,
+   "p": 60245.039062,
    "prev": 60615.390625,
-   "chg": -350.710938,
-   "pct": -0.58,
+   "chg": -370.351562,
+   "pct": -0.61,
    "ts": "2026-12-25",
    "st": "OK",
    "h": [
@@ -560,7 +560,7 @@
     61013.601562,
     60196.628906,
     60615.390625,
-    60264.679688
+    60245.039062
    ]
   },
   "SHCOMP": {
@@ -568,10 +568,10 @@
    "group": "Actions Asie",
    "dec": 2,
    "src": "Yahoo Finance (000001.SS)",
-   "p": 3561.4646,
+   "p": 3557.736572,
    "prev": 3583.724121,
-   "chg": -22.259521,
-   "pct": -0.62,
+   "chg": -25.987549,
+   "pct": -0.73,
    "ts": "2026-12-25",
    "st": "OK",
    "h": [
@@ -597,7 +597,7 @@
     3603.056885,
     3578.626953,
     3583.724121,
-    3561.4646
+    3557.736572
    ]
   },
   "KOSPI": {
@@ -1219,10 +1219,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49708.621094,
-   "prev": 46998.785156,
-   "chg": 2709.835938,
-   "pct": 5.77,
+   "p": 49409.070312,
+   "prev": 49187.496094,
+   "chg": 221.574219,
+   "pct": 0.45,
    "ts": "2026-12-25",
    "st": "OK",
    "h": [
@@ -1255,7 +1255,8 @@
     44984.320312,
     47983.519531,
     46998.785156,
-    49708.621094
+    49187.496094,
+    49409.070312
    ]
   }
  },
@@ -1278,6 +1279,12 @@
   }
  ],
  "news": [
+  {
+   "title": "Comment les tradeurs de pétrole ont transformé le blocus d’Ormuz en bonus record",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-25T07:00:04+00:00"
+  },
   {
    "title": "Le BHV Marais et son antenne de Parly 2 vont définitivement fermer leurs portes le 27 décembre au soir",
    "url": "https://www.lemonde.fr/economie/article/2026/12/24/le-bhv-marais-et-son-antenne-de-parly-2-vont-definitivement-fermer-leurs-portes-le-27-decembre-au-soir_6825127_3234.html",
@@ -1379,12 +1386,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/24/titres-restaurant-la-loi-perennisant-leur-utilisation-dans-les-supermarches-promulguee_6825068_3234.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-24T10:28:28+00:00"
-  },
-  {
-   "title": "Eoliennes et panneaux solaires : un essor inégalement réparti sur le territoire",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/24/eoliennes-et-panneaux-solaires-un-essor-inegalement-reparti-sur-le-territoire_6825060_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-24T09:00:09+00:00"
   },
   {
    "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
