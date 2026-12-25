@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T20:54:56+00:00",
+ "generated_at": "2026-12-25T21:34:13+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -300,10 +300,10 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (SGD=X)",
-   "p": 1.2985,
+   "p": 1.2981,
    "prev": 1.30111,
-   "chg": -0.00261,
-   "pct": -0.2,
+   "chg": -0.00301,
+   "pct": -0.23,
    "ts": "2026-12-25",
    "st": "OK",
    "h": [
@@ -329,7 +329,7 @@
     1.30062,
     1.30052,
     1.30111,
-    1.2985
+    1.2981
    ]
   },
   "USDHKD": {
@@ -337,9 +337,9 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (HKD=X)",
-   "p": 7.8374,
+   "p": 7.8377,
    "prev": 7.8361,
-   "chg": 0.0013,
+   "chg": 0.0016,
    "pct": 0.02,
    "ts": "2026-12-25",
    "st": "OK",
@@ -366,7 +366,7 @@
     7.83059,
     7.83384,
     7.8361,
-    7.8374
+    7.8377
    ]
   },
   "USDCNH": {
@@ -383,10 +383,10 @@
    "group": "FX Asie",
    "dec": 1,
    "src": "Yahoo Finance (KRW=X)",
-   "p": 1332.859985,
+   "p": 1332.790039,
    "prev": 1336.25,
-   "chg": -3.390015,
-   "pct": -0.25,
+   "chg": -3.459961,
+   "pct": -0.26,
    "ts": "2026-12-25",
    "st": "OK",
    "h": [
@@ -412,7 +412,7 @@
     1331.51001,
     1336.329956,
     1336.25,
-    1332.859985
+    1332.790039
    ]
   },
   "USDINR": {
@@ -1216,10 +1216,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49351.988281,
+   "p": 49761.628906,
    "prev": 49187.496094,
-   "chg": 164.492188,
-   "pct": 0.33,
+   "chg": 574.132812,
+   "pct": 1.17,
    "ts": "2026-12-25",
    "st": "OK",
    "h": [
@@ -1253,7 +1253,7 @@
     47983.519531,
     46998.785156,
     49187.496094,
-    49351.988281
+    49761.628906
    ]
   }
  },
@@ -1299,6 +1299,12 @@
    "url": "https://www.lemonde.fr/international/article/2026/12/25/etats-unis-la-chine-promet-une-riposte-apres-les-nouvelles-restrictions-sur-les-exportations-de-puces-americaines_6825275_3210.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-25T14:43:55+00:00"
+  },
+  {
+   "title": "China warns of global economic chaos over US chip law",
+   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2026-12-25T14:01:20+00:00"
   },
   {
    "title": "Avec une économie dopée aux exportations, la Chine ne parvient pas à stimuler la consommation des ménages",
@@ -1419,12 +1425,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
    "ts": "2026-12-23T03:03:02+00:00"
-  },
-  {
-   "title": "Why TV prices are beating inflation",
-   "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-23T00:01:37+00:00"
   },
   {
    "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
