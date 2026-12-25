@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T17:51:29+00:00",
+ "generated_at": "2026-12-25T18:42:52+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -383,10 +383,10 @@
    "group": "FX Asie",
    "dec": 1,
    "src": "Yahoo Finance (KRW=X)",
-   "p": 1342.140015,
+   "p": 1339.170044,
    "prev": 1336.25,
-   "chg": 5.890015,
-   "pct": 0.44,
+   "chg": 2.920044,
+   "pct": 0.22,
    "ts": "2026-12-25",
    "st": "OK",
    "h": [
@@ -412,7 +412,7 @@
     1331.51001,
     1336.329956,
     1336.25,
-    1342.140015
+    1339.170044
    ]
   },
   "USDINR": {
@@ -1216,10 +1216,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49366.730469,
+   "p": 49430.0,
    "prev": 49187.496094,
-   "chg": 179.234375,
-   "pct": 0.36,
+   "chg": 242.503906,
+   "pct": 0.49,
    "ts": "2026-12-25",
    "st": "OK",
    "h": [
@@ -1253,7 +1253,7 @@
     47983.519531,
     46998.785156,
     49187.496094,
-    49366.730469
+    49430.0
    ]
   }
  },
@@ -1276,6 +1276,18 @@
   }
  ],
  "news": [
+  {
+   "title": "Présidentielle 2027 : Bercy missionne quatre économistes pour faire des propositions concrètes afin de réduire le déficit",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-25T18:11:54+00:00"
+  },
+  {
+   "title": "Ladislas Vergne, maire de Chartres : « Seule une action publique forte peut faire contrepoids à la loi du marché »",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/25/ladislas-vergne-maire-de-chartres-seule-une-action-publique-forte-peut-faire-contrepoids-a-la-loi-du-marche_6825297_3232.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-25T18:00:06+00:00"
+  },
   {
    "title": "La télévision contrainte de se transformer pour éviter de disparaître",
    "url": "https://www.lemonde.fr/economie/article/2026/12/25/la-television-contrainte-de-se-transformer-pour-eviter-de-disparaitre_6825276_3234.html",
@@ -1371,18 +1383,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
    "ts": "2026-12-24T13:34:28+00:00"
-  },
-  {
-   "title": "Les avions les plus bruyants progressivement interdits à Paris - Charles-de-Gaulle d’ici à 2033",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/24/les-avions-les-plus-bruyants-progressivement-interdits-a-paris-charles-de-gaulle-d-ici-a-2033_6825090_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-24T13:15:48+00:00"
-  },
-  {
-   "title": "Sous le capot des voitures électriques, des logiciels américains, des moteurs et des batteries chinoises",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/24/sous-le-capot-des-voitures-electriques-des-logiciels-americains-des-moteurs-et-des-batteries-chinoises_6825087_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-24T13:00:26+00:00"
   },
   {
    "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
