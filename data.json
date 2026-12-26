@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T12:05:26+00:00",
+ "generated_at": "2026-12-26T13:02:20+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1213,10 +1213,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49273.851562,
+   "p": 49257.558594,
    "prev": 49856.128906,
-   "chg": -582.277344,
-   "pct": -1.17,
+   "chg": -598.570312,
+   "pct": -1.2,
    "ts": "2026-12-26",
    "st": "OK",
    "h": [
@@ -1250,7 +1250,7 @@
     46998.785156,
     49187.496094,
     49856.128906,
-    49273.851562
+    49257.558594
    ]
   }
  },
@@ -1273,6 +1273,12 @@
   }
  ],
  "news": [
+  {
+   "title": "Renault immobilise plus de 1 100 Alpine A390, un défaut faisant courir un risque d’incendie du moteur",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/26/renault-immobilise-plus-de-1-100-alpine-a390-un-defaut-faisant-courir-un-risque-d-incendie-du-moteur_6825497_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-26T12:06:23+00:00"
+  },
   {
    "title": "« Des aliments conformes aux normes peuvent contribuer à une exposition excessive aux polluants »",
    "url": "https://www.lemonde.fr/idees/article/2026/12/26/des-aliments-conformes-aux-normes-peuvent-contribuer-a-une-exposition-excessive-aux-polluants_6825484_3232.html",
@@ -1344,12 +1350,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/25/avec-une-economie-dopee-aux-exportations-la-chine-ne-parvient-pas-stimuler-la-consommation-des-menages_6825271_3234.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-25T14:00:06+00:00"
-  },
-  {
-   "title": "Comment les tradeurs de pétrole ont transformé le blocus d’Ormuz en bonus record",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-25T07:00:04+00:00"
   },
   {
    "title": "Demand for cash jumps in Canada after cyber-attack warning",
