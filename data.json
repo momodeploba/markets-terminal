@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T13:02:20+00:00",
+ "generated_at": "2026-12-26T13:54:06+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1213,10 +1213,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49257.558594,
+   "p": 49327.199219,
    "prev": 49856.128906,
-   "chg": -598.570312,
-   "pct": -1.2,
+   "chg": -528.929688,
+   "pct": -1.06,
    "ts": "2026-12-26",
    "st": "OK",
    "h": [
@@ -1250,7 +1250,7 @@
     46998.785156,
     49187.496094,
     49856.128906,
-    49257.558594
+    49327.199219
    ]
   }
  },
@@ -1273,6 +1273,12 @@
   }
  ],
  "news": [
+  {
+   "title": "Buffett's children remain in control at Berkshire... for now",
+   "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+   "src": "CNBC Markets",
+   "ts": "2026-12-26T13:52:10+00:00"
+  },
   {
    "title": "Renault immobilise plus de 1 100 Alpine A390, un défaut faisant courir un risque d’incendie du moteur",
    "url": "https://www.lemonde.fr/economie/article/2026/12/26/renault-immobilise-plus-de-1-100-alpine-a390-un-defaut-faisant-courir-un-risque-d-incendie-du-moteur_6825497_3234.html",
@@ -1482,12 +1488,6 @@
    "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
    "src": "CNBC Markets",
    "ts": "2026-12-12T16:28:45+00:00"
-  },
-  {
-   "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
-   "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
-   "src": "CNBC Markets",
-   "ts": "2026-12-08T22:56:25+00:00"
   }
  ]
 }
