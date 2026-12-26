@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T18:37:05+00:00",
+ "generated_at": "2026-12-26T19:23:23+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1213,10 +1213,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49593.320312,
+   "p": 49445.359375,
    "prev": 49856.128906,
-   "chg": -262.808594,
-   "pct": -0.53,
+   "chg": -410.769531,
+   "pct": -0.82,
    "ts": "2026-12-26",
    "st": "OK",
    "h": [
@@ -1250,7 +1250,7 @@
     46998.785156,
     49187.496094,
     49856.128906,
-    49593.320312
+    49445.359375
    ]
   }
  },
@@ -1274,6 +1274,12 @@
  ],
  "news": [
   {
+   "title": "La reprise du trafic du RER B, interrompu au sud de Paris après un incendie, repoussée à une date indéterminée",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/26/la-reprise-du-trafic-du-rer-b-interrompu-au-sud-de-paris-apres-un-incendie-repoussee-a-une-date-indeterminee_6825521_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-26T18:40:51+00:00"
+  },
+  {
    "title": "Boxing Day sales footfall down 11% year on year",
    "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
@@ -1286,10 +1292,10 @@
    "ts": "2026-12-26T13:52:10+00:00"
   },
   {
-   "title": "Renault immobilise plus de 1 100 Alpine A390, un défaut faisant courir un risque d’incendie du moteur",
+   "title": "Renault immobilise plus de 1 100 voitures Alpine A390, un défaut faisant courir un risque d’incendie du moteur",
    "url": "https://www.lemonde.fr/economie/article/2026/12/26/renault-immobilise-plus-de-1-100-alpine-a390-un-defaut-faisant-courir-un-risque-d-incendie-du-moteur_6825497_3234.html",
    "src": "Le Monde Éco",
-   "ts": "2026-12-26T12:06:23+00:00"
+   "ts": "2026-12-26T12:06:21+00:00"
   },
   {
    "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
@@ -1362,12 +1368,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
    "ts": "2026-12-25T14:01:20+00:00"
-  },
-  {
-   "title": "Avec une économie dopée aux exportations, la Chine ne parvient pas à stimuler la consommation des ménages",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/25/avec-une-economie-dopee-aux-exportations-la-chine-ne-parvient-pas-stimuler-la-consommation-des-menages_6825271_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-25T14:00:06+00:00"
   },
   {
    "title": "Demand for cash jumps in Canada after cyber-attack warning",
