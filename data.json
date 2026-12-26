@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T09:19:49+00:00",
+ "generated_at": "2026-12-26T10:05:25+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1213,10 +1213,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49087.070312,
+   "p": 48780.328125,
    "prev": 49856.128906,
-   "chg": -769.058594,
-   "pct": -1.54,
+   "chg": -1075.800781,
+   "pct": -2.16,
    "ts": "2026-12-26",
    "st": "OK",
    "h": [
@@ -1250,7 +1250,7 @@
     46998.785156,
     49187.496094,
     49856.128906,
-    49087.070312
+    48780.328125
    ]
   }
  },
@@ -1274,6 +1274,12 @@
  ],
  "news": [
   {
+   "title": "« Des aliments conformes aux normes peuvent contribuer à une exposition excessive aux polluants »",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/26/des-aliments-conformes-aux-normes-peuvent-contribuer-a-une-exposition-excessive-aux-polluants_6825484_3232.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-26T09:30:04+00:00"
+  },
+  {
    "title": "« Mon assistant IA m’envoie un récap à 18 heures, un à 22 heures et un à 7 h 30 »",
    "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/26/mon-assistant-ia-m-envoie-un-recap-a-18-heures-un-a-22-heures-et-un-a-7-h-30_6825483_4500055.html",
    "src": "Le Monde Éco",
@@ -1296,6 +1302,12 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/26/quand-le-cout-de-l-essence-impose-de-changer-de-travail-ou-d-en-refuser-on-ne-peut-pas-faire-des-kilometres-et-des-kilometres-pour-ne-rien-gagner_6825466_3234.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-26T05:00:22+00:00"
+  },
+  {
+   "title": "En Syrie, deux ans après la fin du régime Al-Assad, le brumeux marché des pièces de l’organisation Etat islamique, vendues à prix d’or",
+   "url": "https://www.lemonde.fr/m-perso/article/2026/12/26/en-syrie-deux-ans-apres-la-fin-du-regime-al-assad-le-brumeux-marche-des-pieces-de-l-organisation-etat-islamique-vendues-a-prix-d-or_6825467_4497916.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-26T05:00:21+00:00"
   },
   {
    "title": "Présidentielle 2027 : Bercy missionne quatre économistes pour faire des propositions concrètes afin de réduire le déficit",
@@ -1338,18 +1350,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-25T07:00:04+00:00"
-  },
-  {
-   "title": "Le BHV Marais et son antenne de Parly 2 vont définitivement fermer leurs portes le 27 décembre au soir",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/24/le-bhv-marais-et-son-antenne-de-parly-2-vont-definitivement-fermer-leurs-portes-le-27-decembre-au-soir_6825127_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-24T20:12:23+00:00"
-  },
-  {
-   "title": "Donald Trump ne mettra pas son veto à la loi restreignant les exportations de puces informatiques",
-   "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-s-abstient-de-mettre-son-veto-a-la-loi-restreignant-les-exportations-de-puces-informatiques_6825125_3210.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-24T19:23:56+00:00"
   },
   {
    "title": "Demand for cash jumps in Canada after cyber-attack warning",
