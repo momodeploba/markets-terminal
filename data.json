@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T08:40:28+00:00",
+ "generated_at": "2026-12-26T09:19:49+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1213,10 +1213,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49071.671875,
+   "p": 49087.070312,
    "prev": 49856.128906,
-   "chg": -784.457031,
-   "pct": -1.57,
+   "chg": -769.058594,
+   "pct": -1.54,
    "ts": "2026-12-26",
    "st": "OK",
    "h": [
@@ -1250,7 +1250,7 @@
     46998.785156,
     49187.496094,
     49856.128906,
-    49071.671875
+    49087.070312
    ]
   }
  },
@@ -1273,6 +1273,18 @@
   }
  ],
  "news": [
+  {
+   "title": "« Mon assistant IA m’envoie un récap à 18 heures, un à 22 heures et un à 7 h 30 »",
+   "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/26/mon-assistant-ia-m-envoie-un-recap-a-18-heures-un-a-22-heures-et-un-a-7-h-30_6825483_4500055.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-26T09:00:16+00:00"
+  },
+  {
+   "title": "Bousculé par ChatGPT, Google investit massivement dans l’IA quitte à fragiliser son modèle fondé sur la publicité",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-26T09:00:14+00:00"
+  },
   {
    "title": "ETF : les fonds internationaux éligibles au PEA tiennent leurs promesses",
    "url": "https://www.lemonde.fr/argent/article/2026/12/26/etf-les-fonds-internationaux-eligibles-au-pea-tiennent-leurs-promesses_6825473_1657007.html",
@@ -1346,12 +1358,6 @@
    "ts": "2026-12-24T19:16:27+00:00"
   },
   {
-   "title": "La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/24/la-difficulte-de-surveiller-l-ia-suscite-une-nouvelle-vague-d-inquietudes-la-technologie-va-trop-vite_6825120_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-24T18:00:09+00:00"
-  },
-  {
    "title": "New Berkshire buys push its Delta stake above 10%",
    "url": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
    "src": "CNBC Markets",
@@ -1368,12 +1374,6 @@
    "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
    "ts": "2026-12-24T15:28:06+00:00"
-  },
-  {
-   "title": "La dette française désormais détenue à 60 % par des investisseurs étrangers",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/24/la-dette-francaise-desormais-detenue-a-60-par-des-investisseurs-etrangers_6825101_823448.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-24T15:14:50+00:00"
   },
   {
    "title": "US and China agree to extend trade truce by six months",
