@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T16:32:21+00:00",
+ "generated_at": "2026-12-26T17:14:47+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1213,10 +1213,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49281.421875,
+   "p": 49381.800781,
    "prev": 49856.128906,
-   "chg": -574.707031,
-   "pct": -1.15,
+   "chg": -474.328125,
+   "pct": -0.95,
    "ts": "2026-12-26",
    "st": "OK",
    "h": [
@@ -1250,7 +1250,7 @@
     46998.785156,
     49187.496094,
     49856.128906,
-    49281.421875
+    49381.800781
    ]
   }
  },
@@ -1274,16 +1274,16 @@
  ],
  "news": [
   {
+   "title": "Boxing Day sales off to steady start, early data suggests",
+   "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2026-12-26T16:51:44+00:00"
+  },
+  {
    "title": "Buffett's children remain in control at Berkshire... for now",
    "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
    "src": "CNBC Markets",
    "ts": "2026-12-26T13:52:10+00:00"
-  },
-  {
-   "title": "Boxing Day sales off to steady start, early data suggests",
-   "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-26T13:45:48+00:00"
   },
   {
    "title": "Renault immobilise plus de 1 100 Alpine A390, un défaut faisant courir un risque d’incendie du moteur",
