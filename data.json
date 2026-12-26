@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T10:47:26+00:00",
+ "generated_at": "2026-12-26T11:29:10+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1213,10 +1213,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49026.03125,
+   "p": 49215.601562,
    "prev": 49856.128906,
-   "chg": -830.097656,
-   "pct": -1.66,
+   "chg": -640.527344,
+   "pct": -1.28,
    "ts": "2026-12-26",
    "st": "OK",
    "h": [
@@ -1250,7 +1250,7 @@
     46998.785156,
     49187.496094,
     49856.128906,
-    49026.03125
+    49215.601562
    ]
   }
  },
@@ -1289,7 +1289,7 @@
    "title": "Bousculé par ChatGPT, Google investit massivement dans l’IA quitte à fragiliser son modèle fondé sur la publicité",
    "url": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html",
    "src": "Le Monde Éco",
-   "ts": "2026-12-26T09:00:14+00:00"
+   "ts": "2026-12-26T09:00:10+00:00"
   },
   {
    "title": "ETF : les fonds internationaux éligibles au PEA tiennent leurs promesses",
