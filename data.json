@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T17:50:29+00:00",
+ "generated_at": "2026-12-26T18:37:05+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1213,10 +1213,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49322.328125,
+   "p": 49593.320312,
    "prev": 49856.128906,
-   "chg": -533.800781,
-   "pct": -1.07,
+   "chg": -262.808594,
+   "pct": -0.53,
    "ts": "2026-12-26",
    "st": "OK",
    "h": [
@@ -1250,7 +1250,7 @@
     46998.785156,
     49187.496094,
     49856.128906,
-    49322.328125
+    49593.320312
    ]
   }
  },
@@ -1274,10 +1274,10 @@
  ],
  "news": [
   {
-   "title": "Boxing Day sales off to steady start, early data suggests",
+   "title": "Boxing Day sales footfall down 11% year on year",
    "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
-   "ts": "2026-12-26T16:51:44+00:00"
+   "ts": "2026-12-26T18:08:04+00:00"
   },
   {
    "title": "Buffett's children remain in control at Berkshire... for now",
