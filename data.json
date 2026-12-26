@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T04:19:21+00:00",
+ "generated_at": "2026-12-26T05:14:30+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1213,10 +1213,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 48808.570312,
+   "p": 48929.929688,
    "prev": 49187.496094,
-   "chg": -378.925781,
-   "pct": -0.77,
+   "chg": -257.566406,
+   "pct": -0.52,
    "ts": "2026-12-26",
    "st": "OK",
    "h": [
@@ -1249,7 +1249,7 @@
     47983.519531,
     46998.785156,
     49187.496094,
-    48808.570312
+    48929.929688
    ]
   }
  },
@@ -1272,6 +1272,18 @@
   }
  ],
  "news": [
+  {
+   "title": "ETF : les fonds internationaux éligibles au PEA tiennent leurs promesses",
+   "url": "https://www.lemonde.fr/argent/article/2026/12/26/etf-les-fonds-internationaux-eligibles-au-pea-tiennent-leurs-promesses_6825473_1657007.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-26T05:01:00+00:00"
+  },
+  {
+   "title": "Quand le coût de l’essence impose de changer de travail ou d’en refuser : « On ne peut pas faire des kilomètres et des kilomètres pour ne rien gagner »",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/26/quand-le-cout-de-l-essence-impose-de-changer-de-travail-ou-d-en-refuser-on-ne-peut-pas-faire-des-kilometres-et-des-kilometres-pour-ne-rien-gagner_6825466_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-26T05:00:22+00:00"
+  },
   {
    "title": "Présidentielle 2027 : Bercy missionne quatre économistes pour faire des propositions concrètes afin de réduire le déficit",
    "url": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html",
@@ -1367,18 +1379,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
    "ts": "2026-12-24T14:25:11+00:00"
-  },
-  {
-   "title": "En Suisse, Lugano, la capitale européenne du bitcoin secouée par la crise des cryptomonnaies",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/24/en-suisse-lugano-la-capitale-europeenne-du-bitcoin-secouee-par-la-crise-des-cryptomonnaies_6825095_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-24T14:00:06+00:00"
-  },
-  {
-   "title": "Le bad buzz des marchés de Noël : « Dans le prix de la tartiflette, il y a un bout de la féerie »",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/24/le-bad-buzz-des-marches-de-noel-dans-le-prix-de-la-tartiflette-il-y-a-un-bout-de-la-feerie_6825092_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-24T13:46:31+00:00"
   },
   {
    "title": "Giant airship company goes into administration",
