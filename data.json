@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T12:03:38+00:00",
+ "generated_at": "2026-12-27T13:05:18+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1209,10 +1209,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49910.390625,
+   "p": 49763.96875,
    "prev": 49297.644531,
-   "chg": 612.746094,
-   "pct": 1.24,
+   "chg": 466.324219,
+   "pct": 0.95,
    "ts": "2026-12-27",
    "st": "OK",
    "h": [
@@ -1246,7 +1246,7 @@
     49187.496094,
     49856.128906,
     49297.644531,
-    49910.390625
+    49763.96875
    ]
   }
  },
@@ -1269,6 +1269,12 @@
   }
  ],
  "news": [
+  {
+   "title": "Derrière la croissance de Korean Air, la puissance méconnue du transport aérien sud-coréen",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/27/derriere-la-croissance-de-korean-air-la-puissance-meconnue-du-transport-aerien-sud-coreen_6825880_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-27T13:00:08+00:00"
+  },
   {
    "title": "Plan d’épargne-retraite : les parents d’un enfant handicapé vont être autorisés à débloquer leur épargne",
    "url": "https://www.lemonde.fr/economie/article/2026/12/27/plan-d-epargne-retraite-les-parents-d-un-enfant-handicape-vont-etre-autorises-a-debloquer-leur-epargne_6825867_3234.html",
@@ -1352,12 +1358,6 @@
    "url": "https://www.lemonde.fr/m-perso/article/2026/12/26/en-syrie-deux-ans-apres-la-fin-du-regime-al-assad-le-brumeux-marche-des-pieces-de-l-organisation-etat-islamique-vendues-a-prix-d-or_6825467_4497916.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-26T05:00:21+00:00"
-  },
-  {
-   "title": "Présidentielle 2027 : Bercy missionne quatre économistes pour faire des propositions concrètes afin de réduire le déficit",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-25T18:11:54+00:00"
   },
   {
    "title": "China warns of global economic chaos over US chip law",
