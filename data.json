@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T09:57:34+00:00",
+ "generated_at": "2026-12-27T10:35:01+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1209,10 +1209,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49660.46875,
+   "p": 49765.828125,
    "prev": 49297.644531,
-   "chg": 362.824219,
-   "pct": 0.74,
+   "chg": 468.183594,
+   "pct": 0.95,
    "ts": "2026-12-27",
    "st": "OK",
    "h": [
@@ -1246,7 +1246,7 @@
     49187.496094,
     49856.128906,
     49297.644531,
-    49660.46875
+    49765.828125
    ]
   }
  },
@@ -1269,6 +1269,12 @@
   }
  ],
  "news": [
+  {
+   "title": "Le BHV, emblématique grand magasin parisien, vit ses dernières heures, après 170 ans d’histoire",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-27T09:56:13+00:00"
+  },
   {
    "title": "La rapide montée en puissance de l’industrie du ski chinoise inquiète les acteurs européens du secteur",
    "url": "https://www.lemonde.fr/economie/article/2026/12/27/la-rapide-montee-en-puissance-de-l-industrie-du-ski-chinoise-inquiete-les-acteurs-europeens-du-secteur_6825691_3234.html",
@@ -1352,12 +1358,6 @@
    "url": "https://www.lemonde.fr/idees/article/2026/12/25/ladislas-vergne-maire-de-chartres-seule-une-action-publique-forte-peut-faire-contrepoids-a-la-loi-du-marche_6825297_3232.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-25T18:00:06+00:00"
-  },
-  {
-   "title": "La télévision contrainte de se transformer pour éviter de disparaître",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/25/la-television-contrainte-de-se-transformer-pour-eviter-de-disparaitre_6825276_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-25T15:00:00+00:00"
   },
   {
    "title": "China warns of global economic chaos over US chip law",
