@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T04:46:17+00:00",
+ "generated_at": "2026-12-27T05:40:23+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -268,7 +268,6 @@
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
-    103.669998,
     104.010002,
     104.389999,
     104.720001,
@@ -1081,7 +1080,6 @@
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
-    3535.800049,
     3639.600098,
     3665.800049,
     3627.699951,
@@ -1109,14 +1107,13 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (BZ=F)",
-   "p": 90.800003,
+   "p": 87.940002,
    "prev": 90.650002,
-   "chg": 0.150002,
-   "pct": 0.17,
+   "chg": -2.709999,
+   "pct": -2.99,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
-    94.610001,
     95.440002,
     95.660004,
     94.790001,
@@ -1136,7 +1133,7 @@
     90.610001,
     93.900002,
     90.650002,
-    90.800003
+    87.940002
    ]
   },
   "WTI": {
@@ -1144,14 +1141,13 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (CL=F)",
-   "p": 80.93,
+   "p": 80.629997,
    "prev": 81.290001,
-   "chg": -0.360001,
-   "pct": -0.44,
+   "chg": -0.660004,
+   "pct": -0.81,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
-    83.68,
     83.080002,
     82.400002,
     86.410004,
@@ -1171,7 +1167,7 @@
     81.940002,
     84.339996,
     81.290001,
-    80.93
+    80.629997
    ]
   },
   "HG": {
@@ -1179,14 +1175,13 @@
    "group": "Commos & Crypto",
    "dec": 3,
    "src": "Yahoo Finance (HG=F)",
-   "p": 5.455,
+   "p": 5.5135,
    "prev": 5.411,
-   "chg": 0.044,
-   "pct": 0.81,
+   "chg": 0.1025,
+   "pct": 1.89,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
-    5.3325,
     5.517,
     5.462,
     5.504,
@@ -1206,7 +1201,7 @@
     5.416,
     5.3885,
     5.411,
-    5.455
+    5.5135
    ]
   },
   "BTC": {
@@ -1214,10 +1209,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49172.839844,
+   "p": 49225.339844,
    "prev": 49856.128906,
-   "chg": -683.289062,
-   "pct": -1.37,
+   "chg": -630.789062,
+   "pct": -1.27,
    "ts": "2026-12-27",
    "st": "OK",
    "h": [
@@ -1250,7 +1245,7 @@
     46998.785156,
     49187.496094,
     49856.128906,
-    49172.839844
+    49225.339844
    ]
   }
  },
@@ -1273,6 +1268,12 @@
   }
  ],
  "news": [
+  {
+   "title": "La rapide montée en puissance de l’industrie du ski chinoise inquiète les acteurs européens du secteur",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/27/la-rapide-montee-en-puissance-de-l-industrie-du-ski-chinoise-inquiete-les-acteurs-europeens-du-secteur_6825691_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-27T05:27:48+00:00"
+  },
   {
    "title": "La reprise du trafic du RER B, interrompu au sud de Paris après un incendie, repoussée à une date indéterminée",
    "url": "https://www.lemonde.fr/economie/article/2026/12/26/la-reprise-du-trafic-du-rer-b-interrompu-au-sud-de-paris-apres-un-incendie-repoussee-a-une-date-indeterminee_6825521_3234.html",
@@ -1356,12 +1357,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/25/la-television-contrainte-de-se-transformer-pour-eviter-de-disparaitre_6825276_3234.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-25T15:00:00+00:00"
-  },
-  {
-   "title": "Etats-Unis : la Chine promet une riposte après les nouvelles restrictions sur les exportations de puces américaines",
-   "url": "https://www.lemonde.fr/international/article/2026/12/25/etats-unis-la-chine-promet-une-riposte-apres-les-nouvelles-restrictions-sur-les-exportations-de-puces-americaines_6825275_3210.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-25T14:43:55+00:00"
   },
   {
    "title": "China warns of global economic chaos over US chip law",
