@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T10:35:01+00:00",
+ "generated_at": "2026-12-27T11:22:47+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1209,10 +1209,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49765.828125,
+   "p": 49728.699219,
    "prev": 49297.644531,
-   "chg": 468.183594,
-   "pct": 0.95,
+   "chg": 431.054688,
+   "pct": 0.87,
    "ts": "2026-12-27",
    "st": "OK",
    "h": [
@@ -1246,7 +1246,7 @@
     49187.496094,
     49856.128906,
     49297.644531,
-    49765.828125
+    49728.699219
    ]
   }
  },
@@ -1269,6 +1269,12 @@
   }
  ],
  "news": [
+  {
+   "title": "Plan d’épargne-retraite : les parents d’un enfant handicapé vont être autorisés à débloquer leur épargne",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/27/plan-d-epargne-retraite-les-parents-d-un-enfant-handicape-vont-etre-autorises-a-debloquer-leur-epargne_6825867_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-27T10:42:57+00:00"
+  },
   {
    "title": "Le BHV, emblématique grand magasin parisien, vit ses dernières heures, après 170 ans d’histoire",
    "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html",
@@ -1352,12 +1358,6 @@
    "url": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-25T18:11:54+00:00"
-  },
-  {
-   "title": "Ladislas Vergne, maire de Chartres : « Seule une action publique forte peut faire contrepoids à la loi du marché »",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/25/ladislas-vergne-maire-de-chartres-seule-une-action-publique-forte-peut-faire-contrepoids-a-la-loi-du-marche_6825297_3232.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-25T18:00:06+00:00"
   },
   {
    "title": "China warns of global economic chaos over US chip law",
