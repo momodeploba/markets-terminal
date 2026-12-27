@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-27T22:07:34+00:00",
+ "generated_at": "2026-12-27T22:49:41+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (EURUSD=X)",
-   "p": 1.069404,
+   "p": 1.069519,
    "prev": 1.067464,
-   "chg": 0.001941,
-   "pct": 0.18,
+   "chg": 0.002055,
+   "pct": 0.19,
    "ts": "2026-12-27",
    "st": "OK",
    "h": [
@@ -35,7 +35,7 @@
     1.070664,
     1.070297,
     1.067464,
-    1.069404
+    1.069519
    ]
   },
   "USDJPY": {
@@ -43,10 +43,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (JPY=X)",
-   "p": 161.847,
+   "p": 161.867996,
    "prev": 161.809006,
-   "chg": 0.037994,
-   "pct": 0.02,
+   "chg": 0.05899,
+   "pct": 0.04,
    "ts": "2026-12-27",
    "st": "OK",
    "h": [
@@ -72,7 +72,7 @@
     161.692001,
     161.608994,
     161.809006,
-    161.847
+    161.867996
    ]
   },
   "GBPUSD": {
@@ -80,10 +80,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (GBPUSD=X)",
-   "p": 1.279673,
+   "p": 1.280344,
    "prev": 1.275022,
-   "chg": 0.00465,
-   "pct": 0.36,
+   "chg": 0.005322,
+   "pct": 0.42,
    "ts": "2026-12-27",
    "st": "OK",
    "h": [
@@ -109,7 +109,7 @@
     1.27781,
     1.279771,
     1.275022,
-    1.279673
+    1.280344
    ]
   },
   "AUDUSD": {
@@ -117,10 +117,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (AUDUSD=X)",
-   "p": 0.650576,
+   "p": 0.651593,
    "prev": 0.650313,
-   "chg": 0.000262,
-   "pct": 0.04,
+   "chg": 0.00128,
+   "pct": 0.2,
    "ts": "2026-12-27",
    "st": "OK",
    "h": [
@@ -146,7 +146,7 @@
     0.649372,
     0.65053,
     0.650313,
-    0.650576
+    0.651593
    ]
   },
   "USDCHF": {
@@ -154,11 +154,11 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CHF=X)",
-   "p": 0.86542,
-   "prev": 0.86484,
-   "chg": 0.00058,
-   "pct": 0.07,
-   "ts": "2026-12-24",
+   "p": 0.86226,
+   "prev": 0.86542,
+   "chg": -0.00316,
+   "pct": -0.37,
+   "ts": "2026-12-27",
    "st": "OK",
    "h": [
     0.83578,
@@ -182,7 +182,8 @@
     0.86828,
     0.86571,
     0.86484,
-    0.86542
+    0.86542,
+    0.86226
    ]
   },
   "USDCAD": {
@@ -190,10 +191,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CAD=X)",
-   "p": 1.4337,
+   "p": 1.4342,
    "prev": 1.43667,
-   "chg": -0.00297,
-   "pct": -0.21,
+   "chg": -0.00247,
+   "pct": -0.17,
    "ts": "2026-12-27",
    "st": "OK",
    "h": [
@@ -219,7 +220,7 @@
     1.4364,
     1.4343,
     1.43667,
-    1.4337
+    1.4342
    ]
   },
   "EURJPY": {
@@ -227,10 +228,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (EURJPY=X)",
-   "p": 172.945999,
+   "p": 173.143005,
    "prev": 172.684998,
-   "chg": 0.261002,
-   "pct": 0.15,
+   "chg": 0.458008,
+   "pct": 0.27,
    "ts": "2026-12-27",
    "st": "OK",
    "h": [
@@ -256,7 +257,7 @@
     173.076996,
     172.940002,
     172.684998,
-    172.945999
+    173.143005
    ]
   },
   "DXY": {
@@ -298,10 +299,10 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (SGD=X)",
-   "p": 1.2986,
+   "p": 1.2993,
    "prev": 1.30111,
-   "chg": -0.00251,
-   "pct": -0.19,
+   "chg": -0.00181,
+   "pct": -0.14,
    "ts": "2026-12-27",
    "st": "OK",
    "h": [
@@ -327,7 +328,7 @@
     1.30062,
     1.30052,
     1.30111,
-    1.2986
+    1.2993
    ]
   },
   "USDHKD": {
@@ -381,10 +382,10 @@
    "group": "FX Asie",
    "dec": 1,
    "src": "Yahoo Finance (KRW=X)",
-   "p": 1332.780029,
+   "p": 1333.150024,
    "prev": 1336.25,
-   "chg": -3.469971,
-   "pct": -0.26,
+   "chg": -3.099976,
+   "pct": -0.23,
    "ts": "2026-12-27",
    "st": "OK",
    "h": [
@@ -410,7 +411,7 @@
     1331.51001,
     1336.329956,
     1336.25,
-    1332.780029
+    1333.150024
    ]
   },
   "USDINR": {
@@ -1212,10 +1213,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49769.191406,
+   "p": 49492.859375,
    "prev": 49297.644531,
-   "chg": 471.546875,
-   "pct": 0.96,
+   "chg": 195.214844,
+   "pct": 0.4,
    "ts": "2026-12-27",
    "st": "OK",
    "h": [
@@ -1249,7 +1250,7 @@
     49187.496094,
     49856.128906,
     49297.644531,
-    49769.191406
+    49492.859375
    ]
   }
  },
@@ -1272,6 +1273,12 @@
   }
  ],
  "news": [
+  {
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2026-12-27T22:45:37+00:00"
+  },
   {
    "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
    "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
@@ -1379,12 +1386,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/26/quand-le-cout-de-l-essence-impose-de-changer-de-travail-ou-d-en-refuser-on-ne-peut-pas-faire-des-kilometres-et-des-kilometres-pour-ne-rien-gagner_6825466_3234.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-26T05:00:22+00:00"
-  },
-  {
-   "title": "China warns of global economic chaos over US chip law",
-   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-25T14:01:20+00:00"
   },
   {
    "title": "Demand for cash jumps in Canada after cyber-attack warning",
