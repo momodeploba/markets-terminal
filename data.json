@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T13:56:07+00:00",
+ "generated_at": "2026-12-27T14:31:43+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1209,10 +1209,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49534.019531,
+   "p": 49772.730469,
    "prev": 49297.644531,
-   "chg": 236.375,
-   "pct": 0.48,
+   "chg": 475.085938,
+   "pct": 0.96,
    "ts": "2026-12-27",
    "st": "OK",
    "h": [
@@ -1246,7 +1246,7 @@
     49187.496094,
     49856.128906,
     49297.644531,
-    49534.019531
+    49772.730469
    ]
   }
  },
@@ -1270,16 +1270,16 @@
  ],
  "news": [
   {
+   "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+   "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2026-12-27T14:00:47+00:00"
+  },
+  {
    "title": "Derrière la croissance de Korean Air, la puissance méconnue du transport aérien sud-coréen",
    "url": "https://www.lemonde.fr/economie/article/2026/12/27/derriere-la-croissance-de-korean-air-la-puissance-meconnue-du-transport-aerien-sud-coreen_6825880_3234.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-27T13:00:08+00:00"
-  },
-  {
-   "title": "Rail passengers urged not to travel as 'extremely busy' services expected",
-   "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-27T11:17:00+00:00"
   },
   {
    "title": "Plan d’épargne-retraite : les parents d’un enfant handicapé vont être autorisés à débloquer leur épargne",
