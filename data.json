@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T18:37:31+00:00",
+ "generated_at": "2026-12-27T19:23:54+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -188,10 +188,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CAD=X)",
-   "p": 1.434,
+   "p": 1.4342,
    "prev": 1.43667,
-   "chg": -0.00267,
-   "pct": -0.19,
+   "chg": -0.00247,
+   "pct": -0.17,
    "ts": "2026-12-27",
    "st": "OK",
    "h": [
@@ -217,7 +217,7 @@
     1.4364,
     1.4343,
     1.43667,
-    1.434
+    1.4342
    ]
   },
   "EURJPY": {
@@ -1107,10 +1107,10 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (BZ=F)",
-   "p": 88.220001,
+   "p": 87.940002,
    "prev": 90.650002,
-   "chg": -2.43,
-   "pct": -2.68,
+   "chg": -2.709999,
+   "pct": -2.99,
    "ts": "2026-12-24",
    "st": "OK",
    "h": [
@@ -1133,7 +1133,7 @@
     90.610001,
     93.900002,
     90.650002,
-    88.220001
+    87.940002
    ]
   },
   "WTI": {
@@ -1209,10 +1209,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 50085.160156,
+   "p": 50254.660156,
    "prev": 49297.644531,
-   "chg": 787.515625,
-   "pct": 1.6,
+   "chg": 957.015625,
+   "pct": 1.94,
    "ts": "2026-12-27",
    "st": "OK",
    "h": [
@@ -1246,7 +1246,7 @@
     49187.496094,
     49856.128906,
     49297.644531,
-    50085.160156
+    50254.660156
    ]
   }
  },
@@ -1270,6 +1270,12 @@
  ],
  "news": [
   {
+   "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+   "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2026-12-27T19:16:26+00:00"
+  },
+  {
    "title": "Le BHV, emblématique grand magasin parisien, a fermé ses portes après 170 ans d’histoire",
    "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-a-ferme-ses-portes-apres-170-ans-d-histoire_6825863_3235.html",
    "src": "Le Monde Éco",
@@ -1286,12 +1292,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
    "ts": "2026-12-27T16:09:39+00:00"
-  },
-  {
-   "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-   "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-27T14:00:47+00:00"
   },
   {
    "title": "Derrière la croissance de Korean Air, la puissance méconnue du transport aérien sud-coréen",
