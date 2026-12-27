@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T17:15:09+00:00",
+ "generated_at": "2026-12-27T17:50:59+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -332,10 +332,10 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (HKD=X)",
-   "p": 7.8374,
+   "p": 7.8371,
    "prev": 7.8361,
-   "chg": 0.0013,
-   "pct": 0.02,
+   "chg": 0.001,
+   "pct": 0.01,
    "ts": "2026-12-27",
    "st": "OK",
    "h": [
@@ -361,7 +361,7 @@
     7.83059,
     7.83384,
     7.8361,
-    7.8374
+    7.8371
    ]
   },
   "USDCNH": {
@@ -1209,10 +1209,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49893.070312,
+   "p": 49964.25,
    "prev": 49297.644531,
-   "chg": 595.425781,
-   "pct": 1.21,
+   "chg": 666.605469,
+   "pct": 1.35,
    "ts": "2026-12-27",
    "st": "OK",
    "h": [
@@ -1246,7 +1246,7 @@
     49187.496094,
     49856.128906,
     49297.644531,
-    49893.070312
+    49964.25
    ]
   }
  },
@@ -1270,6 +1270,12 @@
  ],
  "news": [
   {
+   "title": "Historic Paris BHV department store closes after 170 years",
+   "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2026-12-27T16:09:39+00:00"
+  },
+  {
    "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
    "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
@@ -1292,6 +1298,12 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-27T09:56:13+00:00"
+  },
+  {
+   "title": "Record rush to court before no-fault evictions ended",
+   "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2026-12-27T08:03:38+00:00"
   },
   {
    "title": "La rapide montée en puissance de l’industrie du ski chinoise inquiète les acteurs européens du secteur",
@@ -1402,12 +1414,6 @@
    "ts": "2026-12-24T14:25:11+00:00"
   },
   {
-   "title": "Giant airship company goes into administration",
-   "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-24T13:34:28+00:00"
-  },
-  {
    "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
    "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
@@ -1430,12 +1436,6 @@
    "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
    "src": "CNBC Markets",
    "ts": "2026-12-22T23:24:32+00:00"
-  },
-  {
-   "title": "Festive 1p supermarket veg sale causes farmer fury",
-   "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-22T15:02:11+00:00"
   },
   {
    "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
