@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-31T03:34:51+00:00",
+ "generated_at": "2026-12-31T04:38:52+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (EURUSD=X)",
-   "p": 1.06022,
+   "p": 1.059771,
    "prev": 1.062925,
-   "chg": -0.002705,
-   "pct": -0.25,
+   "chg": -0.003154,
+   "pct": -0.3,
    "ts": "2026-12-31",
    "st": "OK",
    "h": [
@@ -35,7 +35,7 @@
     1.069839,
     1.067578,
     1.062925,
-    1.06022
+    1.059771
    ]
   },
   "USDJPY": {
@@ -43,10 +43,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (JPY=X)",
-   "p": 162.304001,
+   "p": 162.382996,
    "prev": 162.735992,
-   "chg": -0.431992,
-   "pct": -0.27,
+   "chg": -0.352997,
+   "pct": -0.22,
    "ts": "2026-12-31",
    "st": "OK",
    "h": [
@@ -72,7 +72,7 @@
     161.906998,
     162.582993,
     162.735992,
-    162.304001
+    162.382996
    ]
   },
   "GBPUSD": {
@@ -80,10 +80,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (GBPUSD=X)",
-   "p": 1.270212,
+   "p": 1.269777,
    "prev": 1.273237,
-   "chg": -0.003024,
-   "pct": -0.24,
+   "chg": -0.00346,
+   "pct": -0.27,
    "ts": "2026-12-31",
    "st": "OK",
    "h": [
@@ -109,7 +109,7 @@
     1.278593,
     1.277792,
     1.273237,
-    1.270212
+    1.269777
    ]
   },
   "AUDUSD": {
@@ -117,10 +117,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (AUDUSD=X)",
-   "p": 0.649688,
+   "p": 0.649393,
    "prev": 0.64953,
-   "chg": 0.000158,
-   "pct": 0.02,
+   "chg": -0.000137,
+   "pct": -0.02,
    "ts": "2026-12-31",
    "st": "OK",
    "h": [
@@ -146,7 +146,7 @@
     0.650991,
     0.65147,
     0.64953,
-    0.649688
+    0.649393
    ]
   },
   "USDCHF": {
@@ -154,10 +154,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CHF=X)",
-   "p": 0.86911,
+   "p": 0.86981,
    "prev": 0.86789,
-   "chg": 0.00122,
-   "pct": 0.14,
+   "chg": 0.00192,
+   "pct": 0.22,
    "ts": "2026-12-31",
    "st": "OK",
    "h": [
@@ -183,7 +183,7 @@
     0.86249,
     0.86471,
     0.86789,
-    0.86911
+    0.86981
    ]
   },
   "USDCAD": {
@@ -191,10 +191,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CAD=X)",
-   "p": 1.44119,
+   "p": 1.44149,
    "prev": 1.4411,
-   "chg": 9e-05,
-   "pct": 0.01,
+   "chg": 0.00039,
+   "pct": 0.03,
    "ts": "2026-12-31",
    "st": "OK",
    "h": [
@@ -220,7 +220,7 @@
     1.43472,
     1.43494,
     1.4411,
-    1.44119
+    1.44149
    ]
   },
   "EURJPY": {
@@ -265,10 +265,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (DX-Y.NYB)",
-   "p": 106.972,
+   "p": 107.001999,
    "prev": 106.809998,
-   "chg": 0.162003,
-   "pct": 0.15,
+   "chg": 0.192001,
+   "pct": 0.18,
    "ts": "2026-12-30",
    "st": "OK",
    "h": [
@@ -293,7 +293,7 @@
     106.059998,
     106.400002,
     106.809998,
-    106.972
+    107.001999
    ]
   },
   "USDSGD": {
@@ -301,10 +301,10 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (SGD=X)",
-   "p": 1.30095,
+   "p": 1.30124,
    "prev": 1.30091,
-   "chg": 4e-05,
-   "pct": 0.0,
+   "chg": 0.00033,
+   "pct": 0.03,
    "ts": "2026-12-31",
    "st": "OK",
    "h": [
@@ -330,7 +330,7 @@
     1.29924,
     1.30114,
     1.30091,
-    1.30095
+    1.30124
    ]
   },
   "USDHKD": {
@@ -338,9 +338,9 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (HKD=X)",
-   "p": 7.84218,
+   "p": 7.8416,
    "prev": 7.83882,
-   "chg": 0.00336,
+   "chg": 0.00278,
    "pct": 0.04,
    "ts": "2026-12-31",
    "st": "OK",
@@ -367,7 +367,7 @@
     7.8378,
     7.83791,
     7.83882,
-    7.84218
+    7.8416
    ]
   },
   "USDCNH": {
@@ -384,10 +384,10 @@
    "group": "FX Asie",
    "dec": 1,
    "src": "Yahoo Finance (KRW=X)",
-   "p": 1328.5,
+   "p": 1329.180054,
    "prev": 1330.550049,
-   "chg": -2.050049,
-   "pct": -0.15,
+   "chg": -1.369995,
+   "pct": -0.1,
    "ts": "2026-12-31",
    "st": "OK",
    "h": [
@@ -413,7 +413,7 @@
     1333.25,
     1337.140015,
     1330.550049,
-    1328.5
+    1329.180054
    ]
   },
   "USDINR": {
@@ -421,10 +421,10 @@
    "group": "FX Asie",
    "dec": 2,
    "src": "Yahoo Finance (INR=X)",
-   "p": 93.845001,
+   "p": 93.857498,
    "prev": 93.572502,
-   "chg": 0.272499,
-   "pct": 0.29,
+   "chg": 0.284996,
+   "pct": 0.3,
    "ts": "2026-12-31",
    "st": "OK",
    "h": [
@@ -450,7 +450,7 @@
     92.839104,
     93.499901,
     93.572502,
-    93.845001
+    93.857498
    ]
   },
   "STI": {
@@ -458,10 +458,10 @@
    "group": "Actions Asie",
    "dec": 2,
    "src": "Yahoo Finance (^STI)",
-   "p": 4849.689941,
+   "p": 4846.560059,
    "prev": 4858.02002,
-   "chg": -8.330078,
-   "pct": -0.17,
+   "chg": -11.459961,
+   "pct": -0.24,
    "ts": "2026-12-31",
    "st": "OK",
    "h": [
@@ -487,7 +487,7 @@
     4827.810059,
     4889.529785,
     4858.02002,
-    4849.689941
+    4846.560059
    ]
   },
   "HSI": {
@@ -495,10 +495,10 @@
    "group": "Actions Asie",
    "dec": 2,
    "src": "Yahoo Finance (^HSI)",
-   "p": 22658.070312,
+   "p": 22773.480469,
    "prev": 22723.810547,
-   "chg": -65.740234,
-   "pct": -0.29,
+   "chg": 49.669922,
+   "pct": 0.22,
    "ts": "2026-12-31",
    "st": "OK",
    "h": [
@@ -524,7 +524,7 @@
     22383.550781,
     22496.089844,
     22723.810547,
-    22658.070312
+    22773.480469
    ]
   },
   "N225": {
@@ -569,9 +569,9 @@
    "group": "Actions Asie",
    "dec": 2,
    "src": "Yahoo Finance (000001.SS)",
-   "p": 3588.848145,
+   "p": 3589.090576,
    "prev": 3583.569092,
-   "chg": 5.279053,
+   "chg": 5.521484,
    "pct": 0.15,
    "ts": "2026-12-31",
    "st": "OK",
@@ -599,7 +599,7 @@
     3553.669922,
     3562.501953,
     3583.569092,
-    3588.848145
+    3589.090576
    ]
   },
   "KOSPI": {
@@ -1072,10 +1072,10 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (GC=F)",
-   "p": 3580.300049,
+   "p": 3587.800049,
    "prev": 3564.199951,
-   "chg": 16.100098,
-   "pct": 0.45,
+   "chg": 23.600098,
+   "pct": 0.66,
    "ts": "2026-12-30",
    "st": "OK",
    "h": [
@@ -1100,7 +1100,7 @@
     3646.699951,
     3603.100098,
     3564.199951,
-    3580.300049
+    3587.800049
    ]
   },
   "BRENT": {
@@ -1108,10 +1108,10 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (BZ=F)",
-   "p": 86.970001,
+   "p": 87.32,
    "prev": 89.370003,
-   "chg": -2.400002,
-   "pct": -2.69,
+   "chg": -2.050003,
+   "pct": -2.29,
    "ts": "2026-12-30",
    "st": "OK",
    "h": [
@@ -1136,7 +1136,7 @@
     90.800003,
     90.150002,
     89.370003,
-    86.970001
+    87.32
    ]
   },
   "WTI": {
@@ -1144,10 +1144,10 @@
    "group": "Commos & Crypto",
    "dec": 2,
    "src": "Yahoo Finance (CL=F)",
-   "p": 78.879997,
+   "p": 79.18,
    "prev": 78.93,
-   "chg": -0.050003,
-   "pct": -0.06,
+   "chg": 0.25,
+   "pct": 0.32,
    "ts": "2026-12-30",
    "st": "OK",
    "h": [
@@ -1172,7 +1172,7 @@
     80.93,
     79.889999,
     78.93,
-    78.879997
+    79.18
    ]
   },
   "HG": {
@@ -1180,10 +1180,10 @@
    "group": "Commos & Crypto",
    "dec": 3,
    "src": "Yahoo Finance (HG=F)",
-   "p": 6.101,
+   "p": 6.4095,
    "prev": 5.378,
-   "chg": 0.723,
-   "pct": 13.44,
+   "chg": 1.0315,
+   "pct": 19.18,
    "ts": "2026-12-30",
    "st": "OK",
    "h": [
@@ -1208,7 +1208,7 @@
     5.455,
     5.395,
     5.378,
-    6.101
+    6.4095
    ]
   },
   "BTC": {
@@ -1216,10 +1216,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 50868.691406,
+   "p": 51105.570312,
    "prev": 48033.078125,
-   "chg": 2835.613281,
-   "pct": 5.9,
+   "chg": 3072.492188,
+   "pct": 6.4,
    "ts": "2026-12-31",
    "st": "OK",
    "h": [
@@ -1253,7 +1253,7 @@
     49236.988281,
     48965.03125,
     48033.078125,
-    50868.691406
+    51105.570312
    ]
   }
  },
@@ -1276,6 +1276,18 @@
   }
  ],
  "news": [
+  {
+   "title": "Trump signs legislation to ban Chinese cars from US market",
+   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2026-12-31T04:30:42+00:00"
+  },
+  {
+   "title": "Un an après le tragique incendie de Crans-Montana, la station suisse tente de réparer son image : « Nous n’oublions rien, mais nous ne pouvons pas arrêter de vivre »",
+   "url": "https://www.lemonde.fr/international/article/2026/12/31/un-an-apres-le-tragique-incendie-de-crans-montana-la-station-suisse-tente-de-reparer-son-image-nous-n-oublions-rien-mais-nous-ne-pouvons-pas-arreter-de-vivre_6826782_3210.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-31T04:30:07+00:00"
+  },
   {
    "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
    "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
@@ -1373,12 +1385,6 @@
    "ts": "2026-12-30T05:00:47+00:00"
   },
   {
-   "title": "Le difficile retour sur terre des licornes de la tech française",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/30/dans-la-tech-le-difficile-retour-sur-terre-des-licornes-francaises_6826555_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-30T05:00:20+00:00"
-  },
-  {
    "title": "India's biggest corporate feuds that went public in 2026",
    "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
@@ -1419,12 +1425,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
    "ts": "2026-12-28T03:37:58+00:00"
-  },
-  {
-   "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-   "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-27T19:16:26+00:00"
   },
   {
    "title": "Buffett's children remain in control at Berkshire... for now",
