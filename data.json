@@ -1,16 +1,16 @@
 {
- "generated_at": "2027-01-01T02:37:15+00:00",
+ "generated_at": "2027-01-01T03:38:24+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (EURUSD=X)",
-   "p": 1.059715,
-   "prev": 1.062925,
-   "chg": -0.00321,
-   "pct": -0.3,
-   "ts": "2026-12-31",
+   "p": 1.055186,
+   "prev": 1.059715,
+   "chg": -0.004529,
+   "pct": -0.43,
+   "ts": "2027-01-01",
    "st": "OK",
    "h": [
     1.088293,
@@ -34,7 +34,8 @@
     1.069839,
     1.067578,
     1.062925,
-    1.059715
+    1.059715,
+    1.055186
    ]
   },
   "USDJPY": {
@@ -42,11 +43,11 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (JPY=X)",
-   "p": 162.427002,
-   "prev": 162.735992,
-   "chg": -0.30899,
-   "pct": -0.19,
-   "ts": "2026-12-31",
+   "p": 162.863998,
+   "prev": 162.427002,
+   "chg": 0.436996,
+   "pct": 0.27,
+   "ts": "2027-01-01",
    "st": "OK",
    "h": [
     159.610992,
@@ -70,7 +71,8 @@
     161.906998,
     162.582993,
     162.735992,
-    162.427002
+    162.427002,
+    162.863998
    ]
   },
   "GBPUSD": {
@@ -78,11 +80,11 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (GBPUSD=X)",
-   "p": 1.270083,
-   "prev": 1.273237,
-   "chg": -0.003153,
-   "pct": -0.25,
-   "ts": "2026-12-31",
+   "p": 1.266689,
+   "prev": 1.270083,
+   "chg": -0.003395,
+   "pct": -0.27,
+   "ts": "2027-01-01",
    "st": "OK",
    "h": [
     1.304121,
@@ -106,7 +108,8 @@
     1.278593,
     1.277792,
     1.273237,
-    1.270083
+    1.270083,
+    1.266689
    ]
   },
   "AUDUSD": {
@@ -114,10 +117,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (AUDUSD=X)",
-   "p": 0.647794,
+   "p": 0.647249,
    "prev": 0.64714,
-   "chg": 0.000654,
-   "pct": 0.1,
+   "chg": 0.000109,
+   "pct": 0.02,
    "ts": "2027-01-01",
    "st": "OK",
    "h": [
@@ -143,7 +146,7 @@
     0.65147,
     0.64953,
     0.64714,
-    0.647794
+    0.647249
    ]
   },
   "USDCHF": {
@@ -151,11 +154,11 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CHF=X)",
-   "p": 0.8689,
-   "prev": 0.86789,
-   "chg": 0.00101,
-   "pct": 0.12,
-   "ts": "2026-12-31",
+   "p": 0.87434,
+   "prev": 0.8689,
+   "chg": 0.00544,
+   "pct": 0.63,
+   "ts": "2027-01-01",
    "st": "OK",
    "h": [
     0.84143,
@@ -179,7 +182,8 @@
     0.86249,
     0.86471,
     0.86789,
-    0.8689
+    0.8689,
+    0.87434
    ]
   },
   "USDCAD": {
@@ -187,10 +191,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CAD=X)",
-   "p": 1.4464,
+   "p": 1.44663,
    "prev": 1.4424,
-   "chg": 0.004,
-   "pct": 0.28,
+   "chg": 0.00423,
+   "pct": 0.29,
    "ts": "2027-01-01",
    "st": "OK",
    "h": [
@@ -216,7 +220,7 @@
     1.43494,
     1.4411,
     1.4424,
-    1.4464
+    1.44663
    ]
   },
   "EURJPY": {
@@ -224,10 +228,10 @@
    "group": "FX G10",
    "dec": 2,
    "src": "Yahoo Finance (EURJPY=X)",
-   "p": 171.544998,
+   "p": 171.785995,
    "prev": 172.123001,
-   "chg": -0.578003,
-   "pct": -0.34,
+   "chg": -0.337006,
+   "pct": -0.2,
    "ts": "2027-01-01",
    "st": "OK",
    "h": [
@@ -253,7 +257,7 @@
     173.548004,
     172.940002,
     172.123001,
-    171.544998
+    171.785995
    ]
   },
   "DXY": {
@@ -298,10 +302,10 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (SGD=X)",
-   "p": 1.3041,
+   "p": 1.30369,
    "prev": 1.3026,
-   "chg": 0.0015,
-   "pct": 0.12,
+   "chg": 0.00109,
+   "pct": 0.08,
    "ts": "2027-01-01",
    "st": "OK",
    "h": [
@@ -327,7 +331,7 @@
     1.30114,
     1.30091,
     1.3026,
-    1.3041
+    1.30369
    ]
   },
   "USDHKD": {
@@ -381,11 +385,11 @@
    "group": "FX Asie",
    "dec": 1,
    "src": "Yahoo Finance (KRW=X)",
-   "p": 1333.609985,
-   "prev": 1330.550049,
-   "chg": 3.059937,
-   "pct": 0.23,
-   "ts": "2026-12-31",
+   "p": 1326.800049,
+   "prev": 1333.609985,
+   "chg": -6.809937,
+   "pct": -0.51,
+   "ts": "2027-01-01",
    "st": "OK",
    "h": [
     1323.97998,
@@ -409,7 +413,8 @@
     1333.25,
     1337.140015,
     1330.550049,
-    1333.609985
+    1333.609985,
+    1326.800049
    ]
   },
   "USDINR": {
@@ -417,11 +422,11 @@
    "group": "FX Asie",
    "dec": 2,
    "src": "Yahoo Finance (INR=X)",
-   "p": 93.681297,
-   "prev": 93.572502,
-   "chg": 0.108795,
-   "pct": 0.12,
-   "ts": "2026-12-31",
+   "p": 93.654999,
+   "prev": 93.681297,
+   "chg": -0.026299,
+   "pct": -0.03,
+   "ts": "2027-01-01",
    "st": "OK",
    "h": [
     92.269302,
@@ -445,7 +450,8 @@
     92.839104,
     93.499901,
     93.572502,
-    93.681297
+    93.681297,
+    93.654999
    ]
   },
   "STI": {
@@ -1223,10 +1229,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49257.800781,
+   "p": 49212.460938,
    "prev": 49938.203125,
-   "chg": -680.402344,
-   "pct": -1.36,
+   "chg": -725.742188,
+   "pct": -1.45,
    "ts": "2027-01-01",
    "st": "OK",
    "h": [
@@ -1260,7 +1266,7 @@
     48965.03125,
     48033.078125,
     49938.203125,
-    49257.800781
+    49212.460938
    ]
   }
  },
@@ -1288,6 +1294,12 @@
    "url": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html",
    "src": "Le Monde Éco",
    "ts": "2027-01-01T01:56:56+00:00"
+  },
+  {
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2026-12-31T23:49:15+00:00"
   },
   {
    "title": "Polémique chez Kering après la diffusion d’une vidéo où Luca de Meo traite ses clients de « vaches à lait » et de « fous »",
@@ -1420,12 +1432,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
    "ts": "2026-12-30T01:03:49+00:00"
-  },
-  {
-   "title": "Discount retailer Poundstretcher on brink of administration",
-   "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-29T16:18:28+00:00"
   },
   {
    "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
