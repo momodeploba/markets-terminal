@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T09:46:54+00:00",
+ "generated_at": "2027-01-01T10:45:02+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -117,10 +117,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (AUDUSD=X)",
-   "p": 0.647794,
+   "p": 0.647752,
    "prev": 0.64714,
-   "chg": 0.000654,
-   "pct": 0.1,
+   "chg": 0.000612,
+   "pct": 0.09,
    "ts": "2027-01-01",
    "st": "OK",
    "h": [
@@ -146,7 +146,7 @@
     0.65147,
     0.64953,
     0.64714,
-    0.647794
+    0.647752
    ]
   },
   "USDCHF": {
@@ -421,10 +421,10 @@
    "group": "FX Asie",
    "dec": 2,
    "src": "Yahoo Finance (INR=X)",
-   "p": 93.629997,
+   "p": 93.555,
    "prev": 93.681297,
-   "chg": -0.0513,
-   "pct": -0.05,
+   "chg": -0.126297,
+   "pct": -0.13,
    "ts": "2027-01-01",
    "st": "OK",
    "h": [
@@ -450,7 +450,7 @@
     93.499901,
     93.572502,
     93.681297,
-    93.629997
+    93.555
    ]
   },
   "STI": {
@@ -1223,10 +1223,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49500.078125,
+   "p": 49459.808594,
    "prev": 49323.1875,
-   "chg": 176.890625,
-   "pct": 0.36,
+   "chg": 136.621094,
+   "pct": 0.28,
    "ts": "2027-01-01",
    "st": "OK",
    "h": [
@@ -1261,7 +1261,7 @@
     48033.078125,
     49938.203125,
     49323.1875,
-    49500.078125
+    49459.808594
    ]
   }
  },
@@ -1285,10 +1285,16 @@
  ],
  "news": [
   {
-   "title": "Energy bills rise for millions as higher prices kick in",
+   "title": "Energy bills rise for millions as price cap jumps by 26%",
    "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
-   "ts": "2027-01-01T09:24:42+00:00"
+   "ts": "2027-01-01T10:43:50+00:00"
+  },
+  {
+   "title": "Tempête Eric : des trains à l’arrêt dans plusieurs régions, dont l’Ile-de-France, où des RER et des Transiliens ne circuleront pas",
+   "url": "https://www.lemonde.fr/planete/article/2027/01/01/tempete-eric-des-trains-a-l-arret-dans-plusieurs-regions-dont-l-ile-de-france-ou-des-rer-et-des-transiliens-ne-circuleront-pas_6826983_3245.html",
+   "src": "Le Monde Éco",
+   "ts": "2027-01-01T10:03:42+00:00"
   },
   {
    "title": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
@@ -1367,12 +1373,6 @@
    "url": "https://www.lemonde.fr/afrique/article/2026/12/31/donald-trump-interdit-les-transferts-d-argent-vers-la-somalie-a-partir-des-etats-unis_6826995_3212.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-31T15:00:00+00:00"
-  },
-  {
-   "title": "Donald Trump signe une loi interdisant l’importation et la vente de voitures de plusieurs pays, dont la Chine, aux Etats-Unis pendant au moins quinze ans",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-31T14:37:45+00:00"
   },
   {
    "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
