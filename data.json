@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T13:31:48+00:00",
+ "generated_at": "2027-01-01T14:33:32+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1223,10 +1223,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49456.378906,
+   "p": 48972.011719,
    "prev": 49323.1875,
-   "chg": 133.191406,
-   "pct": 0.27,
+   "chg": -351.175781,
+   "pct": -0.71,
    "ts": "2027-01-01",
    "st": "OK",
    "h": [
@@ -1261,7 +1261,7 @@
     48033.078125,
     49938.203125,
     49323.1875,
-    49456.378906
+    48972.011719
    ]
   }
  },
@@ -1284,6 +1284,12 @@
   }
  ],
  "news": [
+  {
+   "title": "Travailleurs des plateformes : faux départ pour le prélèvement à la source des cotisations sociales qui devait entrer en vigueur au 1ᵉʳ janvier",
+   "url": "https://www.lemonde.fr/economie/article/2027/01/01/travailleurs-des-plateformes-faux-depart-pour-le-prelevement-a-la-source-des-cotisations-sociales-qui-devait-entrer-en-vigueur-au-1-janvier_6827309_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2027-01-01T14:00:06+00:00"
+  },
   {
    "title": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
    "url": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html",
@@ -1361,12 +1367,6 @@
    "url": "https://www.lemonde.fr/economie/video/2026/12/31/polemique-chez-kering-apres-la-diffusion-d-une-video-ou-luca-de-meo-traite-ses-clients-de-vaches-a-lait-et-de-fous_6827008_3234.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-31T17:23:02+00:00"
-  },
-  {
-   "title": "Les Africains qui ont marqué l’année 2026 : Fatima Ezzahra El-Mansouri, Aliko Dangote, Cheba Warda, Moussa Kaka…",
-   "url": "https://www.lemonde.fr/international/article/2026/12/31/les-africains-qui-ont-marque-l-annee-2026-fatima-ezzahra-el-mansouri-aliko-dangote-cheba-warda-moussa-kaka_6827006_3210.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-31T17:00:10+00:00"
   },
   {
    "title": "Why has the US banned Chinese cars?",
