@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T11:30:01+00:00",
+ "generated_at": "2027-01-01T12:17:59+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1223,10 +1223,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49511.160156,
+   "p": 49389.910156,
    "prev": 49323.1875,
-   "chg": 187.972656,
-   "pct": 0.38,
+   "chg": 66.722656,
+   "pct": 0.14,
    "ts": "2027-01-01",
    "st": "OK",
    "h": [
@@ -1261,7 +1261,7 @@
     48033.078125,
     49938.203125,
     49323.1875,
-    49511.160156
+    49389.910156
    ]
   }
  },
@@ -1284,6 +1284,12 @@
   }
  ],
  "news": [
+  {
+   "title": "En 2026, Tesla et les marques chinoises ont profité de la bascule du marché automobile français vers les voitures électriques",
+   "url": "https://www.lemonde.fr/economie/article/2027/01/01/en-2026-tesla-et-les-marques-chinoises-ont-profite-de-la-bascule-du-marche-automobile-francais-vers-les-voitures-electriques_6827303_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2027-01-01T11:45:03+00:00"
+  },
   {
    "title": "Energy bills rise for millions as price cap jumps by 26%",
    "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
@@ -1367,12 +1373,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
    "ts": "2026-12-31T15:16:36+00:00"
-  },
-  {
-   "title": "Donald Trump interdit les transferts d’argent vers la Somalie à partir des Etats-Unis",
-   "url": "https://www.lemonde.fr/afrique/article/2026/12/31/donald-trump-interdit-les-transferts-d-argent-vers-la-somalie-a-partir-des-etats-unis_6826995_3212.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-31T15:00:00+00:00"
   },
   {
    "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
