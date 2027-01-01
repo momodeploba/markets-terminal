@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T12:17:59+00:00",
+ "generated_at": "2027-01-01T13:31:48+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1223,10 +1223,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49389.910156,
+   "p": 49456.378906,
    "prev": 49323.1875,
-   "chg": 66.722656,
-   "pct": 0.14,
+   "chg": 133.191406,
+   "pct": 0.27,
    "ts": "2027-01-01",
    "st": "OK",
    "h": [
@@ -1261,7 +1261,7 @@
     48033.078125,
     49938.203125,
     49323.1875,
-    49389.910156
+    49456.378906
    ]
   }
  },
@@ -1285,10 +1285,16 @@
  ],
  "news": [
   {
+   "title": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
+   "url": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html",
+   "src": "Le Monde Éco",
+   "ts": "2027-01-01T12:30:28+00:00"
+  },
+  {
    "title": "En 2026, Tesla et les marques chinoises ont profité de la bascule du marché automobile français vers les voitures électriques",
    "url": "https://www.lemonde.fr/economie/article/2027/01/01/en-2026-tesla-et-les-marques-chinoises-ont-profite-de-la-bascule-du-marche-automobile-francais-vers-les-voitures-electriques_6827303_3234.html",
    "src": "Le Monde Éco",
-   "ts": "2027-01-01T11:45:03+00:00"
+   "ts": "2027-01-01T11:45:00+00:00"
   },
   {
    "title": "Energy bills rise for millions as price cap jumps by 26%",
@@ -1361,12 +1367,6 @@
    "url": "https://www.lemonde.fr/international/article/2026/12/31/les-africains-qui-ont-marque-l-annee-2026-fatima-ezzahra-el-mansouri-aliko-dangote-cheba-warda-moussa-kaka_6827006_3210.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-31T17:00:10+00:00"
-  },
-  {
-   "title": "HappyVore, spécialiste des aliments à base de protéines végétales, passe sous le contrôle du volailler LDC",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/31/happyvore-specialiste-des-aliments-a-base-de-proteines-vegetales-passe-sous-le-controle-du-volailler-ldc_6827001_3234.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-31T15:53:04+00:00"
   },
   {
    "title": "Why has the US banned Chinese cars?",
