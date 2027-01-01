@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T06:42:05+00:00",
+ "generated_at": "2027-01-01T07:57:44+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -421,10 +421,10 @@
    "group": "FX Asie",
    "dec": 2,
    "src": "Yahoo Finance (INR=X)",
-   "p": 93.639999,
+   "p": 93.669998,
    "prev": 93.681297,
-   "chg": -0.041298,
-   "pct": -0.04,
+   "chg": -0.011299,
+   "pct": -0.01,
    "ts": "2027-01-01",
    "st": "OK",
    "h": [
@@ -450,7 +450,7 @@
     93.499901,
     93.572502,
     93.681297,
-    93.639999
+    93.669998
    ]
   },
   "STI": {
@@ -1224,10 +1224,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49336.050781,
-   "prev": 49938.203125,
-   "chg": -602.152344,
-   "pct": -1.21,
+   "p": 49365.878906,
+   "prev": 49323.1875,
+   "chg": 42.691406,
+   "pct": 0.09,
    "ts": "2027-01-01",
    "st": "OK",
    "h": [
@@ -1261,7 +1261,8 @@
     48965.03125,
     48033.078125,
     49938.203125,
-    49336.050781
+    49323.1875,
+    49365.878906
    ]
   }
  },
@@ -1285,10 +1286,16 @@
  ],
  "news": [
   {
+   "title": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
+   "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657008.html",
+   "src": "Le Monde Éco",
+   "ts": "2027-01-01T07:18:57+00:00"
+  },
+  {
    "title": "Ce qui change le 1er janvier pour le budget des ménages",
    "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1er-janvier-pour-le-budget-des-menages_6064885_1657008.html",
    "src": "Le Monde Éco",
-   "ts": "2027-01-01T06:16:45+00:00"
+   "ts": "2027-01-01T06:16:43+00:00"
   },
   {
    "title": "Yanis Varoufakis, économiste : « Imposer les magnats de la tech ne suffit pas, il faut confisquer leurs actions »",
@@ -1321,6 +1328,12 @@
    "ts": "2027-01-01T01:56:56+00:00"
   },
   {
+   "title": "Taxation des indemnités de rupture des contrats de travail : Sébastien Lecornu demande aux impôts de faire « preuve de bienveillance »",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/31/taxation-des-indemnites-de-rupture-des-contrats-de-travail-sebastien-lecornu-demande-aux-impots-de-faire-preuve-de-bienveillance_6827011_823448.html",
+   "src": "Le Monde Éco",
+   "ts": "2026-12-31T18:01:20+00:00"
+  },
+  {
    "title": "Polémique chez Kering après la diffusion d’une vidéo où Luca de Meo traite ses clients de « vaches à lait » et de « fous »",
    "url": "https://www.lemonde.fr/economie/video/2026/12/31/polemique-chez-kering-apres-la-diffusion-d-une-video-ou-luca-de-meo-traite-ses-clients-de-vaches-a-lait-et-de-fous_6827008_3234.html",
    "src": "Le Monde Éco",
@@ -1351,22 +1364,10 @@
    "ts": "2026-12-31T15:00:00+00:00"
   },
   {
-   "title": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
-   "url": "https://www.lemonde.fr/argent/article/2026/12/31/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657007.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-31T15:00:00+00:00"
-  },
-  {
    "title": "Donald Trump signe une loi interdisant l’importation et la vente de voitures de plusieurs pays, dont la Chine, aux Etats-Unis pendant au moins quinze ans",
    "url": "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-31T14:37:45+00:00"
-  },
-  {
-   "title": "Tempête Eric : des trains à l’arrêt dans plusieurs régions, dont l’Ile-de-France, où des RER et des Transiliens ne circuleront pas",
-   "url": "https://www.lemonde.fr/planete/article/2026/12/31/tempete-eric-des-trains-a-l-arret-et-d-importantes-perturbations-previent-le-ministre-des-transports-philippe-tabarot_6826983_3244.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-31T13:09:10+00:00"
   },
   {
    "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
