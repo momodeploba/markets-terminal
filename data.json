@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T01:44:54+00:00",
+ "generated_at": "2027-01-01T02:37:15+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -453,11 +453,11 @@
    "group": "Actions Asie",
    "dec": 2,
    "src": "Yahoo Finance (^STI)",
-   "p": 4858.02002,
-   "prev": 4889.529785,
-   "chg": -31.509766,
-   "pct": -0.64,
-   "ts": "2026-12-30",
+   "p": 4846.560059,
+   "prev": 4858.02002,
+   "chg": -11.459961,
+   "pct": -0.24,
+   "ts": "2026-12-31",
    "st": "OK",
    "h": [
     4988.560059,
@@ -481,7 +481,8 @@
     4825.700195,
     4827.810059,
     4889.529785,
-    4858.02002
+    4858.02002,
+    4846.560059
    ]
   },
   "HSI": {
@@ -489,11 +490,11 @@
    "group": "Actions Asie",
    "dec": 2,
    "src": "Yahoo Finance (^HSI)",
-   "p": 22723.810547,
-   "prev": 22496.089844,
-   "chg": 227.720703,
-   "pct": 1.01,
-   "ts": "2026-12-30",
+   "p": 22773.480469,
+   "prev": 22723.810547,
+   "chg": 49.669922,
+   "pct": 0.22,
+   "ts": "2026-12-31",
    "st": "OK",
    "h": [
     22902.429688,
@@ -517,7 +518,8 @@
     22697.410156,
     22383.550781,
     22496.089844,
-    22723.810547
+    22723.810547,
+    22773.480469
    ]
   },
   "N225": {
@@ -562,11 +564,11 @@
    "group": "Actions Asie",
    "dec": 2,
    "src": "Yahoo Finance (000001.SS)",
-   "p": 3583.569092,
-   "prev": 3562.501953,
-   "chg": 21.067139,
-   "pct": 0.59,
-   "ts": "2026-12-30",
+   "p": 3610.971924,
+   "prev": 3583.569092,
+   "chg": 27.402832,
+   "pct": 0.76,
+   "ts": "2026-12-31",
    "st": "OK",
    "h": [
     3674.491943,
@@ -591,7 +593,8 @@
     3557.737061,
     3553.669922,
     3562.501953,
-    3583.569092
+    3583.569092,
+    3610.971924
    ]
   },
   "KOSPI": {
@@ -779,11 +782,11 @@
    "group": "Actions US/EU",
    "dec": 2,
    "src": "Yahoo Finance (^FCHI)",
-   "p": 8405.009766,
-   "prev": 8396.089844,
-   "chg": 8.919922,
-   "pct": 0.11,
-   "ts": "2026-12-30",
+   "p": 8377.919922,
+   "prev": 8405.009766,
+   "chg": -27.089844,
+   "pct": -0.32,
+   "ts": "2026-12-31",
    "st": "OK",
    "h": [
     8150.109863,
@@ -807,7 +810,8 @@
     8382.200195,
     8401.160156,
     8396.089844,
-    8405.009766
+    8405.009766,
+    8377.919922
    ]
   },
   "DAX": {
@@ -850,11 +854,11 @@
    "group": "Actions US/EU",
    "dec": 2,
    "src": "Yahoo Finance (^FTSE)",
-   "p": 10948.599609,
-   "prev": 10945.5,
-   "chg": 3.099609,
-   "pct": 0.03,
-   "ts": "2026-12-30",
+   "p": 10960.299805,
+   "prev": 10948.599609,
+   "chg": 11.700195,
+   "pct": 0.11,
+   "ts": "2026-12-31",
    "st": "OK",
    "h": [
     10695.200195,
@@ -877,7 +881,8 @@
     10907.400391,
     10938.0,
     10945.5,
-    10948.599609
+    10948.599609,
+    10960.299805
    ]
   },
   "VIX": {
@@ -1218,10 +1223,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49056.890625,
+   "p": 49257.800781,
    "prev": 49938.203125,
-   "chg": -881.3125,
-   "pct": -1.76,
+   "chg": -680.402344,
+   "pct": -1.36,
    "ts": "2027-01-01",
    "st": "OK",
    "h": [
@@ -1255,7 +1260,7 @@
     48965.03125,
     48033.078125,
     49938.203125,
-    49056.890625
+    49257.800781
    ]
   }
  },
@@ -1278,6 +1283,12 @@
   }
  ],
  "news": [
+  {
+   "title": "Washington augmente les droits de douane sur les voitures provenant du Canada, Ottawa dénonce des mesures « injustifiées »",
+   "url": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html",
+   "src": "Le Monde Éco",
+   "ts": "2027-01-01T01:56:56+00:00"
+  },
   {
    "title": "Polémique chez Kering après la diffusion d’une vidéo où Luca de Meo traite ses clients de « vaches à lait » et de « fous »",
    "url": "https://www.lemonde.fr/economie/video/2026/12/31/polemique-chez-kering-apres-la-diffusion-d-une-video-ou-luca-de-meo-traite-ses-clients-de-vaches-a-lait-et-de-fous_6827008_3234.html",
@@ -1355,12 +1366,6 @@
    "url": "https://www.lemonde.fr/planete/article/2026/12/31/fin-du-mandat-d-antonio-guterres-a-l-onu-certains-pays-ne-veulent-plus-d-un-secretaire-general-aussi-offensif-sur-la-question-du-climat_6826973_3244.html",
    "src": "Le Monde Éco",
    "ts": "2026-12-31T11:00:20+00:00"
-  },
-  {
-   "title": "« Le rouleau compresseur chinois poursuit sa folle destruction des capacités industrielles européennes »",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/31/le-rouleau-compresseur-chinois-poursuit-sa-folle-destruction-des-capacites-industrielles-europeennes_6826972_3232.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-31T11:00:08+00:00"
   },
   {
    "title": "Household energy bills forecast to fall in spring - but by just 1%",
