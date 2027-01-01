@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T08:51:06+00:00",
+ "generated_at": "2027-01-01T09:46:54+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -421,10 +421,10 @@
    "group": "FX Asie",
    "dec": 2,
    "src": "Yahoo Finance (INR=X)",
-   "p": 93.627502,
+   "p": 93.629997,
    "prev": 93.681297,
-   "chg": -0.053795,
-   "pct": -0.06,
+   "chg": -0.0513,
+   "pct": -0.05,
    "ts": "2027-01-01",
    "st": "OK",
    "h": [
@@ -450,7 +450,7 @@
     93.499901,
     93.572502,
     93.681297,
-    93.627502
+    93.629997
    ]
   },
   "STI": {
@@ -1223,10 +1223,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49340.109375,
+   "p": 49500.078125,
    "prev": 49323.1875,
-   "chg": 16.921875,
-   "pct": 0.03,
+   "chg": 176.890625,
+   "pct": 0.36,
    "ts": "2027-01-01",
    "st": "OK",
    "h": [
@@ -1261,7 +1261,7 @@
     48033.078125,
     49938.203125,
     49323.1875,
-    49340.109375
+    49500.078125
    ]
   }
  },
@@ -1284,6 +1284,12 @@
   }
  ],
  "news": [
+  {
+   "title": "Energy bills rise for millions as higher prices kick in",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2027-01-01T09:24:42+00:00"
+  },
   {
    "title": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
    "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657008.html",
@@ -1321,16 +1327,10 @@
    "ts": "2027-01-01T04:00:05+00:00"
   },
   {
-   "title": "Washington augmente les droits de douane sur les voitures provenant du Canada, Ottawa dénonce des mesures « injustifiées »",
+   "title": "Washington augmente les droits de douane sur les véhicules provenant du Canada ; Ottawa dénonce des mesures « injustifiées »",
    "url": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html",
    "src": "Le Monde Éco",
-   "ts": "2027-01-01T01:56:56+00:00"
-  },
-  {
-   "title": "Energy bills rise for millions as new price cap kicks in",
-   "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2027-01-01T00:03:35+00:00"
+   "ts": "2027-01-01T01:56:54+00:00"
   },
   {
    "title": "Taxation des indemnités de rupture des contrats de travail : Sébastien Lecornu demande aux impôts de faire « preuve de bienveillance »",
