@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T18:03:35+00:00",
+ "generated_at": "2027-01-01T19:01:35+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -1223,10 +1223,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49133.890625,
+   "p": 48920.0,
    "prev": 49323.1875,
-   "chg": -189.296875,
-   "pct": -0.38,
+   "chg": -403.1875,
+   "pct": -0.82,
    "ts": "2027-01-01",
    "st": "OK",
    "h": [
@@ -1261,7 +1261,7 @@
     48033.078125,
     49938.203125,
     49323.1875,
-    49133.890625
+    48920.0
    ]
   }
  },
@@ -1284,6 +1284,12 @@
   }
  ],
  "news": [
+  {
+   "title": "Le trafic du RER B reprend samedi au sud de Paris après deux semaines d’interruption à la suite d’un incendie",
+   "url": "https://www.lemonde.fr/economie/article/2027/01/01/le-trafic-du-rer-b-reprend-samedi-au-sud-de-paris-apres-deux-semaines-d-interruption-a-la-suite-d-un-incendie_6827334_3234.html",
+   "src": "Le Monde Éco",
+   "ts": "2027-01-01T18:03:57+00:00"
+  },
   {
    "title": "Au Zimbabwe, le pari risqué de la transformation locale de lithium",
    "url": "https://www.lemonde.fr/afrique/article/2027/01/01/au-zimbabwe-le-pari-risque-de-la-transformation-locale-de-lithium_6827319_3212.html",
@@ -1331,12 +1337,6 @@
    "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657008.html",
    "src": "Le Monde Éco",
    "ts": "2027-01-01T07:18:57+00:00"
-  },
-  {
-   "title": "Ce qui change le 1er janvier pour le budget des ménages",
-   "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1er-janvier-pour-le-budget-des-menages_6064885_1657008.html",
-   "src": "Le Monde Éco",
-   "ts": "2027-01-01T06:16:43+00:00"
   },
   {
    "title": "Yanis Varoufakis, économiste : « Imposer les magnats de la tech ne suffit pas, il faut confisquer leurs actions »",
