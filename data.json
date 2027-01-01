@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T07:57:44+00:00",
+ "generated_at": "2027-01-01T08:51:06+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -421,10 +421,10 @@
    "group": "FX Asie",
    "dec": 2,
    "src": "Yahoo Finance (INR=X)",
-   "p": 93.669998,
+   "p": 93.627502,
    "prev": 93.681297,
-   "chg": -0.011299,
-   "pct": -0.01,
+   "chg": -0.053795,
+   "pct": -0.06,
    "ts": "2027-01-01",
    "st": "OK",
    "h": [
@@ -450,7 +450,7 @@
     93.499901,
     93.572502,
     93.681297,
-    93.669998
+    93.627502
    ]
   },
   "STI": {
@@ -902,7 +902,6 @@
    "ts": "2026-12-31",
    "st": "OK",
    "h": [
-    21.959999,
     19.26,
     18.379999,
     18.459999,
@@ -1224,10 +1223,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49365.878906,
+   "p": 49340.109375,
    "prev": 49323.1875,
-   "chg": 42.691406,
-   "pct": 0.09,
+   "chg": 16.921875,
+   "pct": 0.03,
    "ts": "2027-01-01",
    "st": "OK",
    "h": [
@@ -1262,7 +1261,7 @@
     48033.078125,
     49938.203125,
     49323.1875,
-    49365.878906
+    49340.109375
    ]
   }
  },
@@ -1326,6 +1325,12 @@
    "url": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html",
    "src": "Le Monde Éco",
    "ts": "2027-01-01T01:56:56+00:00"
+  },
+  {
+   "title": "Energy bills rise for millions as new price cap kicks in",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2027-01-01T00:03:35+00:00"
   },
   {
    "title": "Taxation des indemnités de rupture des contrats de travail : Sébastien Lecornu demande aux impôts de faire « preuve de bienveillance »",
@@ -1422,12 +1427,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
    "ts": "2026-12-30T10:47:35+00:00"
-  },
-  {
-   "title": "The end of the world? Why some experts are worried - and others aren't",
-   "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-30T01:03:49+00:00"
   },
   {
    "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
