@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T03:38:24+00:00",
+ "generated_at": "2027-01-01T04:42:55+00:00",
  "quotes": {
   "EURUSD": {
    "name": "Euro / Dollar",
@@ -117,10 +117,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (AUDUSD=X)",
-   "p": 0.647249,
+   "p": 0.647794,
    "prev": 0.64714,
-   "chg": 0.000109,
-   "pct": 0.02,
+   "chg": 0.000654,
+   "pct": 0.1,
    "ts": "2027-01-01",
    "st": "OK",
    "h": [
@@ -146,7 +146,7 @@
     0.65147,
     0.64953,
     0.64714,
-    0.647249
+    0.647794
    ]
   },
   "USDCHF": {
@@ -191,10 +191,10 @@
    "group": "FX G10",
    "dec": 4,
    "src": "Yahoo Finance (CAD=X)",
-   "p": 1.44663,
+   "p": 1.4464,
    "prev": 1.4424,
-   "chg": 0.00423,
-   "pct": 0.29,
+   "chg": 0.004,
+   "pct": 0.28,
    "ts": "2027-01-01",
    "st": "OK",
    "h": [
@@ -220,7 +220,7 @@
     1.43494,
     1.4411,
     1.4424,
-    1.44663
+    1.4464
    ]
   },
   "EURJPY": {
@@ -302,10 +302,10 @@
    "group": "FX Asie",
    "dec": 4,
    "src": "Yahoo Finance (SGD=X)",
-   "p": 1.30369,
+   "p": 1.3041,
    "prev": 1.3026,
-   "chg": 0.00109,
-   "pct": 0.08,
+   "chg": 0.0015,
+   "pct": 0.12,
    "ts": "2027-01-01",
    "st": "OK",
    "h": [
@@ -331,7 +331,7 @@
     1.30114,
     1.30091,
     1.3026,
-    1.30369
+    1.3041
    ]
   },
   "USDHKD": {
@@ -422,10 +422,10 @@
    "group": "FX Asie",
    "dec": 2,
    "src": "Yahoo Finance (INR=X)",
-   "p": 93.654999,
+   "p": 93.497498,
    "prev": 93.681297,
-   "chg": -0.026299,
-   "pct": -0.03,
+   "chg": -0.1838,
+   "pct": -0.2,
    "ts": "2027-01-01",
    "st": "OK",
    "h": [
@@ -451,7 +451,7 @@
     93.499901,
     93.572502,
     93.681297,
-    93.654999
+    93.497498
    ]
   },
   "STI": {
@@ -1229,10 +1229,10 @@
    "group": "Commos & Crypto",
    "dec": 0,
    "src": "Yahoo Finance (BTC-USD)",
-   "p": 49212.460938,
+   "p": 49081.511719,
    "prev": 49938.203125,
-   "chg": -725.742188,
-   "pct": -1.45,
+   "chg": -856.691406,
+   "pct": -1.72,
    "ts": "2027-01-01",
    "st": "OK",
    "h": [
@@ -1266,7 +1266,7 @@
     48965.03125,
     48033.078125,
     49938.203125,
-    49212.460938
+    49081.511719
    ]
   }
  },
@@ -1290,16 +1290,28 @@
  ],
  "news": [
   {
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "src": "BBC Business",
+   "ts": "2027-01-01T04:10:27+00:00"
+  },
+  {
+   "title": "Pour lutter contre la fraude fiscale, Bercy ouvre sa « cellule de dégrisement » pour les contribuables repentis",
+   "url": "https://www.lemonde.fr/politique/article/2027/01/01/pour-lutter-contre-la-fraude-fiscale-bercy-ouvre-sa-cellule-de-degrisement-pour-les-contribuables-repentis_6827178_823448.html",
+   "src": "Le Monde Éco",
+   "ts": "2027-01-01T04:00:08+00:00"
+  },
+  {
+   "title": "Le calendrier des jours fériés en 2027 (et pour les années suivantes)",
+   "url": "https://www.lemonde.fr/les-decodeurs/article/2027/01/01/le-calendrier-des-jours-feries-en-2027-et-pour-les-annees-suivantes_6827177_4355770.html",
+   "src": "Le Monde Éco",
+   "ts": "2027-01-01T04:00:05+00:00"
+  },
+  {
    "title": "Washington augmente les droits de douane sur les voitures provenant du Canada, Ottawa dénonce des mesures « injustifiées »",
    "url": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html",
    "src": "Le Monde Éco",
    "ts": "2027-01-01T01:56:56+00:00"
-  },
-  {
-   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-   "src": "BBC Business",
-   "ts": "2026-12-31T23:49:15+00:00"
   },
   {
    "title": "Polémique chez Kering après la diffusion d’une vidéo où Luca de Meo traite ses clients de « vaches à lait » et de « fous »",
@@ -1366,18 +1378,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
    "src": "BBC Business",
    "ts": "2026-12-31T12:06:55+00:00"
-  },
-  {
-   "title": "Le site des impôts fermé jusqu’au 4 janvier à titre préventif face à la recrudescence de cyberattaques",
-   "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaques-le-site-des-impots-ferme-jusqu-au-4-janvier-a-titre-preventif_6826975_4408996.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-31T11:13:33+00:00"
-  },
-  {
-   "title": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat »",
-   "url": "https://www.lemonde.fr/planete/article/2026/12/31/fin-du-mandat-d-antonio-guterres-a-l-onu-certains-pays-ne-veulent-plus-d-un-secretaire-general-aussi-offensif-sur-la-question-du-climat_6826973_3244.html",
-   "src": "Le Monde Éco",
-   "ts": "2026-12-31T11:00:20+00:00"
   },
   {
    "title": "Household energy bills forecast to fall in spring - but by just 1%",
